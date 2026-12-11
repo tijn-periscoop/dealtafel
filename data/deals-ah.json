@@ -1,6 +1,6 @@
 {
  "store": "Albert Heijn",
- "fetched": "2026-12-11T11:29:28+00:00",
+ "fetched": "2026-12-11T12:44:41+00:00",
  "week": 50,
  "validUntil": "2026-12-13",
  "count": 877,
@@ -8,6 +8,7 @@
   {
    "id": "186724",
    "title": "Optimel Drinkyoghurt limited edition",
+   "brand": "Optimel",
    "unit": "1 l",
    "category": "Zuivel, eieren",
    "price": 0.99,
@@ -20,6 +21,7 @@
   {
    "id": "609560",
    "title": "Optimel Drinkyoghurt limited edition 2-pack",
+   "brand": "Optimel",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 1.98,
@@ -32,6 +34,7 @@
   {
    "id": "61758",
    "title": "Optimel Drinkyoghurt framboos",
+   "brand": "Optimel",
    "unit": "1 l",
    "category": "Zuivel, eieren",
    "price": 0.99,
@@ -44,6 +47,7 @@
   {
    "id": "608505",
    "title": "Optimel Drinkyoghurt framboos 2-pack",
+   "brand": "Optimel",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 1.98,
@@ -56,6 +60,7 @@
   {
    "id": "129244",
    "title": "Optimel Drinkyoghurt mango passievrucht",
+   "brand": "Optimel",
    "unit": "1 l",
    "category": "Zuivel, eieren",
    "price": 0.99,
@@ -68,6 +73,7 @@
   {
    "id": "608509",
    "title": "Optimel Drinkyoghurt mango passievrucht 2-pack",
+   "brand": "Optimel",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 1.98,
@@ -80,6 +86,7 @@
   {
    "id": "608506",
    "title": "Optimel Drinkyoghurt framboos 4-pack",
+   "brand": "Optimel",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 3.96,
@@ -92,6 +99,7 @@
   {
    "id": "608510",
    "title": "Optimel Drinkyoghurt mango passievrucht 4-pack",
+   "brand": "Optimel",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 3.96,
@@ -104,6 +112,7 @@
   {
    "id": "121581",
    "title": "Optimel Drinkyoghurt aardbei-kers",
+   "brand": "Optimel",
    "unit": "1 l",
    "category": "Zuivel, eieren",
    "price": 0.99,
@@ -116,6 +125,7 @@
   {
    "id": "608503",
    "title": "Optimel Drinkyoghurt aardbei-kers 2-pack",
+   "brand": "Optimel",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 1.98,
@@ -128,6 +138,7 @@
   {
    "id": "61760",
    "title": "Optimel Drinkyoghurt limoen",
+   "brand": "Optimel",
    "unit": "1 l",
    "category": "Zuivel, eieren",
    "price": 0.99,
@@ -140,6 +151,7 @@
   {
    "id": "608504",
    "title": "Optimel Drinkyoghurt aardbei-kers 4-pack",
+   "brand": "Optimel",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 3.96,
@@ -152,6 +164,7 @@
   {
    "id": "608507",
    "title": "Optimel Drinkyoghurt limoen 2-pack",
+   "brand": "Optimel",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 1.98,
@@ -164,6 +177,7 @@
   {
    "id": "608508",
    "title": "Optimel Drinkyoghurt limoen 4-pack",
+   "brand": "Optimel",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 3.96,
@@ -176,6 +190,7 @@
   {
    "id": "505441",
    "title": "AH Scharrel kipfilet",
+   "brand": "AH",
    "unit": "ca. 180 g",
    "category": "Vleeswaren",
    "price": 2.39,
@@ -188,6 +203,7 @@
   {
    "id": "197314",
    "title": "AH Kaki fruit",
+   "brand": "AH",
    "unit": "per stuk",
    "category": "Fruit, verse sappen",
    "price": 0.45,
@@ -200,6 +216,7 @@
   {
    "id": "561333",
    "title": "AH Gemengd gehakt",
+   "brand": "AH",
    "unit": "500 g",
    "category": "Vlees",
    "price": 2.29,
@@ -212,6 +229,7 @@
   {
    "id": "189671",
    "title": "Hak Appelmoes extra kwaliteit",
+   "brand": "Hak",
    "unit": "355 g",
    "category": "Fruit, verse sappen",
    "price": 1.09,
@@ -224,6 +242,7 @@
   {
    "id": "610531",
    "title": "Hak Appelmoes extra kwaliteit 4-pack",
+   "brand": "Hak",
    "unit": "4 stuks",
    "category": "Fruit, verse sappen",
    "price": 4.38,
@@ -236,6 +255,7 @@
   {
    "id": "123848",
    "title": "Unox Romige tomatensoep",
+   "brand": "Unox",
    "unit": "570 ml",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 1.75,
@@ -248,6 +268,7 @@
   {
    "id": "608893",
    "title": "Unox Romige tomatensoep 4-pack",
+   "brand": "Unox",
    "unit": "4 stuks",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 6.98,
@@ -260,6 +281,7 @@
   {
    "id": "162855",
    "title": "Unox Hollandse erwtensoep",
+   "brand": "Unox",
    "unit": "570 ml",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 1.65,
@@ -272,6 +294,7 @@
   {
    "id": "553430",
    "title": "Prodent Cool mint tandpasta",
+   "brand": "Prodent",
    "unit": "75 ml",
    "category": "Drogisterij",
    "price": 0.93,
@@ -284,6 +307,7 @@
   {
    "id": "440374",
    "title": "Optimel Drinkyoghurt aardbei",
+   "brand": "Optimel",
    "unit": "1 l",
    "category": "Zuivel, eieren",
    "price": 0.99,
@@ -296,6 +320,7 @@
   {
    "id": "590445",
    "title": "Unox Hollandse erwtensoep 4-pack",
+   "brand": "Unox",
    "unit": "4 stuks",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 6.58,
@@ -308,6 +333,7 @@
   {
    "id": "590443",
    "title": "Prodent Cool mint tandpasta 4-pack",
+   "brand": "Prodent",
    "unit": "4 stuks",
    "category": "Drogisterij",
    "price": 3.7,
@@ -320,6 +346,7 @@
   {
    "id": "202196",
    "title": "Hak Witte bonen in tomatensaus",
+   "brand": "Hak",
    "unit": "360 g",
    "category": "Groente, aardappelen",
    "price": 1.29,
@@ -332,6 +359,7 @@
   {
    "id": "610266",
    "title": "Hak Witte bonen in tomatensaus 4-pack",
+   "brand": "Hak",
    "unit": "4 stuks",
    "category": "Groente, aardappelen",
    "price": 5.18,
@@ -344,6 +372,7 @@
   {
    "id": "608501",
    "title": "Optimel Drinkyoghurt aardbei 2-pack",
+   "brand": "Optimel",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 1.98,
@@ -356,6 +385,7 @@
   {
    "id": "608767",
    "title": "Prodent Cool mint tandpasta 2-pack",
+   "brand": "Prodent",
    "unit": "2 stuks",
    "category": "Drogisterij",
    "price": 1.85,
@@ -368,6 +398,7 @@
   {
    "id": "608768",
    "title": "Prodent Cool mint tandpasta 6-pack",
+   "brand": "Prodent",
    "unit": "6 stuks",
    "category": "Drogisterij",
    "price": 5.55,
@@ -380,6 +411,7 @@
   {
    "id": "570826",
    "title": "Dreft Afwasmiddel max power original",
+   "brand": "Dreft",
    "unit": "450 ml",
    "category": "Huishouden",
    "price": 2.5,
@@ -392,6 +424,7 @@
   {
    "id": "630056",
    "title": "Dreft Afwasmiddel max power original 2-pack",
+   "brand": "Dreft",
    "unit": "2 stuks",
    "category": "Huishouden",
    "price": 4.99,
@@ -404,6 +437,7 @@
   {
    "id": "630190",
    "title": "Dreft Afwasmiddel max power original 4-pack",
+   "brand": "Dreft",
    "unit": "4 stuks",
    "category": "Huishouden",
    "price": 9.99,
@@ -416,6 +450,7 @@
   {
    "id": "207330",
    "title": "Hak Rode kool met stukjes appel",
+   "brand": "Hak",
    "unit": "355 g",
    "category": "Groente, aardappelen",
    "price": 1.18,
@@ -428,6 +463,7 @@
   {
    "id": "610259",
    "title": "Hak Rode kool met stukjes appel 4-pack",
+   "brand": "Hak",
    "unit": "4 stuks",
    "category": "Groente, aardappelen",
    "price": 4.7,
@@ -440,6 +476,7 @@
   {
    "id": "590109",
    "title": "Robijn Wasverzachter morgenfris",
+   "brand": "Robijn",
    "unit": "39 wasbeurten",
    "category": "Huishouden",
    "price": 3.5,
@@ -452,6 +489,7 @@
   {
    "id": "608831",
    "title": "Robijn Wasverzachter morgenfris 2-pack",
+   "brand": "Robijn",
    "unit": "2 stuks",
    "category": "Huishouden",
    "price": 6.99,
@@ -464,6 +502,7 @@
   {
    "id": "608832",
    "title": "Robijn Wasverzachter morgenfris 4-pack",
+   "brand": "Robijn",
    "unit": "4 stuks",
    "category": "Huishouden",
    "price": 13.98,
@@ -476,6 +515,7 @@
   {
    "id": "130084",
    "title": "Yum Yum Chicken flavour instant noodles",
+   "brand": "Yum Yum",
    "unit": "60 g",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 0.33,
@@ -488,6 +528,7 @@
   {
    "id": "608833",
    "title": "Robijn Wasverzachter morgenfris 8-pack",
+   "brand": "Robijn",
    "unit": "8 stuks",
    "category": "Huishouden",
    "price": 27.96,
@@ -500,6 +541,7 @@
   {
    "id": "608502",
    "title": "Optimel Drinkyoghurt aardbei 4-pack",
+   "brand": "Optimel",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 3.96,
@@ -512,6 +554,7 @@
   {
    "id": "191060",
    "title": "Unox Chinese tomatensoep",
+   "brand": "Unox",
    "unit": "570 ml",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 2.0,
@@ -524,6 +567,7 @@
   {
    "id": "608863",
    "title": "Unox Chinese tomatensoep 4-pack",
+   "brand": "Unox",
    "unit": "4 stuks",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 7.98,
@@ -536,6 +580,7 @@
   {
    "id": "442626",
    "title": "Bolletje Kruidnoten kleine zakjes",
+   "brand": "Bolletje",
    "unit": "300 g",
    "category": "Koek, snoep, chocolade",
    "price": 1.09,
@@ -548,6 +593,7 @@
   {
    "id": "48585",
    "title": "Nalys Xtra power keukenpapier",
+   "brand": "Nalys",
    "unit": "2 rollen",
    "category": "Huishouden",
    "price": 1.84,
@@ -560,6 +606,7 @@
   {
    "id": "610430",
    "title": "Nalys Xtra power keukenpapier 2-pack",
+   "brand": "Nalys",
    "unit": "2 stuks",
    "category": "Huishouden",
    "price": 3.69,
@@ -572,6 +619,7 @@
   {
    "id": "3472",
    "title": "Honig Basis voor macaroni en spaghetti",
+   "brand": "Honig",
    "unit": "41 g",
    "category": "Pasta, rijst, wereldkeuken",
    "price": 0.99,
@@ -584,6 +632,7 @@
   {
    "id": "195106",
    "title": "Hak Doperwtjes met worteltjes",
+   "brand": "Hak",
    "unit": "680 g",
    "category": "Groente, aardappelen",
    "price": 1.4,
@@ -596,6 +645,7 @@
   {
    "id": "207534",
    "title": "Hak Rode kool met stukjes appel",
+   "brand": "Hak",
    "unit": "700 g",
    "category": "Groente, aardappelen",
    "price": 1.5,
@@ -608,6 +658,7 @@
   {
    "id": "233988",
    "title": "Hak Appelmoes 0%",
+   "brand": "Hak",
    "unit": "350 g",
    "category": "Fruit, verse sappen",
    "price": 1.25,
@@ -620,6 +671,7 @@
   {
    "id": "610237",
    "title": "Hak Appelmoes 0% 4-pack",
+   "brand": "Hak",
    "unit": "4 stuks",
    "category": "Fruit, verse sappen",
    "price": 4.98,
@@ -632,6 +684,7 @@
   {
    "id": "201909",
    "title": "Hak Sperziebonen",
+   "brand": "Hak",
    "unit": "340 g",
    "category": "Groente, aardappelen",
    "price": 0.97,
@@ -644,6 +697,7 @@
   {
    "id": "610260",
    "title": "Hak Sperziebonen 4-pack",
+   "brand": "Hak",
    "unit": "4 stuks",
    "category": "Groente, aardappelen",
    "price": 3.9,
@@ -656,6 +710,7 @@
   {
    "id": "383671",
    "title": "AH Banaan spelt pancakes",
+   "brand": "AH",
    "unit": "160 g",
    "category": "Maaltijden, salades",
    "price": 1.2,
@@ -668,6 +723,7 @@
   {
    "id": "630042",
    "title": "Dreft Afwasmiddel platinum quick wash org 2-pk",
+   "brand": "Dreft",
    "unit": "2 stuks",
    "category": "Huishouden",
    "price": 2.95,
@@ -680,6 +736,7 @@
   {
    "id": "195105",
    "title": "Hak Doperwtjes met worteltjes",
+   "brand": "Hak",
    "unit": "350 g",
    "category": "Groente, aardappelen",
    "price": 1.07,
@@ -692,6 +749,7 @@
   {
    "id": "610246",
    "title": "Hak Doperwtjes met worteltjes 4-pack",
+   "brand": "Hak",
    "unit": "4 stuks",
    "category": "Groente, aardappelen",
    "price": 4.3,
@@ -704,6 +762,7 @@
   {
    "id": "613454",
    "title": "Edet Simply strong keukenpapier",
+   "brand": "Edet",
    "unit": "3 stuks",
    "category": "Huishouden",
    "price": 2.0,
@@ -716,6 +775,7 @@
   {
    "id": "137749",
    "title": "Pepsi Zero sugar cola 4-pack",
+   "brand": "Pepsi",
    "unit": "4 x 1,5 l",
    "category": "Frisdrank, sappen, water",
    "price": 5.49,
@@ -728,6 +788,7 @@
   {
    "id": "365961",
    "title": "Hak Bruine bonen",
+   "brand": "Hak",
    "unit": "720 g",
    "category": "Groente, aardappelen",
    "price": 1.54,
@@ -740,6 +801,7 @@
   {
    "id": "3834",
    "title": "Blue Band Voor koken, bakken en braden",
+   "brand": "Blue Band",
    "unit": "250 g",
    "category": "Zuivel, eieren",
    "price": 0.99,
@@ -752,6 +814,7 @@
   {
    "id": "122553",
    "title": "Croma Bakken en braden",
+   "brand": "Croma",
    "unit": "250 g",
    "category": "Zuivel, eieren",
    "price": 1.04,
@@ -764,6 +827,7 @@
   {
    "id": "505868",
    "title": "AH Sint schuimpjes",
+   "brand": "AH",
    "unit": "300 g",
    "category": "Koek, snoep, chocolade",
    "price": 0.99,
@@ -776,6 +840,7 @@
   {
    "id": "619140",
    "title": "AH Banaan spelt pancakes 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Maaltijden, salades",
    "price": 2.39,
@@ -788,6 +853,7 @@
   {
    "id": "169447",
    "title": "Unox Klassieke tomatensoep",
+   "brand": "Unox",
    "unit": "570 ml",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 2.35,
@@ -800,6 +866,7 @@
   {
    "id": "461606",
    "title": "Gouden chocolade munten",
+   "brand": "",
    "unit": "150 g",
    "category": "Koek, snoep, chocolade",
    "price": 0.79,
@@ -812,6 +879,7 @@
   {
    "id": "608884",
    "title": "Unox Klassieke tomatensoep 4-pack",
+   "brand": "Unox",
    "unit": "4 stuks",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 9.38,
@@ -824,6 +892,7 @@
   {
    "id": "202958",
    "title": "AH Kruidnoten uit de bakkerij",
+   "brand": "AH",
    "unit": "350 g",
    "category": "Koek, snoep, chocolade",
    "price": 0.99,
@@ -836,6 +905,7 @@
   {
    "id": "195104",
    "title": "Hak Doperwtjes",
+   "brand": "Hak",
    "unit": "350 g",
    "category": "Groente, aardappelen",
    "price": 1.25,
@@ -848,6 +918,7 @@
   {
    "id": "610245",
    "title": "Hak Doperwtjes 4-pack",
+   "brand": "Hak",
    "unit": "4 stuks",
    "category": "Groente, aardappelen",
    "price": 4.98,
@@ -860,6 +931,7 @@
   {
    "id": "619141",
    "title": "AH Banaan spelt pancakes 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Maaltijden, salades",
    "price": 4.78,
@@ -872,6 +944,7 @@
   {
    "id": "608682",
    "title": "Glorix Power5 ocean wc-blok 9-pack",
+   "brand": "Glorix",
    "unit": "9 stuks",
    "category": "Huishouden",
    "price": 16.42,
@@ -884,6 +957,7 @@
   {
    "id": "195102",
    "title": "Hak Witte bonen in tomatensaus",
+   "brand": "Hak",
    "unit": "720 g",
    "category": "Groente, aardappelen",
    "price": 1.65,
@@ -896,6 +970,7 @@
   {
    "id": "189672",
    "title": "Hak Appelmoes extra kwaliteit",
+   "brand": "Hak",
    "unit": "700 g",
    "category": "Fruit, verse sappen",
    "price": 1.5,
@@ -908,6 +983,7 @@
   {
    "id": "169449",
    "title": "Unox Heldere kippensoep",
+   "brand": "Unox",
    "unit": "570 ml",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 1.84,
@@ -920,6 +996,7 @@
   {
    "id": "421292",
    "title": "Milner Oud 35+ plakken",
+   "brand": "Milner",
    "unit": "150 g",
    "category": "Kaas",
    "price": 2.0,
@@ -932,6 +1009,7 @@
   {
    "id": "608496",
    "title": "Milner Oud 30+ plakken 2-pack",
+   "brand": "Milner",
    "unit": "2 stuks",
    "category": "Kaas",
    "price": 3.99,
@@ -944,6 +1022,7 @@
   {
    "id": "117190",
    "title": "Pink Lady Appels schaal",
+   "brand": "Pink Lady",
    "unit": "4 stuks",
    "category": "Fruit, verse sappen",
    "price": 2.0,
@@ -956,6 +1035,7 @@
   {
    "id": "598453",
    "title": "Pink Lady Appels schaal 2-pack",
+   "brand": "Pink Lady",
    "unit": "2 stuks",
    "category": "Fruit, verse sappen",
    "price": 3.99,
@@ -968,6 +1048,7 @@
   {
    "id": "51768",
    "title": "AH Boerenkool",
+   "brand": "AH",
    "unit": "300 g",
    "category": "Groente, aardappelen",
    "price": 1.25,
@@ -980,6 +1061,7 @@
   {
    "id": "188709",
    "title": "AH Yorkham",
+   "brand": "AH",
    "unit": "ca. 110 g",
    "category": "Vleeswaren",
    "price": 1.99,
@@ -992,6 +1074,7 @@
   {
    "id": "197145",
    "title": "AH Gegrilde yorkham",
+   "brand": "AH",
    "unit": "ca. 110 g",
    "category": "Vleeswaren",
    "price": 1.99,
@@ -1004,6 +1087,7 @@
   {
    "id": "129364",
    "title": "Jazz Appels schaal",
+   "brand": "Jazz",
    "unit": "4 stuks",
    "category": "Fruit, verse sappen",
    "price": 2.0,
@@ -1016,6 +1100,7 @@
   {
    "id": "211718",
    "title": "Johma Tonijnsalade",
+   "brand": "Johma",
    "unit": "175 g",
    "category": "Vis",
    "price": 2.0,
@@ -1028,6 +1113,7 @@
   {
    "id": "605034",
    "title": "AH Excellent Forel salade",
+   "brand": "AH Excellent",
    "unit": "125 g",
    "category": "Vis",
    "price": 2.0,
@@ -1040,6 +1126,7 @@
   {
    "id": "456069",
    "title": "Starbucks Nespresso house blend lungo capsules",
+   "brand": "Starbucks",
    "unit": "10 stuks",
    "category": "Koffie, thee",
    "price": 3.0,
@@ -1052,6 +1139,7 @@
   {
    "id": "608807",
    "title": "Robijn K&K color wasmiddel 6-pack",
+   "brand": "Robijn",
    "unit": "6 stuks",
    "category": "Huishouden",
    "price": 70.52,
@@ -1064,6 +1152,7 @@
   {
    "id": "607812",
    "title": "Starbucks Nespresso house blend lungo caps 6-pack",
+   "brand": "Starbucks",
    "unit": "6 stuks",
    "category": "Koffie, thee",
    "price": 17.98,
@@ -1076,6 +1165,7 @@
   {
    "id": "206745",
    "title": "AH Excellent Feeststol",
+   "brand": "AH Excellent",
    "unit": "per stuk",
    "category": "Kerst",
    "price": 2.99,
@@ -1088,6 +1178,7 @@
   {
    "id": "608681",
    "title": "Glorix Power5 ocean wc-blok 6-pack",
+   "brand": "Glorix",
    "unit": "6 stuks",
    "category": "Huishouden",
    "price": 13.14,
@@ -1100,6 +1191,7 @@
   {
    "id": "604006",
    "title": "AH Biologisch Bakkersbollen volkoren meerzaden",
+   "brand": "AH Biologisch",
    "unit": "4 stuks",
    "category": "Bakkerij",
    "price": 1.5,
@@ -1112,6 +1204,7 @@
   {
    "id": "471641",
    "title": "AH Snoepgroente tomaat",
+   "brand": "AH",
    "unit": "500 g",
    "category": "Groente, aardappelen",
    "price": 2.0,
@@ -1124,6 +1217,7 @@
   {
    "id": "203333",
    "title": "AH Grillworst",
+   "brand": "AH",
    "unit": "ca. 130 g",
    "category": "Vleeswaren",
    "price": 1.69,
@@ -1136,6 +1230,7 @@
   {
    "id": "192853",
    "title": "AH Grillworst kip",
+   "brand": "AH",
    "unit": "ca. 130 g",
    "category": "Vleeswaren",
    "price": 1.69,
@@ -1148,6 +1243,7 @@
   {
    "id": "197173",
    "title": "AH Grillworst met zaanlanderkaas",
+   "brand": "AH",
    "unit": "ca. 130 g",
    "category": "Vleeswaren",
    "price": 1.69,
@@ -1160,6 +1256,7 @@
   {
    "id": "123723",
    "title": "AH Biologisch Elstar schaal",
+   "brand": "AH Biologisch",
    "unit": "4 stuks",
    "category": "Fruit, verse sappen",
    "price": 2.0,
@@ -1172,6 +1269,7 @@
   {
    "id": "490393",
    "title": "SPRANK Appels schaal",
+   "brand": "SPRANK",
    "unit": "4 stuks",
    "category": "Fruit, verse sappen",
    "price": 2.0,
@@ -1184,6 +1282,7 @@
   {
    "id": "170798",
    "title": "Kanzi Kanzi schaal",
+   "brand": "Kanzi",
    "unit": "4 stuks",
    "category": "Fruit, verse sappen",
    "price": 2.0,
@@ -1196,6 +1295,7 @@
   {
    "id": "446406",
    "title": "AH Les pains boulogne heel",
+   "brand": "AH",
    "unit": "per stuk",
    "category": "Bakkerij",
    "price": 1.49,
@@ -1208,6 +1308,7 @@
   {
    "id": "462712",
    "title": "AH Scharrel roasted kipfilet",
+   "brand": "AH",
    "unit": "ca. 120 g",
    "category": "Vleeswaren",
    "price": 2.39,
@@ -1220,6 +1321,7 @@
   {
    "id": "384175",
    "title": "Philadelphia Philadelphia original",
+   "brand": "Philadelphia",
    "unit": "200 g",
    "category": "Kaas",
    "price": 1.9,
@@ -1232,6 +1334,7 @@
   {
    "id": "562458",
    "title": "Philadelphia Zuivelspread naturel 2-pack",
+   "brand": "Philadelphia",
    "unit": "2 stuks",
    "category": "Kaas",
    "price": 3.79,
@@ -1244,6 +1347,7 @@
   {
    "id": "611562",
    "title": "Philadelphia Philadelphia original 4-pack",
+   "brand": "Philadelphia",
    "unit": "4 stuks",
    "category": "Kaas",
    "price": 7.58,
@@ -1256,6 +1360,7 @@
   {
    "id": "195431",
    "title": "AH Granny Smith schaal",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Fruit, verse sappen",
    "price": 2.0,
@@ -1268,6 +1373,7 @@
   {
    "id": "162764",
    "title": "Philadelphia Knoflook & fijne kruiden",
+   "brand": "Philadelphia",
    "unit": "185 g",
    "category": "Kaas",
    "price": 1.9,
@@ -1280,6 +1386,7 @@
   {
    "id": "193451",
    "title": "Johma Kip-samba salade",
+   "brand": "Johma",
    "unit": "175 g",
    "category": "Borrel, chips, snacks",
    "price": 2.0,
@@ -1292,6 +1399,7 @@
   {
    "id": "590122",
    "title": "Philadelphia Knoflook & Kruiden 2-pack",
+   "brand": "Philadelphia",
    "unit": "2 stuks",
    "category": "Kaas",
    "price": 3.79,
@@ -1304,6 +1412,7 @@
   {
    "id": "611560",
    "title": "Philadelphia Knoflook & fijne kruiden 4-pack",
+   "brand": "Philadelphia",
    "unit": "4 stuks",
    "category": "Kaas",
    "price": 7.58,
@@ -1316,6 +1425,7 @@
   {
    "id": "117193",
    "title": "AH Fuji schaal",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Fruit, verse sappen",
    "price": 2.0,
@@ -1328,6 +1438,7 @@
   {
    "id": "384176",
    "title": "Philadelphia Light",
+   "brand": "Philadelphia",
    "unit": "200 g",
    "category": "Kaas",
    "price": 1.9,
@@ -1340,6 +1451,7 @@
   {
    "id": "598356",
    "title": "AH Fuji schaal 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Fruit, verse sappen",
    "price": 3.99,
@@ -1352,6 +1464,7 @@
   {
    "id": "211716",
    "title": "Johma Ei salade",
+   "brand": "Johma",
    "unit": "175 g",
    "category": "Borrel, chips, snacks",
    "price": 2.0,
@@ -1364,6 +1477,7 @@
   {
    "id": "600581",
    "title": "Philadelphia Light Zuivelspread 2-pack",
+   "brand": "Philadelphia",
    "unit": "2 stuks",
    "category": "Kaas",
    "price": 3.79,
@@ -1376,6 +1490,7 @@
   {
    "id": "553877",
    "title": "Sprite Zero sugar lemon-lime 4-pack",
+   "brand": "Sprite",
    "unit": "4 x 0,25 l",
    "category": "Frisdrank, sappen, water",
    "price": 2.19,
@@ -1388,6 +1503,7 @@
   {
    "id": "618014",
    "title": "AH Fuji schaal 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Fruit, verse sappen",
    "price": 7.98,
@@ -1400,6 +1516,7 @@
   {
    "id": "376546",
    "title": "AH Tonijnsalade",
+   "brand": "AH",
    "unit": "175 g",
    "category": "Vis",
    "price": 1.88,
@@ -1412,6 +1529,7 @@
   {
    "id": "590412",
    "title": "AH Tonijnsalade 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Vis",
    "price": 7.5,
@@ -1424,6 +1542,7 @@
   {
    "id": "388475",
    "title": "AH Verse granaatappelpitjes",
+   "brand": "AH",
    "unit": "90 g",
    "category": "Fruit, verse sappen",
    "price": 1.67,
@@ -1436,6 +1555,7 @@
   {
    "id": "544086",
    "title": "AH Verse mango",
+   "brand": "AH",
    "unit": "120 g",
    "category": "Fruit, verse sappen",
    "price": 1.67,
@@ -1448,6 +1568,7 @@
   {
    "id": "518907",
    "title": "Coca-Cola Zero sugar zero caffeïne 8-pack",
+   "brand": "Coca-Cola",
    "unit": "8 x 0,25 l",
    "category": "Frisdrank, sappen, water",
    "price": 4.39,
@@ -1460,6 +1581,7 @@
   {
    "id": "238834",
    "title": "AH Witlof",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Groente, aardappelen",
    "price": 1.49,
@@ -1472,6 +1594,7 @@
   {
    "id": "478229",
    "title": "Eru Goudkuipje naturel",
+   "brand": "Eru",
    "unit": "200 g",
    "category": "Kaas",
    "price": 1.89,
@@ -1484,6 +1607,7 @@
   {
    "id": "137939",
    "title": "AH Scharrel kipfilet",
+   "brand": "AH",
    "unit": "ca. 125 g",
    "category": "Vleeswaren",
    "price": 2.39,
@@ -1496,6 +1620,7 @@
   {
    "id": "485699",
    "title": "AH Vloerbrood volkoren heel",
+   "brand": "AH",
    "unit": "per stuk",
    "category": "Bakkerij",
    "price": 1.75,
@@ -1508,6 +1633,7 @@
   {
    "id": "387615",
    "title": "Cheetos Nibb-it sticks",
+   "brand": "Cheetos",
    "unit": "110 g",
    "category": "Borrel, chips, snacks",
    "price": 1.5,
@@ -1520,6 +1646,7 @@
   {
    "id": "624122",
    "title": "Knorr Good noodles kip 6-pack",
+   "brand": "Knorr",
    "unit": "6 stuks",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 4.64,
@@ -1532,6 +1659,7 @@
   {
    "id": "417523",
    "title": "Santa Maria Tortilla wraps original 8x medium",
+   "brand": "Santa Maria",
    "unit": "320 g",
    "category": "Pasta, rijst, wereldkeuken",
    "price": 1.72,
@@ -1544,6 +1672,7 @@
   {
    "id": "624121",
    "title": "Knorr Good noodles kip 6pack",
+   "brand": "Knorr",
    "unit": "6 stuks",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 8.54,
@@ -1556,6 +1685,7 @@
   {
    "id": "417551",
    "title": "Santa Maria Kruidenmix taco",
+   "brand": "Santa Maria",
    "unit": "28 g",
    "category": "Pasta, rijst, wereldkeuken",
    "price": 0.64,
@@ -1568,6 +1698,7 @@
   {
    "id": "562110",
    "title": "AH Vloerbrood waldkorn",
+   "brand": "AH",
    "unit": "per stuk",
    "category": "Bakkerij",
    "price": 1.75,
@@ -1580,6 +1711,7 @@
   {
    "id": "425972",
    "title": "Santa Maria Tortilla wraps met volkorentarwe 8x med",
+   "brand": "Santa Maria",
    "unit": "320 g",
    "category": "Pasta, rijst, wereldkeuken",
    "price": 1.79,
@@ -1592,6 +1724,7 @@
   {
    "id": "624113",
    "title": "Knorr Good noodles groente 6-pack",
+   "brand": "Knorr",
    "unit": "6 stuks",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 4.64,
@@ -1604,6 +1737,7 @@
   {
    "id": "417518",
    "title": "Santa Maria Tortilla wraps original 6x large",
+   "brand": "Santa Maria",
    "unit": "371 g",
    "category": "Pasta, rijst, wereldkeuken",
    "price": 1.75,
@@ -1616,6 +1750,7 @@
   {
    "id": "192859",
    "title": "AH Scharrel gerookte kipfilet",
+   "brand": "AH",
    "unit": "ca. 125 g",
    "category": "Vleeswaren",
    "price": 2.39,
@@ -1628,6 +1763,7 @@
   {
    "id": "80568",
    "title": "AH Hutspot",
+   "brand": "AH",
    "unit": "500 g",
    "category": "Groente, aardappelen",
    "price": 1.25,
@@ -1640,6 +1776,7 @@
   {
    "id": "218641",
    "title": "AH Biologisch Rode bieten gekookt",
+   "brand": "AH Biologisch",
    "unit": "500 g",
    "category": "Groente, aardappelen",
    "price": 0.99,
@@ -1652,6 +1789,7 @@
   {
    "id": "229807",
    "title": "Lay's Bugles nacho cheese",
+   "brand": "Lay's",
    "unit": "125 g",
    "category": "Borrel, chips, snacks",
    "price": 1.5,
@@ -1664,6 +1802,7 @@
   {
    "id": "607810",
    "title": "Starbucks Nespresso house blend lungo caps 14-pack",
+   "brand": "Starbucks",
    "unit": "14 stuks",
    "category": "Koffie, thee",
    "price": 45.94,
@@ -1676,6 +1815,7 @@
   {
    "id": "496999",
    "title": "Lipton Ice tea green 4-pack",
+   "brand": "Lipton",
    "unit": "4 x 0,25 l",
    "category": "Frisdrank, sappen, water",
    "price": 2.5,
@@ -1688,6 +1828,7 @@
   {
    "id": "169797",
    "title": "AH Avocado",
+   "brand": "AH",
    "unit": "per stuk",
    "category": "Groente, aardappelen",
    "price": 1.0,
@@ -1700,6 +1841,7 @@
   {
    "id": "2465",
    "title": "Chocomel Vol",
+   "brand": "Chocomel",
    "unit": "1 l",
    "category": "Zuivel, eieren",
    "price": 1.66,
@@ -1712,6 +1854,7 @@
   {
    "id": "2466",
    "title": "Chocomel Halfvol",
+   "brand": "Chocomel",
    "unit": "1 l",
    "category": "Zuivel, eieren",
    "price": 1.83,
@@ -1724,6 +1867,7 @@
   {
    "id": "67828",
    "title": "Chocomel 0% suiker toegevoegd",
+   "brand": "Chocomel",
    "unit": "1 l",
    "category": "Zuivel, eieren",
    "price": 1.79,
@@ -1736,6 +1880,7 @@
   {
    "id": "188474",
    "title": "AH Biologisch Conference schaal",
+   "brand": "AH Biologisch",
    "unit": "4 stuks",
    "category": "Fruit, verse sappen",
    "price": 2.0,
@@ -1748,6 +1893,7 @@
   {
    "id": "220747",
    "title": "Hero Jam aardbeien",
+   "brand": "Hero",
    "unit": "600 g",
    "category": "Ontbijtgranen, beleg",
    "price": 3.66,
@@ -1760,6 +1906,7 @@
   {
    "id": "217297",
    "title": "AH Groene pesto",
+   "brand": "AH",
    "unit": "90 g",
    "category": "Borrel, chips, snacks",
    "price": 2.0,
@@ -1772,6 +1919,7 @@
   {
    "id": "3579",
    "title": "Calvé Pindakaas pot",
+   "brand": "Calvé",
    "unit": "350 g",
    "category": "Ontbijtgranen, beleg",
    "price": 2.33,
@@ -1784,6 +1932,7 @@
   {
    "id": "608619",
    "title": "Calvé Pindakaas pot 3-pack",
+   "brand": "Calvé",
    "unit": "3 stuks",
    "category": "Ontbijtgranen, beleg",
    "price": 6.98,
@@ -1796,6 +1945,7 @@
   {
    "id": "608894",
    "title": "Unox Romige tomatensoep 6-pack",
+   "brand": "Unox",
    "unit": "6 stuks",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 13.96,
@@ -1808,6 +1958,7 @@
   {
    "id": "608882",
    "title": "Unox Hollandse erwtensoep 6-pack",
+   "brand": "Unox",
    "unit": "6 stuks",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 13.16,
@@ -1820,6 +1971,7 @@
   {
    "id": "630305",
    "title": "Dreft Afwasmiddel max power original 6-pack",
+   "brand": "Dreft",
    "unit": "6 stuks",
    "category": "Huishouden",
    "price": 19.97,
@@ -1832,6 +1984,7 @@
   {
    "id": "220739",
    "title": "Calvé Pindakaas pot",
+   "brand": "Calvé",
    "unit": "650 g",
    "category": "Ontbijtgranen, beleg",
    "price": 3.17,
@@ -1844,6 +1997,7 @@
   {
    "id": "3017",
    "title": "Fristi Rood fruitsmaak",
+   "brand": "Fristi",
    "unit": "1 l",
    "category": "Zuivel, eieren",
    "price": 1.53,
@@ -1856,6 +2010,7 @@
   {
    "id": "625722",
    "title": "Robijn Wasverzachter morgenfris 3-pack",
+   "brand": "Robijn",
    "unit": "3 stuks",
    "category": "Huishouden",
    "price": 13.98,
@@ -1868,6 +2023,7 @@
   {
    "id": "608864",
    "title": "Unox Chinese tomatensoep 6-pack",
+   "brand": "Unox",
    "unit": "6 stuks",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 15.96,
@@ -1880,6 +2036,7 @@
   {
    "id": "477910",
    "title": "AH Clemont rouge 60+",
+   "brand": "AH",
    "unit": "150 g",
    "category": "Kaas",
    "price": 2.0,
@@ -1892,6 +2049,7 @@
   {
    "id": "624037",
    "title": "Calvé Pindakaas pot 3pack",
+   "brand": "Calvé",
    "unit": "3 stuks",
    "category": "Ontbijtgranen, beleg",
    "price": 9.5,
@@ -1904,6 +2062,7 @@
   {
    "id": "612334",
    "title": "Honig Basis voor macaroni en spaghetti 3-pack",
+   "brand": "Honig",
    "unit": "3 stuks",
    "category": "Pasta, rijst, wereldkeuken",
    "price": 3.98,
@@ -1916,6 +2075,7 @@
   {
    "id": "588920",
    "title": "Nutella Hazelnootpasta",
+   "brand": "Nutella",
    "unit": "350 g",
    "category": "Ontbijtgranen, beleg",
    "price": 2.66,
@@ -1928,6 +2088,7 @@
   {
    "id": "389243",
    "title": "Bolletje Schuddebuikjes speculaas",
+   "brand": "Bolletje",
    "unit": "300 g",
    "category": "Ontbijtgranen, beleg",
    "price": 1.59,
@@ -1940,6 +2101,7 @@
   {
    "id": "493645",
    "title": "De Ruijter Chocoladehagel puur",
+   "brand": "De Ruijter",
    "unit": "390 g",
    "category": "Ontbijtgranen, beleg",
    "price": 2.5,
@@ -1952,6 +2114,7 @@
   {
    "id": "32847",
    "title": "Calvé Pindakaas stukjes pinda",
+   "brand": "Calvé",
    "unit": "350 g",
    "category": "Ontbijtgranen, beleg",
    "price": 2.37,
@@ -1964,6 +2127,7 @@
   {
    "id": "608621",
    "title": "Calvé Pindakaas stukjes pinda 3-pack",
+   "brand": "Calvé",
    "unit": "3 stuks",
    "category": "Ontbijtgranen, beleg",
    "price": 7.1,
@@ -1976,6 +2140,7 @@
   {
    "id": "626653",
    "title": "Nutella Hazelnootpasta 3-pack",
+   "brand": "Nutella",
    "unit": "3 stuks",
    "category": "Ontbijtgranen, beleg",
    "price": 7.98,
@@ -1988,6 +2153,7 @@
   {
    "id": "66027",
    "title": "Fristi Rood fruitsmaak 0% suiker toegevoegd",
+   "brand": "Fristi",
    "unit": "1 l",
    "category": "Zuivel, eieren",
    "price": 1.66,
@@ -2000,6 +2166,7 @@
   {
    "id": "520318",
    "title": "AH Verse ananas",
+   "brand": "AH",
    "unit": "150 g",
    "category": "Fruit, verse sappen",
    "price": 1.67,
@@ -2012,6 +2179,7 @@
   {
    "id": "598492",
    "title": "AH Banaan spelt pancakes 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Maaltijden, salades",
    "price": 4.78,
@@ -2024,6 +2192,7 @@
   {
    "id": "608885",
    "title": "Unox Klassieke tomatensoep 6-pack",
+   "brand": "Unox",
    "unit": "6 stuks",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 18.76,
@@ -2036,6 +2205,7 @@
   {
    "id": "2390",
    "title": "Bonne Maman Aardbeien confiture",
+   "brand": "Bonne Maman",
    "unit": "370 g",
    "category": "Ontbijtgranen, beleg",
    "price": 2.26,
@@ -2048,6 +2218,7 @@
   {
    "id": "612182",
    "title": "De Ruijter Chocoladehagel puur 3-pack",
+   "brand": "De Ruijter",
    "unit": "3 stuks",
    "category": "Ontbijtgranen, beleg",
    "price": 7.5,
@@ -2060,6 +2231,7 @@
   {
    "id": "572638",
    "title": "Milner Jong belegen 35+ plakken",
+   "brand": "Milner",
    "unit": "150 g",
    "category": "Kaas",
    "price": 2.0,
@@ -2072,6 +2244,7 @@
   {
    "id": "220740",
    "title": "Calvé Pindakaas met stukjes pinda",
+   "brand": "Calvé",
    "unit": "650 g",
    "category": "Ontbijtgranen, beleg",
    "price": 3.19,
@@ -2084,6 +2257,7 @@
   {
    "id": "609547",
    "title": "Milner Jong belegen 30+ plakken 2-pack",
+   "brand": "Milner",
    "unit": "2 stuks",
    "category": "Kaas",
    "price": 3.99,
@@ -2096,6 +2270,7 @@
   {
    "id": "209792",
    "title": "Chocomel Vol voordeelpak",
+   "brand": "Chocomel",
    "unit": "1,5 l",
    "category": "Zuivel, eieren",
    "price": 2.33,
@@ -2108,6 +2283,7 @@
   {
    "id": "519034",
    "title": "Lipton Ice tea green zero sugar",
+   "brand": "Lipton",
    "unit": "1,5 l",
    "category": "Frisdrank, sappen, water",
    "price": 2.5,
@@ -2120,6 +2296,7 @@
   {
    "id": "3826",
    "title": "Blue Band Halvarine palmolievrij voordeelpak",
+   "brand": "Blue Band",
    "unit": "500 g",
    "category": "Zuivel, eieren",
    "price": 1.49,
@@ -2132,6 +2309,7 @@
   {
    "id": "211783",
    "title": "Lipton Ice tea sparkling zero sugar",
+   "brand": "Lipton",
    "unit": "1,5 l",
    "category": "Frisdrank, sappen, water",
    "price": 2.5,
@@ -2144,6 +2322,7 @@
   {
    "id": "590524",
    "title": "Keter Southwood 643L",
+   "brand": "Keter",
    "unit": "per stuk",
    "category": "AH Voordeelshop",
    "price": 149.0,
@@ -2156,6 +2335,7 @@
   {
    "id": "415225",
    "title": "Lipton Ice tea peach",
+   "brand": "Lipton",
    "unit": "1,5 l",
    "category": "Frisdrank, sappen, water",
    "price": 2.5,
@@ -2168,6 +2348,7 @@
   {
    "id": "412158",
    "title": "Oatly! Haver barista edition",
+   "brand": "Oatly!",
    "unit": "1 l",
    "category": "Vegetarisch, vegan en plantaardig",
    "price": 2.0,
@@ -2180,6 +2361,7 @@
   {
    "id": "611232",
    "title": "Oatly! Haver barista edition 4-pack",
+   "brand": "Oatly!",
    "unit": "4 stuks",
    "category": "Vegetarisch, vegan en plantaardig",
    "price": 7.98,
@@ -2192,6 +2374,7 @@
   {
    "id": "570853",
    "title": "Oatly! Biologische barista haver",
+   "brand": "Oatly!",
    "unit": "1 l",
    "category": "Vegetarisch, vegan en plantaardig",
    "price": 2.0,
@@ -2204,6 +2387,7 @@
   {
    "id": "611231",
    "title": "Oatly! Bio barista haver 4-pack",
+   "brand": "Oatly!",
    "unit": "4 stuks",
    "category": "Vegetarisch, vegan en plantaardig",
    "price": 7.98,
@@ -2216,6 +2400,7 @@
   {
    "id": "446408",
    "title": "AH Les pains triomphe heel",
+   "brand": "AH",
    "unit": "per stuk",
    "category": "Bakkerij",
    "price": 1.75,
@@ -2228,6 +2413,7 @@
   {
    "id": "446405",
    "title": "AH Les pains bastille heel",
+   "brand": "AH",
    "unit": "per stuk",
    "category": "Bakkerij",
    "price": 1.75,
@@ -2240,6 +2426,7 @@
   {
    "id": "141",
    "title": "AH Galia meloen",
+   "brand": "AH",
    "unit": "per stuk",
    "category": "Fruit, verse sappen",
    "price": 2.09,
@@ -2252,6 +2439,7 @@
   {
    "id": "426004",
    "title": "AH Biologisch Flespompoen",
+   "brand": "AH Biologisch",
    "unit": "per stuk",
    "category": "Groente, aardappelen",
    "price": 2.09,
@@ -2264,6 +2452,7 @@
   {
    "id": "221526",
    "title": "AH Mini watermeloen",
+   "brand": "AH",
    "unit": "per stuk",
    "category": "Fruit, verse sappen",
    "price": 2.79,
@@ -2276,6 +2465,7 @@
   {
    "id": "107671",
    "title": "AH Cantaloupe meloen",
+   "brand": "AH",
    "unit": "per stuk",
    "category": "Fruit, verse sappen",
    "price": 2.09,
@@ -2288,6 +2478,7 @@
   {
    "id": "579829",
    "title": "Robijn Klein & krachtig color wasmiddel 2-pack",
+   "brand": "Robijn",
    "unit": "2 stuks",
    "category": "Huishouden",
    "price": 27.43,
@@ -2300,6 +2491,7 @@
   {
    "id": "376545",
    "title": "AH Ei salade",
+   "brand": "AH",
    "unit": "175 g",
    "category": "Borrel, chips, snacks",
    "price": 1.88,
@@ -2312,6 +2504,7 @@
   {
    "id": "569661",
    "title": "Robijn K&K color wasmiddel 4-pack",
+   "brand": "Robijn",
    "unit": "4 stuks",
    "category": "Huishouden",
    "price": 54.85,
@@ -2324,6 +2517,7 @@
   {
    "id": "585725",
    "title": "AH Mandarijnen met blad",
+   "brand": "AH",
    "unit": "650 g",
    "category": "Fruit, verse sappen",
    "price": 2.0,
@@ -2336,6 +2530,7 @@
   {
    "id": "607811",
    "title": "Starbucks Nespresso house blend lungo caps 4-pack",
+   "brand": "Starbucks",
    "unit": "4 stuks",
    "category": "Koffie, thee",
    "price": 13.98,
@@ -2348,6 +2543,7 @@
   {
    "id": "610153",
    "title": "Leffe Blond 0.0% 24-pack",
+   "brand": "Leffe",
    "unit": "4 stuks",
    "category": "Bier, wijn, aperitieven",
    "price": 19.01,
@@ -2360,6 +2556,7 @@
   {
    "id": "531003",
    "title": "Karvan Cévitam Original grenadine siroop",
+   "brand": "Karvan Cévitam",
    "unit": "0,6 l",
    "category": "Frisdrank, sappen, water",
    "price": 3.0,
@@ -2372,6 +2569,7 @@
   {
    "id": "531004",
    "title": "Karvan Cévitam Original framboos siroop",
+   "brand": "Karvan Cévitam",
    "unit": "0,6 l",
    "category": "Frisdrank, sappen, water",
    "price": 3.0,
@@ -2384,6 +2582,7 @@
   {
    "id": "530992",
    "title": "Karvan Cévitam Zero aardbei siroop",
+   "brand": "Karvan Cévitam",
    "unit": "0,6 l",
    "category": "Frisdrank, sappen, water",
    "price": 3.0,
@@ -2396,6 +2595,7 @@
   {
    "id": "612355",
    "title": "Karvan Cévitam Original grenadine siroop 6-pack",
+   "brand": "Karvan Cévitam",
    "unit": "6 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 17.97,
@@ -2408,6 +2608,7 @@
   {
    "id": "605840",
    "title": "Dreft Platinum+ vaatwascapsules citroen 4-pack",
+   "brand": "Dreft",
    "unit": "4 stuks",
    "category": "Huishouden",
    "price": 41.97,
@@ -2420,6 +2621,7 @@
   {
    "id": "4076",
    "title": "AH Winterpeen",
+   "brand": "AH",
    "unit": "1 kg",
    "category": "Groente, aardappelen",
    "price": 0.99,
@@ -2432,6 +2634,7 @@
   {
    "id": "2606",
    "title": "AH Goudse oud 48+ plakken",
+   "brand": "AH",
    "unit": "160 g",
    "category": "Kaas",
    "price": 2.75,
@@ -2444,6 +2647,7 @@
   {
    "id": "31392",
    "title": "AH Bapao rundvlees",
+   "brand": "AH",
    "unit": "115 g",
    "category": "Maaltijden, salades",
    "price": 0.92,
@@ -2456,6 +2660,7 @@
   {
    "id": "33018",
    "title": "AH Bapao kip",
+   "brand": "AH",
    "unit": "115 g",
    "category": "Maaltijden, salades",
    "price": 0.92,
@@ -2468,6 +2673,7 @@
   {
    "id": "531001",
    "title": "Karvan Cévitam Original aardbei siroop",
+   "brand": "Karvan Cévitam",
    "unit": "0,6 l",
    "category": "Frisdrank, sappen, water",
    "price": 3.0,
@@ -2480,6 +2686,7 @@
   {
    "id": "612349",
    "title": "Karvan Cévitam Original aardbei siroop 6-pack",
+   "brand": "Karvan Cévitam",
    "unit": "6 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 17.97,
@@ -2492,6 +2699,7 @@
   {
    "id": "440336",
    "title": "AH Roasted ham",
+   "brand": "AH",
    "unit": "ca. 110 g",
    "category": "Vleeswaren",
    "price": 2.49,
@@ -2504,6 +2712,7 @@
   {
    "id": "120328",
    "title": "AH Bapao kipsate",
+   "brand": "AH",
    "unit": "115 g",
    "category": "Maaltijden, salades",
    "price": 0.92,
@@ -2516,6 +2725,7 @@
   {
    "id": "440358",
    "title": "AH Scharrel flinterdunne kipfilet",
+   "brand": "AH",
    "unit": "ca. 110 g",
    "category": "Vleeswaren",
    "price": 2.39,
@@ -2528,6 +2738,7 @@
   {
    "id": "531876",
    "title": "AH Scharrel krokante kipfiletburger 2 stuks",
+   "brand": "AH",
    "unit": "200 g",
    "category": "Vlees",
    "price": 2.5,
@@ -2540,6 +2751,7 @@
   {
    "id": "619722",
    "title": "AH Scharrel krokant kipfiletburger 2 st 2pk",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Vlees",
    "price": 5.0,
@@ -2552,6 +2764,7 @@
   {
    "id": "619724",
    "title": "AH Scharrel krokante kipfiletburger 2st 4pk",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Vlees",
    "price": 10.0,
@@ -2564,6 +2777,7 @@
   {
    "id": "502305",
    "title": "AH Snoepgroente komkommer",
+   "brand": "AH",
    "unit": "230 g",
    "category": "Groente, aardappelen",
    "price": 1.67,
@@ -2576,6 +2790,7 @@
   {
    "id": "533081",
    "title": "AH Kipfilethaasjes",
+   "brand": "AH",
    "unit": "300 g",
    "category": "Vlees",
    "price": 3.99,
@@ -2588,6 +2803,7 @@
   {
    "id": "619764",
    "title": "AH Kipfilethaasjes 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Vlees",
    "price": 11.97,
@@ -2600,6 +2816,7 @@
   {
    "id": "619765",
    "title": "AH Kipfilethaasjes 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Vlees",
    "price": 15.96,
@@ -2612,6 +2829,7 @@
   {
    "id": "619766",
    "title": "AH Kipfilethaasjes 6-pack",
+   "brand": "AH",
    "unit": "6 stuks",
    "category": "Vlees",
    "price": 23.94,
@@ -2624,6 +2842,7 @@
   {
    "id": "502289",
    "title": "AH Snoepgroente paprikamix",
+   "brand": "AH",
    "unit": "175 g",
    "category": "Groente, aardappelen",
    "price": 1.67,
@@ -2636,6 +2855,7 @@
   {
    "id": "184957",
    "title": "AH Biologisch Gala schaal",
+   "brand": "AH Biologisch",
    "unit": "4 stuks",
    "category": "Fruit, verse sappen",
    "price": 2.0,
@@ -2648,6 +2868,7 @@
   {
    "id": "520805",
    "title": "AH Snoepgroente tomatenmix",
+   "brand": "AH",
    "unit": "250 g",
    "category": "Groente, aardappelen",
    "price": 1.67,
@@ -2660,6 +2881,7 @@
   {
    "id": "614638",
    "title": "AH Biologisch Snoepgroente tomaat",
+   "brand": "AH Biologisch",
    "unit": "200 g",
    "category": "Groente, aardappelen",
    "price": 1.67,
@@ -2672,6 +2894,7 @@
   {
    "id": "478021",
    "title": "AH Franse roombrie 60+",
+   "brand": "AH",
    "unit": "155 g",
    "category": "Kaas",
    "price": 2.0,
@@ -2684,6 +2907,7 @@
   {
    "id": "531867",
    "title": "AH Scharrel kip cordon bleu 2 stuks",
+   "brand": "AH",
    "unit": "250 g",
    "category": "Vlees",
    "price": 2.5,
@@ -2696,6 +2920,7 @@
   {
    "id": "619682",
    "title": "AH Scharrel kip cordon bleu 2 stuks 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Vlees",
    "price": 5.0,
@@ -2708,6 +2933,7 @@
   {
    "id": "619684",
    "title": "AH Scharrel kip cordon bleu 2 stuks 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Vlees",
    "price": 10.0,
@@ -2720,6 +2946,7 @@
   {
    "id": "533082",
    "title": "AH Scharrel kipschnitzel 2 stuks",
+   "brand": "AH",
    "unit": "205 g",
    "category": "Vlees",
    "price": 2.5,
@@ -2732,6 +2959,7 @@
   {
    "id": "619803",
    "title": "AH Scharrel kipschnitzel 2 stuks 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Vlees",
    "price": 5.0,
@@ -2744,6 +2972,7 @@
   {
    "id": "619804",
    "title": "AH Scharrel kipschnitzel 2 stuks 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Vlees",
    "price": 10.0,
@@ -2756,6 +2985,7 @@
   {
    "id": "505580",
    "title": "AH Cremepaté",
+   "brand": "AH",
    "unit": "80 g",
    "category": "Vleeswaren",
    "price": 1.25,
@@ -2768,6 +2998,7 @@
   {
    "id": "93224",
    "title": "AH Mango",
+   "brand": "AH",
    "unit": "per stuk",
    "category": "Fruit, verse sappen",
    "price": 1.49,
@@ -2780,6 +3011,7 @@
   {
    "id": "129993",
    "title": "AH Zoete kleine appeltjes",
+   "brand": "AH",
    "unit": "1 kg",
    "category": "Fruit, verse sappen",
    "price": 2.24,
@@ -2792,6 +3024,7 @@
   {
    "id": "130257",
    "title": "AH Biologisch Spekreepjes gerookt",
+   "brand": "AH Biologisch",
    "unit": "200 g",
    "category": "Vlees",
    "price": 3.74,
@@ -2804,6 +3037,7 @@
   {
    "id": "130250",
    "title": "AH Spekreepjes gerookt",
+   "brand": "AH",
    "unit": "250 g",
    "category": "Vlees",
    "price": 3.74,
@@ -2816,6 +3050,7 @@
   {
    "id": "58082",
    "title": "AH Biologisch Roomboter ongezouten",
+   "brand": "AH Biologisch",
    "unit": "250 g",
    "category": "Zuivel, eieren",
    "price": 2.17,
@@ -2828,6 +3063,7 @@
   {
    "id": "618237",
    "title": "AH Biologisch Roomboter ongezouten 2-pack",
+   "brand": "AH Biologisch",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 4.33,
@@ -2840,6 +3076,7 @@
   {
    "id": "165965",
    "title": "Oreo Original",
+   "brand": "Oreo",
    "unit": "154 g",
    "category": "Koek, snoep, chocolade",
    "price": 0.89,
@@ -2852,6 +3089,7 @@
   {
    "id": "130255",
    "title": "AH Mager spekblokjes",
+   "brand": "AH",
    "unit": "250 g",
    "category": "Vlees",
    "price": 3.44,
@@ -2864,6 +3102,7 @@
   {
    "id": "611557",
    "title": "Oreo Original 6-pack",
+   "brand": "Oreo",
    "unit": "6 stuks",
    "category": "Koek, snoep, chocolade",
    "price": 5.35,
@@ -2876,6 +3115,7 @@
   {
    "id": "611556",
    "title": "Oreo Original 2-pack",
+   "brand": "Oreo",
    "unit": "2 stuks",
    "category": "Koek, snoep, chocolade",
    "price": 1.78,
@@ -2888,6 +3128,7 @@
   {
    "id": "572362",
    "title": "Oreo Original koekjes 3-pack",
+   "brand": "Oreo",
    "unit": "3 stuks",
    "category": "Koek, snoep, chocolade",
    "price": 2.68,
@@ -2900,6 +3141,7 @@
   {
    "id": "127487",
    "title": "AH Roomboter ongezouten",
+   "brand": "AH",
    "unit": "250 g",
    "category": "Zuivel, eieren",
    "price": 1.72,
@@ -2912,6 +3154,7 @@
   {
    "id": "608620",
    "title": "Calvé Pindakaas pot 4-pack",
+   "brand": "Calvé",
    "unit": "4 stuks",
    "category": "Ontbijtgranen, beleg",
    "price": 10.47,
@@ -2924,6 +3167,7 @@
   {
    "id": "600996",
    "title": "AH Biologisch Zoete kleine appeltjes",
+   "brand": "AH Biologisch",
    "unit": "1 kg",
    "category": "Fruit, verse sappen",
    "price": 3.29,
@@ -2936,6 +3180,7 @@
   {
    "id": "474625",
    "title": "Almhof Choco met echte slagroom original",
+   "brand": "Almhof",
    "unit": "180 g",
    "category": "Zuivel, eieren",
    "price": 1.19,
@@ -2948,6 +3193,7 @@
   {
    "id": "397800",
    "title": "Aviko Supercrunch airfryer pommes frites",
+   "brand": "Aviko",
    "unit": "750 g",
    "category": "Diepvries",
    "price": 1.94,
@@ -2960,6 +3206,7 @@
   {
    "id": "471466",
    "title": "AH Roomboter croissants",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Diepvries",
    "price": 2.54,
@@ -2972,6 +3219,7 @@
   {
    "id": "624120",
    "title": "Knorr Good noodles kip 4-pack",
+   "brand": "Knorr",
    "unit": "4 stuks",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 3.57,
@@ -2984,6 +3232,7 @@
   {
    "id": "203861",
    "title": "AH Frambozen",
+   "brand": "AH",
    "unit": "225 g",
    "category": "Fruit, verse sappen",
    "price": 2.99,
@@ -2996,6 +3245,7 @@
   {
    "id": "625100",
    "title": "Glorix Dikke bleek 6-pack",
+   "brand": "Glorix",
    "unit": "6 stuks",
    "category": "Huishouden",
    "price": 9.67,
@@ -3008,6 +3258,7 @@
   {
    "id": "618731",
    "title": "AH Roomboter croissants 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Diepvries",
    "price": 5.08,
@@ -3020,6 +3271,7 @@
   {
    "id": "611910",
    "title": "Aquafresh Fresh & minty bescherming tandpasta 6pck",
+   "brand": "Aquafresh",
    "unit": "6 stuks",
    "category": "Drogisterij",
    "price": 11.2,
@@ -3032,6 +3284,7 @@
   {
    "id": "618732",
    "title": "AH Roomboter croissants 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Diepvries",
    "price": 10.17,
@@ -3044,6 +3297,7 @@
   {
    "id": "607679",
    "title": "AH Roomboter croissants 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Bakkerij",
    "price": 7.63,
@@ -3056,6 +3310,7 @@
   {
    "id": "169184",
    "title": "Aviko Supercrunch originals Franse friet",
+   "brand": "Aviko",
    "unit": "750 g",
    "category": "Diepvries",
    "price": 1.94,
@@ -3068,6 +3323,7 @@
   {
    "id": "187533",
    "title": "Almhof Volle kwark spaanse sinaasappel",
+   "brand": "Almhof",
    "unit": "500 g",
    "category": "Zuivel, eieren",
    "price": 2.24,
@@ -3080,6 +3336,7 @@
   {
    "id": "417063",
    "title": "AH Bakkersbollen wit",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Bakkerij",
    "price": 1.5,
@@ -3092,6 +3349,7 @@
   {
    "id": "624119",
    "title": "Knorr Good noodles kip 4pack",
+   "brand": "Knorr",
    "unit": "4 stuks",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 6.57,
@@ -3104,6 +3362,7 @@
   {
    "id": "386875",
    "title": "Etos Dames scheerapparaat 5-blads",
+   "brand": "Etos",
    "unit": "2 stuks",
    "category": "Drogisterij",
    "price": 5.24,
@@ -3116,6 +3375,7 @@
   {
    "id": "506602",
    "title": "Lay's Hamka's original",
+   "brand": "Lay's",
    "unit": "125 g",
    "category": "Borrel, chips, snacks",
    "price": 1.5,
@@ -3128,6 +3388,7 @@
   {
    "id": "624038",
    "title": "Calvé Pindakaas pot 4pack",
+   "brand": "Calvé",
    "unit": "4 stuks",
    "category": "Ontbijtgranen, beleg",
    "price": 14.25,
@@ -3140,6 +3401,7 @@
   {
    "id": "474188",
    "title": "Aviko Supercrunch airfryer dunne friet",
+   "brand": "Aviko",
    "unit": "750 g",
    "category": "Diepvries",
    "price": 2.17,
@@ -3152,6 +3414,7 @@
   {
    "id": "142577",
    "title": "Oreo Covered Wit 246 gr 10ca",
+   "brand": "Oreo",
    "unit": "6 x 2 stuks",
    "category": "Koek, snoep, chocolade",
    "price": 2.24,
@@ -3164,6 +3427,7 @@
   {
    "id": "210145",
    "title": "Heineken Premium pilsener krat",
+   "brand": "Heineken",
    "unit": "24 x 0,3 l",
    "category": "Bier, wijn, aperitieven",
    "price": 14.99,
@@ -3176,6 +3440,7 @@
   {
    "id": "486703",
    "title": "AH Goudse jong belegen 48+ stuk",
+   "brand": "AH",
    "unit": "ca. 535 g",
    "category": "Kaas",
    "price": 5.52,
@@ -3188,6 +3453,7 @@
   {
    "id": "600578",
    "title": "Oreo enrobed white koekjes 2-pack",
+   "brand": "Oreo",
    "unit": "2 stuks",
    "category": "Koek, snoep, chocolade",
    "price": 4.48,
@@ -3200,6 +3466,7 @@
   {
    "id": "193236",
    "title": "AH Roomboter ongezouten",
+   "brand": "AH",
    "unit": "250 g",
    "category": "Zuivel, eieren",
    "price": 1.94,
@@ -3212,6 +3479,7 @@
   {
    "id": "63842",
    "title": "Almhof Roomyoghurt perzik maracuja",
+   "brand": "Almhof",
    "unit": "500 g",
    "category": "Zuivel, eieren",
    "price": 1.94,
@@ -3224,6 +3492,7 @@
   {
    "id": "436453",
    "title": "Doritos Nacho cheese",
+   "brand": "Doritos",
    "unit": "272 g",
    "category": "Borrel, chips, snacks",
    "price": 2.25,
@@ -3236,6 +3505,7 @@
   {
    "id": "611555",
    "title": "Oreo Koekjes omhuld witte chocosmaak 3-pack",
+   "brand": "Oreo",
    "unit": "3 stuks",
    "category": "Koek, snoep, chocolade",
    "price": 6.73,
@@ -3248,6 +3518,7 @@
   {
    "id": "558307",
    "title": "AH Biologisch Grasboter makkelijk smeerbaar ongezouten",
+   "brand": "AH Biologisch",
    "unit": "250 g",
    "category": "Zuivel, eieren",
    "price": 2.54,
@@ -3260,6 +3531,7 @@
   {
    "id": "222828",
    "title": "Tripel Karmeliet Bier",
+   "brand": "Tripel Karmeliet",
    "unit": "0,75 l",
    "category": "Bier, wijn, aperitieven",
    "price": 4.99,
@@ -3272,6 +3544,7 @@
   {
    "id": "613279",
    "title": "Cheetos Nibbit sticks",
+   "brand": "Cheetos",
    "unit": "160 g",
    "category": "Borrel, chips, snacks",
    "price": 2.25,
@@ -3284,6 +3557,7 @@
   {
    "id": "608622",
    "title": "Calvé Pindakaas stukjes pinda 4-pack",
+   "brand": "Calvé",
    "unit": "4 stuks",
    "category": "Ontbijtgranen, beleg",
    "price": 10.65,
@@ -3296,6 +3570,7 @@
   {
    "id": "620021",
    "title": "AH Biologisch Grasboter makkelijk smeerbaar ongezo 2pk",
+   "brand": "AH Biologisch",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 5.08,
@@ -3308,6 +3583,7 @@
   {
    "id": "384052",
    "title": "Almhof Hoekje choco balls naturel yoghurt",
+   "brand": "Almhof",
    "unit": "150 g",
    "category": "Zuivel, eieren",
    "price": 1.12,
@@ -3320,6 +3596,7 @@
   {
    "id": "2090",
    "title": "Grand' Italia Spaghetti tradizionali",
+   "brand": "Grand' Italia",
    "unit": "500 g",
    "category": "Pasta, rijst, wereldkeuken",
    "price": 1.19,
@@ -3332,6 +3609,7 @@
   {
    "id": "619276",
    "title": "AH Tonijnsalade 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Vis",
    "price": 6.74,
@@ -3344,6 +3622,7 @@
   {
    "id": "46529",
    "title": "Pickwick Spices winter glow zwarte thee",
+   "brand": "Pickwick",
    "unit": "20 stuks",
    "category": "Koffie, thee",
    "price": 1.64,
@@ -3356,6 +3635,7 @@
   {
    "id": "419867",
    "title": "Almhof Volle kwark aardbei",
+   "brand": "Almhof",
    "unit": "500 g",
    "category": "Zuivel, eieren",
    "price": 2.24,
@@ -3368,6 +3648,7 @@
   {
    "id": "624111",
    "title": "Knorr Good noodles groente 4-pack",
+   "brand": "Knorr",
    "unit": "4 stuks",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 3.57,
@@ -3380,6 +3661,7 @@
   {
    "id": "563343",
    "title": "AH Pancetta blokjes",
+   "brand": "AH",
    "unit": "100 g",
    "category": "Vlees",
    "price": 1.94,
@@ -3392,6 +3674,7 @@
   {
    "id": "33721",
    "title": "Almhof Volle kwark vanille",
+   "brand": "Almhof",
    "unit": "500 g",
    "category": "Zuivel, eieren",
    "price": 2.24,
@@ -3404,6 +3687,7 @@
   {
    "id": "520217",
    "title": "Müller Mullermilk banaan smaak",
+   "brand": "Müller",
    "unit": "378 ml",
    "category": "Zuivel, eieren",
    "price": 1.49,
@@ -3416,6 +3700,7 @@
   {
    "id": "447316",
    "title": "AH Excellent Feest stolletje",
+   "brand": "AH Excellent",
    "unit": "100 g",
    "category": "Kerst",
    "price": 0.59,
@@ -3428,6 +3713,7 @@
   {
    "id": "399891",
    "title": "Haribo Starmix",
+   "brand": "Haribo",
    "unit": "250 g",
    "category": "Koek, snoep, chocolade",
    "price": 1.69,
@@ -3440,6 +3726,7 @@
   {
    "id": "173815",
    "title": "Aviko Aardappelbolletjes",
+   "brand": "Aviko",
    "unit": "600 g",
    "category": "Diepvries",
    "price": 1.87,
@@ -3452,6 +3739,7 @@
   {
    "id": "449847",
    "title": "AH Bakkersbol vezelrijk",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Bakkerij",
    "price": 1.5,
@@ -3464,6 +3752,7 @@
   {
    "id": "474626",
    "title": "Almhof Choco met echte slagroom wit-vanille",
+   "brand": "Almhof",
    "unit": "180 g",
    "category": "Zuivel, eieren",
    "price": 1.19,
@@ -3476,6 +3765,7 @@
   {
    "id": "493085",
    "title": "Almhof Choco met echte slagroom karamel",
+   "brand": "Almhof",
    "unit": "180 g",
    "category": "Zuivel, eieren",
    "price": 1.19,
@@ -3488,6 +3778,7 @@
   {
    "id": "519526",
    "title": "AH Terra Plantaardige spekjes",
+   "brand": "AH Terra",
    "unit": "175 g",
    "category": "Vlees",
    "price": 1.42,
@@ -3500,6 +3791,7 @@
   {
    "id": "171425",
    "title": "AH Prei",
+   "brand": "AH",
    "unit": "per stuk",
    "category": "Groente, aardappelen",
    "price": 0.49,
@@ -3512,6 +3804,7 @@
   {
    "id": "490796",
    "title": "AH Snoepgroente tomaat",
+   "brand": "AH",
    "unit": "250 g",
    "category": "Groente, aardappelen",
    "price": 1.67,
@@ -3524,6 +3817,7 @@
   {
    "id": "574596",
    "title": "Lay's Max paprika",
+   "brand": "Lay's",
    "unit": "275 g",
    "category": "Borrel, chips, snacks",
    "price": 2.25,
@@ -3536,6 +3830,7 @@
   {
    "id": "574349",
    "title": "Lay's Max naturel",
+   "brand": "Lay's",
    "unit": "275 g",
    "category": "Borrel, chips, snacks",
    "price": 2.25,
@@ -3548,6 +3843,7 @@
   {
    "id": "531869",
    "title": "AH Scharrel kip saté schnitzel 2 stuks",
+   "brand": "AH",
    "unit": "250 g",
    "category": "Vlees",
    "price": 2.5,
@@ -3560,6 +3856,7 @@
   {
    "id": "619688",
    "title": "AH Scharrel kip sate schnitzel 2 stuks 2-pk",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Vlees",
    "price": 5.0,
@@ -3572,6 +3869,7 @@
   {
    "id": "619689",
    "title": "AH Scharrel kip sate schnitzel 2 stuks 4pk",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Vlees",
    "price": 10.0,
@@ -3584,6 +3882,7 @@
   {
    "id": "166560",
    "title": "AH Erwtensoep verspakket",
+   "brand": "AH",
    "unit": "6 pers | 90 min",
    "category": "Groente, aardappelen",
    "price": 3.19,
@@ -3596,6 +3895,7 @@
   {
    "id": "611561",
    "title": "Philadelphia Light 3-pack",
+   "brand": "Philadelphia",
    "unit": "3 stuks",
    "category": "Kaas",
    "price": 6.78,
@@ -3608,6 +3908,7 @@
   {
    "id": "389565",
    "title": "LU Mini crackers zout",
+   "brand": "LU",
    "unit": "250 g",
    "category": "Bakkerij",
    "price": 1.75,
@@ -3620,6 +3921,7 @@
   {
    "id": "611529",
    "title": "LU Mini crackers zout 2-pack",
+   "brand": "LU",
    "unit": "2 stuks",
    "category": "Bakkerij",
    "price": 3.49,
@@ -3632,6 +3934,7 @@
   {
    "id": "531875",
    "title": "AH Scharrel krokante kipfiletschnitzel",
+   "brand": "AH",
    "unit": "200 g",
    "category": "Vlees",
    "price": 2.5,
@@ -3644,6 +3947,7 @@
   {
    "id": "614348",
    "title": "Lay's Bugles nacho cheese 3-pack",
+   "brand": "Lay's",
    "unit": "3 stuks",
    "category": "Borrel, chips, snacks",
    "price": 5.24,
@@ -3656,6 +3960,7 @@
   {
    "id": "198386",
    "title": "AH Tomatensoep verspakket",
+   "brand": "AH",
    "unit": "6 pers | 30 min",
    "category": "Groente, aardappelen",
    "price": 3.49,
@@ -3668,6 +3973,7 @@
   {
    "id": "613281",
    "title": "Lay's Bugles nacho cheese",
+   "brand": "Lay's",
    "unit": "170 g",
    "category": "Borrel, chips, snacks",
    "price": 2.25,
@@ -3680,6 +3986,7 @@
   {
    "id": "195842",
    "title": "Red Bull Energy drink suikervrij",
+   "brand": "Red Bull",
    "unit": "250 ml",
    "category": "Frisdrank, sappen, water",
    "price": 1.37,
@@ -3692,6 +3999,7 @@
   {
    "id": "607195",
    "title": "Red Bull Energy drink suikervrij 12-pack",
+   "brand": "Red Bull",
    "unit": "12 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 16.47,
@@ -3704,6 +4012,7 @@
   {
    "id": "375004",
    "title": "Lipton Ice tea green",
+   "brand": "Lipton",
    "unit": "1,5 l",
    "category": "Frisdrank, sappen, water",
    "price": 2.5,
@@ -3716,6 +4025,7 @@
   {
    "id": "455430",
    "title": "AH Finest Red Nederlandse trostomaten",
+   "brand": "AH",
    "unit": "450 g",
    "category": "Groente, aardappelen",
    "price": 2.29,
@@ -3728,6 +4038,7 @@
   {
    "id": "420934",
    "title": "AH Carpaccio",
+   "brand": "AH",
    "unit": "120 g",
    "category": "Vleeswaren",
    "price": 2.99,
@@ -3740,6 +4051,7 @@
   {
    "id": "177754",
    "title": "AH Blauwe bessen",
+   "brand": "AH",
    "unit": "300 g",
    "category": "Fruit, verse sappen",
    "price": 3.99,
@@ -3752,6 +4064,7 @@
   {
    "id": "618240",
    "title": "AH Biologisch Roomboter ongezouten 5-pack",
+   "brand": "AH Biologisch",
    "unit": "5 stuks",
    "category": "Zuivel, eieren",
    "price": 11.56,
@@ -3764,6 +4077,7 @@
   {
    "id": "2432",
    "title": "LU Mini crackers olijfolie & oregano",
+   "brand": "LU",
    "unit": "250 g",
    "category": "Bakkerij",
    "price": 1.75,
@@ -3776,6 +4090,7 @@
   {
    "id": "598411",
    "title": "AH Liefde & Passie Spelt gesneden 4-pack",
+   "brand": "AH Liefde & Passie",
    "unit": "4 stuks",
    "category": "Bakkerij",
    "price": 10.53,
@@ -3788,6 +4103,7 @@
   {
    "id": "614662",
    "title": "Pepsi Zero sugar 10-pack",
+   "brand": "Pepsi",
    "unit": "10 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 19.12,
@@ -3800,6 +4116,7 @@
   {
    "id": "611528",
    "title": "LU Mini crackers olijfolie & oregano 2-pack",
+   "brand": "LU",
    "unit": "2 stuks",
    "category": "Bakkerij",
    "price": 3.49,
@@ -3812,6 +4129,7 @@
   {
    "id": "129242",
    "title": "AH Groene kiwi's",
+   "brand": "AH",
    "unit": "1 kg",
    "category": "Fruit, verse sappen",
    "price": 3.99,
@@ -3824,6 +4142,7 @@
   {
    "id": "614594",
    "title": "Rivella Original 10-pack",
+   "brand": "Rivella",
    "unit": "10 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 21.52,
@@ -3836,6 +4155,7 @@
   {
    "id": "62912",
    "title": "LU Mini crackers naturel",
+   "brand": "LU",
    "unit": "250 g",
    "category": "Bakkerij",
    "price": 1.75,
@@ -3848,6 +4168,7 @@
   {
    "id": "625099",
    "title": "Glorix Dikke bleek 4-pack",
+   "brand": "Glorix",
    "unit": "4 stuks",
    "category": "Huishouden",
    "price": 6.88,
@@ -3860,6 +4181,7 @@
   {
    "id": "611909",
    "title": "Aquafresh Fresh & minty bescherming tandpasta 4pck",
+   "brand": "Aquafresh",
    "unit": "4 stuks",
    "category": "Drogisterij",
    "price": 7.97,
@@ -3872,6 +4194,7 @@
   {
    "id": "614484",
    "title": "Royal Club Tonic classic 0% suiker 10-pack",
+   "brand": "Royal Club",
    "unit": "10 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 19.92,
@@ -3884,6 +4207,7 @@
   {
    "id": "611526",
    "title": "LU Mini crackers naturel 2-pack",
+   "brand": "LU",
    "unit": "2 stuks",
    "category": "Bakkerij",
    "price": 3.49,
@@ -3896,6 +4220,7 @@
   {
    "id": "614361",
    "title": "Lay's Mega box 40-pack",
+   "brand": "Lay's",
    "unit": "2 stuks",
    "category": "Borrel, chips, snacks",
    "price": 12.78,
@@ -3908,6 +4233,7 @@
   {
    "id": "611527",
    "title": "LU Mini crackers naturel 4-pack",
+   "brand": "LU",
    "unit": "4 stuks",
    "category": "Bakkerij",
    "price": 6.98,
@@ -3920,6 +4246,7 @@
   {
    "id": "614516",
    "title": "Royal Club Ginger ale 0% suiker 10-pack",
+   "brand": "Royal Club",
    "unit": "10 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 20.72,
@@ -3932,6 +4259,7 @@
   {
    "id": "198387",
    "title": "AH Groentesoep verspakket",
+   "brand": "AH",
    "unit": "6 pers | 30 min",
    "category": "Groente, aardappelen",
    "price": 3.89,
@@ -3944,6 +4272,7 @@
   {
    "id": "399177",
    "title": "AH Pompoensoep verspakket",
+   "brand": "AH",
    "unit": "6 pers | 35 min",
    "category": "Groente, aardappelen",
    "price": 3.89,
@@ -3956,6 +4285,7 @@
   {
    "id": "610152",
    "title": "Leffe Blond 0.0% 12-pack",
+   "brand": "Leffe",
    "unit": "2 stuks",
    "category": "Bier, wijn, aperitieven",
    "price": 10.86,
@@ -3968,6 +4298,7 @@
   {
    "id": "614331",
    "title": "Duyvis Borrelnootjes cocktail 4-pack",
+   "brand": "Duyvis",
    "unit": "4 stuks",
    "category": "Borrel, chips, snacks",
    "price": 7.52,
@@ -3980,6 +4311,7 @@
   {
    "id": "620023",
    "title": "AH Biologisch Grasboter makkelijk smeerbaar ongezo 5pk",
+   "brand": "AH Biologisch",
    "unit": "5 stuks",
    "category": "Zuivel, eieren",
    "price": 13.56,
@@ -3992,6 +4324,7 @@
   {
    "id": "614339",
    "title": "Duyvis Borrelnootjes provencale 4-pack",
+   "brand": "Duyvis",
    "unit": "4 stuks",
    "category": "Borrel, chips, snacks",
    "price": 7.52,
@@ -4004,6 +4337,7 @@
   {
    "id": "612354",
    "title": "Karvan Cévitam Original grenadine siroop 3-pack",
+   "brand": "Karvan Cévitam",
    "unit": "3 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 10.28,
@@ -4016,6 +4350,7 @@
   {
    "id": "608680",
    "title": "Glorix Power5 ocean wc-blok 2-pack",
+   "brand": "Glorix",
    "unit": "2 stuks",
    "category": "Huishouden",
    "price": 5.84,
@@ -4028,6 +4363,7 @@
   {
    "id": "600445",
    "title": "Karvan Cévitam Original framboos siroop 3-pack",
+   "brand": "Karvan Cévitam",
    "unit": "3 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 10.28,
@@ -4040,6 +4376,7 @@
   {
    "id": "600447",
    "title": "Karvan Cévitam Zero aardbei siroop 3-pack",
+   "brand": "Karvan Cévitam",
    "unit": "3 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 10.28,
@@ -4052,6 +4389,7 @@
   {
    "id": "614392",
    "title": "Quaker Cruesli zero sugar added nuts 4-pack",
+   "brand": "Quaker",
    "unit": "4 stuks",
    "category": "Ontbijtgranen, beleg",
    "price": 12.77,
@@ -4064,6 +4402,7 @@
   {
    "id": "608700",
    "title": "Knorr Cup-a-soup champignoncrème 4-pack",
+   "brand": "Knorr",
    "unit": "4 stuks",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 6.69,
@@ -4076,6 +4415,7 @@
   {
    "id": "614394",
    "title": "Quaker Cruesli zsa chocolate 4-pack",
+   "brand": "Quaker",
    "unit": "4 stuks",
    "category": "Ontbijtgranen, beleg",
    "price": 12.77,
@@ -4088,6 +4428,7 @@
   {
    "id": "2594",
    "title": "AH Goudse belegen 48+ plakken",
+   "brand": "AH",
    "unit": "190 g",
    "category": "Kaas",
    "price": 2.75,
@@ -4100,6 +4441,7 @@
   {
    "id": "619723",
    "title": "AH Scharrel krokant kipfiletburger 2 st 3pk",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Vlees",
    "price": 8.49,
@@ -4112,6 +4454,7 @@
   {
    "id": "612348",
    "title": "Karvan Cévitam Original aardbei siroop 3-pack",
+   "brand": "Karvan Cévitam",
    "unit": "3 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 10.18,
@@ -4124,6 +4467,7 @@
   {
    "id": "51895",
    "title": "AH Roomboter krakelingen gesuikerd",
+   "brand": "AH",
    "unit": "200 g",
    "category": "Koek, snoep, chocolade",
    "price": 1.75,
@@ -4136,6 +4480,7 @@
   {
    "id": "619683",
    "title": "AH Scharrel kip cordon bleu 2 stuks 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Vlees",
    "price": 8.39,
@@ -4148,6 +4493,7 @@
   {
    "id": "567361",
    "title": "AH Scharrel kipschnitzel 2 stuks 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Vlees",
    "price": 8.39,
@@ -4160,6 +4506,7 @@
   {
    "id": "96398",
    "title": "AH Conference schaal",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Fruit, verse sappen",
    "price": 2.0,
@@ -4172,6 +4519,7 @@
   {
    "id": "617968",
    "title": "AH Conference schaal 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Fruit, verse sappen",
    "price": 3.99,
@@ -4184,6 +4532,7 @@
   {
    "id": "617970",
    "title": "AH Conference schaal 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Fruit, verse sappen",
    "price": 7.98,
@@ -4196,6 +4545,7 @@
   {
    "id": "567982",
    "title": "AH Biologisch Roomboter ongezouten 3-pack",
+   "brand": "AH Biologisch",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 7.22,
@@ -4208,6 +4558,7 @@
   {
    "id": "620022",
    "title": "AH Biologisch Grasboter makkelijk smeerbaar ongezo 3pk",
+   "brand": "AH Biologisch",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 8.47,
@@ -4220,6 +4571,7 @@
   {
    "id": "561719",
    "title": "AH Ginger power verse gember appel citroen",
+   "brand": "AH",
    "unit": "125 ml",
    "category": "Fruit, verse sappen",
    "price": 0.91,
@@ -4232,6 +4584,7 @@
   {
    "id": "571533",
    "title": "AH Ginger power 6-pack",
+   "brand": "AH",
    "unit": "6 stuks",
    "category": "Fruit, verse sappen",
    "price": 5.45,
@@ -4244,6 +4597,7 @@
   {
    "id": "561718",
    "title": "AH Ginger passion gember passievrucht",
+   "brand": "AH",
    "unit": "125 ml",
    "category": "Fruit, verse sappen",
    "price": 0.91,
@@ -4256,6 +4610,7 @@
   {
    "id": "571534",
    "title": "AH Ginger passion 6-pack",
+   "brand": "AH",
    "unit": "6 stuks",
    "category": "Fruit, verse sappen",
    "price": 5.45,
@@ -4268,6 +4623,7 @@
   {
    "id": "571711",
    "title": "AH Ananas zonder kroon",
+   "brand": "AH",
    "unit": "per stuk",
    "category": "Fruit, verse sappen",
    "price": 2.0,
@@ -4280,6 +4636,7 @@
   {
    "id": "454161",
    "title": "AH Cheddar geraspte kaas",
+   "brand": "AH",
    "unit": "150 g",
    "category": "Kaas",
    "price": 2.5,
@@ -4292,6 +4649,7 @@
   {
    "id": "577829",
    "title": "AH Scharrel kipsateschnitzel 2 stuks 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Vlees",
    "price": 8.29,
@@ -4304,6 +4662,7 @@
   {
    "id": "601303",
    "title": "AH Biologisch Snoepgroente wortel",
+   "brand": "AH Biologisch",
    "unit": "250 g",
    "category": "Groente, aardappelen",
    "price": 1.67,
@@ -4316,6 +4675,7 @@
   {
    "id": "215318",
    "title": "AH Witte druiven pitloos",
+   "brand": "AH",
    "unit": "250 g",
    "category": "Fruit, verse sappen",
    "price": 1.67,
@@ -4328,6 +4688,7 @@
   {
    "id": "554753",
    "title": "Fanta Orange zero sugar 8-pack",
+   "brand": "Fanta",
    "unit": "8 x 0,25 l",
    "category": "Frisdrank, sappen, water",
    "price": 4.39,
@@ -4340,6 +4701,7 @@
   {
    "id": "215520",
    "title": "AH Rode druiven pitloos",
+   "brand": "AH",
    "unit": "250 g",
    "category": "Fruit, verse sappen",
    "price": 1.67,
@@ -4352,6 +4714,7 @@
   {
    "id": "446338",
    "title": "AH Oven & airfryer groente zoete aardappel",
+   "brand": "AH",
    "unit": "400 g",
    "category": "Groente, aardappelen",
    "price": 2.5,
@@ -4364,6 +4727,7 @@
   {
    "id": "480505",
    "title": "AH Borreltoast zeezout",
+   "brand": "AH",
    "unit": "125 g",
    "category": "Borrel, chips, snacks",
    "price": 2.0,
@@ -4376,6 +4740,7 @@
   {
    "id": "594987",
    "title": "LU Mini crackers zout 3-pack",
+   "brand": "LU",
    "unit": "3 stuks",
    "category": "Bakkerij",
    "price": 5.78,
@@ -4388,6 +4753,7 @@
   {
    "id": "4011",
    "title": "AH Rundergehakt",
+   "brand": "AH",
    "unit": "500 g",
    "category": "Vlees",
    "price": 4.49,
@@ -4400,6 +4766,7 @@
   {
    "id": "608409",
    "title": "Chocomel Vol 6-pack",
+   "brand": "Chocomel",
    "unit": "6 stuks",
    "category": "Zuivel, eieren",
    "price": 12.7,
@@ -4412,6 +4779,7 @@
   {
    "id": "618285",
    "title": "AH Biologisch Spekreepjes gerookt 4-pack",
+   "brand": "AH Biologisch",
    "unit": "4 stuks",
    "category": "Vlees",
    "price": 16.97,
@@ -4424,6 +4792,7 @@
   {
    "id": "549195",
    "title": "Unox Knaks 3-pack",
+   "brand": "Unox",
    "unit": "3 stuks",
    "category": "Vlees",
    "price": 7.37,
@@ -4436,6 +4805,7 @@
   {
    "id": "618284",
    "title": "AH Spekreepjes gerookt 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Vlees",
    "price": 16.97,
@@ -4448,6 +4818,7 @@
   {
    "id": "608405",
    "title": "Chocomel Halfvol 6-pack",
+   "brand": "Chocomel",
    "unit": "6 stuks",
    "category": "Zuivel, eieren",
    "price": 14.02,
@@ -4460,6 +4831,7 @@
   {
    "id": "608748",
    "title": "Lipton Ice tea green 1.5L 6-pack",
+   "brand": "Lipton",
    "unit": "6 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 16.06,
@@ -4472,6 +4844,7 @@
   {
    "id": "608477",
    "title": "Chocomel Vol 0% suiker toegevoegd 6-pack",
+   "brand": "Chocomel",
    "unit": "6 stuks",
    "category": "Zuivel, eieren",
    "price": 13.72,
@@ -4484,6 +4857,7 @@
   {
    "id": "614664",
    "title": "Pepsi Zero sugar 6-pack",
+   "brand": "Pepsi",
    "unit": "6 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 12.19,
@@ -4496,6 +4870,7 @@
   {
    "id": "624433",
    "title": "Unox Gelderse rookworst 3-pack",
+   "brand": "Unox",
    "unit": "3 stuks",
    "category": "Vlees",
    "price": 10.17,
@@ -4508,6 +4883,7 @@
   {
    "id": "606531",
    "title": "Mars Minimix repen uitdeelzak 4-pack",
+   "brand": "Mars",
    "unit": "4 stuks",
    "category": "Koek, snoep, chocolade",
    "price": 20.37,
@@ -4520,6 +4896,7 @@
   {
    "id": "618134",
    "title": "AH Mager spekblokjes 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Vlees",
    "price": 15.61,
@@ -4532,6 +4909,7 @@
   {
    "id": "614597",
    "title": "Rivella Original 6-pack",
+   "brand": "Rivella",
    "unit": "6 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 13.72,
@@ -4544,6 +4922,7 @@
   {
    "id": "477060",
    "title": "Coca-Cola Original taste 8-pack",
+   "brand": "Coca-Cola",
    "unit": "8 x 0,25 l",
    "category": "Frisdrank, sappen, water",
    "price": 4.39,
@@ -4556,6 +4935,7 @@
   {
    "id": "614547",
    "title": "Galbani Mozzarella 125g 2-pack",
+   "brand": "Galbani",
    "unit": "2 stuks",
    "category": "Kaas",
    "price": 3.04,
@@ -4568,6 +4948,7 @@
   {
    "id": "608759",
    "title": "Lipton Ice tea sparkling original 6-pack",
+   "brand": "Lipton",
    "unit": "6 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 14.74,
@@ -4580,6 +4961,7 @@
   {
    "id": "611908",
    "title": "Aquafresh Fresh & minty bescherming tandpasta 2pck",
+   "brand": "Aquafresh",
    "unit": "2 stuks",
    "category": "Drogisterij",
    "price": 4.23,
@@ -4592,6 +4974,7 @@
   {
    "id": "614404",
    "title": "Raak Vruchtensiroop frambozen zs 4-pack",
+   "brand": "Raak",
    "unit": "4 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 9.83,
@@ -4604,6 +4987,7 @@
   {
    "id": "614479",
    "title": "Royal Club Tonic classic 0% suiker 6-pack",
+   "brand": "Royal Club",
    "unit": "6 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 12.7,
@@ -4616,6 +5000,7 @@
   {
    "id": "625819",
    "title": "Becel Light voordeelpak 3-pack",
+   "brand": "Becel",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 9.56,
@@ -4628,6 +5013,7 @@
   {
    "id": "612136",
    "title": "CoolBest Fruit drink mango 6-pack",
+   "brand": "CoolBest",
    "unit": "6 stuks",
    "category": "Fruit, verse sappen",
    "price": 12.7,
@@ -4640,6 +5026,7 @@
   {
    "id": "612294",
    "title": "Heinz Tomato frito original 6-pack",
+   "brand": "Heinz",
    "unit": "6 stuks",
    "category": "Pasta, rijst, wereldkeuken",
    "price": 7.09,
@@ -4652,6 +5039,7 @@
   {
    "id": "618040",
    "title": "AH Goudse belegen 48+ geraspt 5-pack",
+   "brand": "AH",
    "unit": "5 stuks",
    "category": "Kaas",
    "price": 16.53,
@@ -4664,6 +5052,7 @@
   {
    "id": "614401",
    "title": "Raak Vruchtensiroop aardbeien zs 4-pack",
+   "brand": "Raak",
    "unit": "4 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 9.15,
@@ -4676,6 +5065,7 @@
   {
    "id": "614405",
    "title": "Raak Vruchtensiroop multivruchten zs 4-pack",
+   "brand": "Raak",
    "unit": "4 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 10.17,
@@ -4688,6 +5078,7 @@
   {
    "id": "136084",
    "title": "AH Goudse jong belegen 30+ plakken",
+   "brand": "AH",
    "unit": "190 g",
    "category": "Kaas",
    "price": 2.75,
@@ -4700,6 +5091,7 @@
   {
    "id": "597969",
    "title": "AH Eco Afval en sanitairzakken 10 liter 4-pack",
+   "brand": "AH Eco",
    "unit": "4 stuks",
    "category": "Huishouden",
    "price": 4.39,
@@ -4712,6 +5104,7 @@
   {
    "id": "614517",
    "title": "Royal Club Ginger ale 0% suiker 6-pack",
+   "brand": "Royal Club",
    "unit": "6 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 13.21,
@@ -4724,6 +5117,7 @@
   {
    "id": "608495",
    "title": "Fristi Rood fruitsmaak 6-pack",
+   "brand": "Fristi",
    "unit": "6 stuks",
    "category": "Zuivel, eieren",
    "price": 11.68,
@@ -4736,6 +5130,7 @@
   {
    "id": "612848",
    "title": "Chio Heartbreakers classic 4-pack",
+   "brand": "Chio",
    "unit": "4 stuks",
    "category": "Borrel, chips, snacks",
    "price": 6.77,
@@ -4748,6 +5143,7 @@
   {
    "id": "547694",
    "title": "Dreft Afwasmiddel platinum quick wash original",
+   "brand": "Dreft",
    "unit": "350 ml",
    "category": "Huishouden",
    "price": 2.5,
@@ -4760,6 +5156,7 @@
   {
    "id": "615170",
    "title": "Santa Maria Kruidenmix taco 6-pack",
+   "brand": "Santa Maria",
    "unit": "6 stuks",
    "category": "Pasta, rijst, wereldkeuken",
    "price": 5.05,
@@ -4772,6 +5169,7 @@
   {
    "id": "626148",
    "title": "Snelle Jelle Snelle Kruidkoek naturel 5-pack 3-pack",
+   "brand": "Snelle Jelle",
    "unit": "3 stuks",
    "category": "Ontbijtgranen, beleg",
    "price": 7.62,
@@ -4784,6 +5182,7 @@
   {
    "id": "611839",
    "title": "Spa Touch of lemon 6-pack",
+   "brand": "Spa",
    "unit": "6 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 9.64,
@@ -4796,6 +5195,7 @@
   {
    "id": "630176",
    "title": "Dreft Afwasmiddel platinum quick wash org 4-pk",
+   "brand": "Dreft",
    "unit": "4 stuks",
    "category": "Huishouden",
    "price": 9.99,
@@ -4808,6 +5208,7 @@
   {
    "id": "465748",
    "title": "AH Biologisch Rookworst",
+   "brand": "AH Biologisch",
    "unit": "250 g",
    "category": "Vlees",
    "price": 3.39,
@@ -4820,6 +5221,7 @@
   {
    "id": "625818",
    "title": "Becel Original voordeelpak 3-pack",
+   "brand": "Becel",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 10.17,
@@ -4832,6 +5234,7 @@
   {
    "id": "618117",
    "title": "AH Kipreepjes 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Vlees",
    "price": 13.57,
@@ -4844,6 +5247,7 @@
   {
    "id": "606947",
    "title": "Red Band Dropfruit duo's 3-pack",
+   "brand": "Red Band",
    "unit": "3 stuks",
    "category": "Koek, snoep, chocolade",
    "price": 7.17,
@@ -4856,6 +5260,7 @@
   {
    "id": "608752",
    "title": "Lipton Ice tea peach 1.5 L 6-pack",
+   "brand": "Lipton",
    "unit": "6 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 18.82,
@@ -4868,6 +5273,7 @@
   {
    "id": "618760",
    "title": "AH Greenfields Beefburger bacon 2 stuks 5-pack",
+   "brand": "AH Greenfields",
    "unit": "5 stuks",
    "category": "Vlees",
    "price": 21.21,
@@ -4880,6 +5286,7 @@
   {
    "id": "622903",
    "title": "Dreft Platinum pls vaatwascapsules citroen 2pk",
+   "brand": "Dreft",
    "unit": "2 stuks",
    "category": "Huishouden",
    "price": 25.48,
@@ -4892,6 +5299,7 @@
   {
    "id": "624435",
    "title": "Unox Gelderse rookworst magnetron 3-pack",
+   "brand": "Unox",
    "unit": "3 stuks",
    "category": "Vlees",
    "price": 5.07,
@@ -4904,6 +5312,7 @@
   {
    "id": "612855",
    "title": "Chio Pom-bär original 4-pack",
+   "brand": "Chio",
    "unit": "4 stuks",
    "category": "Borrel, chips, snacks",
    "price": 6.43,
@@ -4916,6 +5325,7 @@
   {
    "id": "572388",
    "title": "LU Mini crackers olijfolie & oregano 3-pack",
+   "brand": "LU",
    "unit": "3 stuks",
    "category": "Bakkerij",
    "price": 5.68,
@@ -4928,6 +5338,7 @@
   {
    "id": "177570",
    "title": "Lipton Ice tea sparkling original",
+   "brand": "Lipton",
    "unit": "1,5 l",
    "category": "Frisdrank, sappen, water",
    "price": 2.5,
@@ -4940,6 +5351,7 @@
   {
    "id": "584737",
    "title": "LU Mini crackers naturel 3-pack",
+   "brand": "LU",
    "unit": "3 stuks",
    "category": "Bakkerij",
    "price": 5.68,
@@ -4952,6 +5364,7 @@
   {
    "id": "495901",
    "title": "AH Gesneden verspakket nasi",
+   "brand": "AH",
    "unit": "2-3 pers|15 min",
    "category": "Groente, aardappelen",
    "price": 5.99,
@@ -4964,6 +5377,7 @@
   {
    "id": "94782",
    "title": "AH Mandarijnen",
+   "brand": "AH",
    "unit": "1 kg",
    "category": "Fruit, verse sappen",
    "price": 2.0,
@@ -4976,6 +5390,7 @@
   {
    "id": "572502",
    "title": "Coca-Cola Zero sugar 4-pack",
+   "brand": "Coca-Cola",
    "unit": "4 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 8.62,
@@ -4988,6 +5403,7 @@
   {
    "id": "573407",
    "title": "Coca-Cola Original taste 4-pack",
+   "brand": "Coca-Cola",
    "unit": "4 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 8.62,
@@ -5000,6 +5416,7 @@
   {
    "id": "210296",
    "title": "AH Veluwse rookworst fijn",
+   "brand": "AH",
    "unit": "280 g",
    "category": "Vlees",
    "price": 3.49,
@@ -5012,6 +5429,7 @@
   {
    "id": "2597",
    "title": "AH Goudse jong komijn 48+ plakken",
+   "brand": "AH",
    "unit": "190 g",
    "category": "Kaas",
    "price": 2.75,
@@ -5024,6 +5442,7 @@
   {
    "id": "595323",
    "title": "Chiquita Ready to eat bananen",
+   "brand": "Chiquita",
    "unit": "5 stuks",
    "category": "Fruit, verse sappen",
    "price": 1.75,
@@ -5036,6 +5455,7 @@
   {
    "id": "604045",
    "title": "Chiquita ready to eat 2-pack",
+   "brand": "Chiquita",
    "unit": "2 stuks",
    "category": "Fruit, verse sappen",
    "price": 3.5,
@@ -5048,6 +5468,7 @@
   {
    "id": "596101",
    "title": "Chiquita Groen & Geel mix 4-pakket",
+   "brand": "Chiquita",
    "unit": "per pakket",
    "category": "Fruit, verse sappen",
    "price": 7.0,
@@ -5060,6 +5481,7 @@
   {
    "id": "595324",
    "title": "Chiquita Groene bananen",
+   "brand": "Chiquita",
    "unit": "5 stuks",
    "category": "Fruit, verse sappen",
    "price": 1.75,
@@ -5072,6 +5494,7 @@
   {
    "id": "596099",
    "title": "Chiquita Groene bananen 2-pack",
+   "brand": "Chiquita",
    "unit": "2 stuks",
    "category": "Fruit, verse sappen",
    "price": 3.5,
@@ -5084,6 +5507,7 @@
   {
    "id": "617265",
    "title": "AH Verse gnocchi 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Maaltijden, salades",
    "price": 10.52,
@@ -5096,6 +5520,7 @@
   {
    "id": "618175",
    "title": "AH Pastasaus tomaat mascarpone 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Maaltijden, salades",
    "price": 8.76,
@@ -5108,6 +5533,7 @@
   {
    "id": "618308",
    "title": "AH Tortelloni verdi ricotta spinaci 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Maaltijden, salades",
    "price": 8.76,
@@ -5120,6 +5546,7 @@
   {
    "id": "618341",
    "title": "AH Verse ravioli formaggio e pomodoro 4-pck",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Maaltijden, salades",
    "price": 8.76,
@@ -5132,6 +5559,7 @@
   {
    "id": "458411",
    "title": "AH Biologisch Robuust volkoren stokbrood",
+   "brand": "AH Biologisch",
    "unit": "per stuk",
    "category": "Bakkerij",
    "price": 1.75,
@@ -5144,6 +5572,7 @@
   {
    "id": "618305",
    "title": "AH Tagliatelle all' uovo 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Maaltijden, salades",
    "price": 8.76,
@@ -5156,6 +5585,7 @@
   {
    "id": "523366",
    "title": "AH Biologisch Robuust wit stokbrood",
+   "brand": "AH Biologisch",
    "unit": "250 g",
    "category": "Bakkerij",
    "price": 1.75,
@@ -5168,6 +5598,7 @@
   {
    "id": "619662",
    "title": "AH Cappelletti prosciutto crudo 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Maaltijden, salades",
    "price": 8.76,
@@ -5180,6 +5611,7 @@
   {
    "id": "596100",
    "title": "Chiquita Groen & Geel mix 2-pakket",
+   "brand": "Chiquita",
    "unit": "per pakket",
    "category": "Fruit, verse sappen",
    "price": 3.5,
@@ -5192,6 +5624,7 @@
   {
    "id": "193673",
    "title": "Mona Pudding vanille met aardbeiensaus duo",
+   "brand": "Mona",
    "unit": "2 x 135 ml",
    "category": "Zuivel, eieren",
    "price": 1.75,
@@ -5204,6 +5637,7 @@
   {
    "id": "533083",
    "title": "AH Scharrel kipfilet 2 stuks",
+   "brand": "AH",
    "unit": "300 g",
    "category": "Vlees",
    "price": 3.99,
@@ -5216,6 +5650,7 @@
   {
    "id": "617969",
    "title": "AH Conference schaal 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Fruit, verse sappen",
    "price": 6.38,
@@ -5228,6 +5663,7 @@
   {
    "id": "2601",
    "title": "AH Goudse jong belegen 48+ plakken",
+   "brand": "AH",
    "unit": "190 g",
    "category": "Kaas",
    "price": 2.75,
@@ -5240,6 +5676,7 @@
   {
    "id": "618366",
    "title": "AH Zoete kleine appeltjes 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Fruit, verse sappen",
    "price": 10.76,
@@ -5252,6 +5689,7 @@
   {
    "id": "608408",
    "title": "Chocomel Vol 3-pack",
+   "brand": "Chocomel",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 6.72,
@@ -5264,6 +5702,7 @@
   {
    "id": "618283",
    "title": "AH Biologisch Spekreepjes gerookt 3-pack",
+   "brand": "AH Biologisch",
    "unit": "3 stuks",
    "category": "Vlees",
    "price": 13.47,
@@ -5276,6 +5715,7 @@
   {
    "id": "618030",
    "title": "AH Gerookte zalm 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Vis",
    "price": 16.52,
@@ -5288,6 +5728,7 @@
   {
    "id": "608404",
    "title": "Chocomel Halfvol 3-pack",
+   "brand": "Chocomel",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 7.42,
@@ -5300,6 +5741,7 @@
   {
    "id": "618282",
    "title": "AH Spekreepjes gerookt 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Vlees",
    "price": 13.47,
@@ -5312,6 +5754,7 @@
   {
    "id": "590447",
    "title": "Unox Knaks 2-pack",
+   "brand": "Unox",
    "unit": "2 stuks",
    "category": "Vlees",
    "price": 5.2,
@@ -5324,6 +5767,7 @@
   {
    "id": "615296",
    "title": "AH Spinazie kleinverpakking 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Groente, aardappelen",
    "price": 5.1,
@@ -5336,6 +5780,7 @@
   {
    "id": "608746",
    "title": "Lipton Ice tea green 1.5L 4-pack",
+   "brand": "Lipton",
    "unit": "4 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 11.34,
@@ -5348,6 +5793,7 @@
   {
    "id": "580335",
    "title": "Chocomel 0% suiker 1L 3-pack",
+   "brand": "Chocomel",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 7.26,
@@ -5360,6 +5806,7 @@
   {
    "id": "624432",
    "title": "Unox Gelderse rookworst 2-pack",
+   "brand": "Unox",
    "unit": "2 stuks",
    "category": "Vlees",
    "price": 7.18,
@@ -5372,6 +5819,7 @@
   {
    "id": "561662",
    "title": "Melkunie Breaker aardbei yoghurt 6-pack",
+   "brand": "Melkunie",
    "unit": "6 stuks",
    "category": "Zuivel, eieren",
    "price": 9.13,
@@ -5384,6 +5832,7 @@
   {
    "id": "567548",
    "title": "AH Groene pesto 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Groente, aardappelen",
    "price": 10.76,
@@ -5396,6 +5845,7 @@
   {
    "id": "609677",
    "title": "Campina Magere milde kwark naturel 4-pack",
+   "brand": "Campina",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 7.16,
@@ -5408,6 +5858,7 @@
   {
    "id": "614663",
    "title": "Pepsi Zero sugar 4-pack",
+   "brand": "Pepsi",
    "unit": "4 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 8.6,
@@ -5420,6 +5871,7 @@
   {
    "id": "232017",
    "title": "AH Mozzarella geraspt",
+   "brand": "AH",
    "unit": "150 g",
    "category": "Kaas",
    "price": 2.5,
@@ -5432,6 +5884,7 @@
   {
    "id": "614357",
    "title": "Lay's Max paprika 275 gr 2-pack",
+   "brand": "Lay's",
    "unit": "2 stuks",
    "category": "Borrel, chips, snacks",
    "price": 5.31,
@@ -5444,6 +5897,7 @@
   {
    "id": "614363",
    "title": "Lay's Paprika 3-pack",
+   "brand": "Lay's",
    "unit": "3 stuks",
    "category": "Borrel, chips, snacks",
    "price": 5.91,
@@ -5456,6 +5910,7 @@
   {
    "id": "614355",
    "title": "Lay's Max naturel 275 gr 2-pack",
+   "brand": "Lay's",
    "unit": "2 stuks",
    "category": "Borrel, chips, snacks",
    "price": 5.31,
@@ -5468,6 +5923,7 @@
   {
    "id": "568161",
    "title": "Alpro Barista haver 6-pack",
+   "brand": "Alpro",
    "unit": "6 stuks",
    "category": "Vegetarisch, vegan en plantaardig",
    "price": 16.15,
@@ -5480,6 +5936,7 @@
   {
    "id": "162601",
    "title": "AH Pasta geraspte kaas",
+   "brand": "AH",
    "unit": "150 g",
    "category": "Kaas",
    "price": 2.5,
@@ -5492,6 +5949,7 @@
   {
    "id": "618631",
    "title": "AH Scharrel roasted kipfilet 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Vleeswaren",
    "price": 13.64,
@@ -5504,6 +5962,7 @@
   {
    "id": "609406",
    "title": "Campina Halfvolle yoghurt 6-pack",
+   "brand": "Campina",
    "unit": "6 stuks",
    "category": "Zuivel, eieren",
    "price": 10.75,
@@ -5516,6 +5975,7 @@
   {
    "id": "598414",
    "title": "AH Liefde & Passie Spelt volkoren gesneden 2-pack",
+   "brand": "AH Liefde & Passie",
    "unit": "2 stuks",
    "category": "Bakkerij",
    "price": 5.92,
@@ -5528,6 +5988,7 @@
   {
    "id": "614362",
    "title": "Lay's Naturel 3-pack",
+   "brand": "Lay's",
    "unit": "3 stuks",
    "category": "Borrel, chips, snacks",
    "price": 5.91,
@@ -5540,6 +6001,7 @@
   {
    "id": "550829",
    "title": "AH Gelderse gekookte worst",
+   "brand": "AH",
    "unit": "130 g",
    "category": "Vleeswaren",
    "price": 1.79,
@@ -5552,6 +6014,7 @@
   {
    "id": "614595",
    "title": "Rivella Original 4-pack",
+   "brand": "Rivella",
    "unit": "4 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 9.68,
@@ -5564,6 +6027,7 @@
   {
    "id": "618133",
    "title": "AH Mager spekblokjes 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Vlees",
    "price": 12.39,
@@ -5576,6 +6040,7 @@
   {
    "id": "606530",
    "title": "Mars Minimix repen uitdeelzak 3-pack",
+   "brand": "Mars",
    "unit": "3 stuks",
    "category": "Koek, snoep, chocolade",
    "price": 16.17,
@@ -5588,6 +6053,7 @@
   {
    "id": "608892",
    "title": "Unox Romige tomatensoep 2-pack",
+   "brand": "Unox",
    "unit": "2 stuks",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 6.28,
@@ -5600,6 +6066,7 @@
   {
    "id": "609676",
    "title": "Campina Magere milde kwark vanille 4-pack",
+   "brand": "Campina",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 7.16,
@@ -5612,6 +6079,7 @@
   {
    "id": "615294",
    "title": "AH Sperziebonen kleinverpakking 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Groente, aardappelen",
    "price": 5.37,
@@ -5624,6 +6092,7 @@
   {
    "id": "617825",
    "title": "AH Gegrilde beenham 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Vleeswaren",
    "price": 12.56,
@@ -5636,6 +6105,7 @@
   {
    "id": "614372",
    "title": "Lay's Oven baked roasted paprika 2-pack",
+   "brand": "Lay's",
    "unit": "2 stuks",
    "category": "Borrel, chips, snacks",
    "price": 4.12,
@@ -5648,6 +6118,7 @@
   {
    "id": "609662",
    "title": "Arla Biologisch halfvolle melk 4-pack",
+   "brand": "Arla",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 6.8,
@@ -5660,6 +6131,7 @@
   {
    "id": "615266",
    "title": "AH Andijvie fijngesneden kleinverpak 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Groente, aardappelen",
    "price": 4.29,
@@ -5672,6 +6144,7 @@
   {
    "id": "619844",
    "title": "AH Gelderse gekookte worst 4 pck",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Vleeswaren",
    "price": 7.16,
@@ -5684,6 +6157,7 @@
   {
    "id": "197154",
    "title": "AH Geraspte kaas speciaal voor pizza",
+   "brand": "AH",
    "unit": "150 g",
    "category": "Kaas",
    "price": 2.5,
@@ -5696,6 +6170,7 @@
   {
    "id": "601035",
    "title": "Lay's Naturel value pack 2-pack",
+   "brand": "Lay's",
    "unit": "2 stuks",
    "category": "Borrel, chips, snacks",
    "price": 5.02,
@@ -5708,6 +6183,7 @@
   {
    "id": "617829",
    "title": "AH Gerookte slagersachterham 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Vleeswaren",
    "price": 12.56,
@@ -5720,6 +6196,7 @@
   {
    "id": "609411",
    "title": "Campina Langlekker halfvolle melk 8-pack",
+   "brand": "Campina",
    "unit": "8 stuks",
    "category": "Zuivel, eieren",
    "price": 12.89,
@@ -5732,6 +6209,7 @@
   {
    "id": "617980",
    "title": "AH Creme fraiche light 15% vet 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 5.0,
@@ -5744,6 +6222,7 @@
   {
    "id": "604807",
    "title": "Melkunie Breaker zero banaan yoghurt 6-pack",
+   "brand": "Melkunie",
    "unit": "6 stuks",
    "category": "Zuivel, eieren",
    "price": 9.13,
@@ -5756,6 +6235,7 @@
   {
    "id": "625098",
    "title": "Glorix Dikke bleek 2-pack",
+   "brand": "Glorix",
    "unit": "2 stuks",
    "category": "Huishouden",
    "price": 3.87,
@@ -5768,6 +6248,7 @@
   {
    "id": "573535",
    "title": "LU Bastogne original 3-pack",
+   "brand": "LU",
    "unit": "3 stuks",
    "category": "Koek, snoep, chocolade",
    "price": 5.8,
@@ -5780,6 +6261,7 @@
   {
    "id": "608758",
    "title": "Lipton Ice tea sparkling original 4-pack",
+   "brand": "Lipton",
    "unit": "4 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 10.4,
@@ -5792,6 +6274,7 @@
   {
    "id": "609665",
    "title": "Arla Biologisch volle melk 4-pack",
+   "brand": "Arla",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 7.88,
@@ -5804,6 +6287,7 @@
   {
    "id": "572134",
    "title": "Alpro Barista kokosnoot 6-pack",
+   "brand": "Alpro",
    "unit": "6 stuks",
    "category": "Vegetarisch, vegan en plantaardig",
    "price": 16.15,
@@ -5816,6 +6300,7 @@
   {
    "id": "609352",
    "title": "Arla Biologisch karnemelk 4-pack",
+   "brand": "Arla",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 6.44,
@@ -5828,6 +6313,7 @@
   {
    "id": "597121",
    "title": "Royal Club Tonic classic 0% suiker 4-pack",
+   "brand": "Royal Club",
    "unit": "4 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 8.96,
@@ -5840,6 +6326,7 @@
   {
    "id": "608881",
    "title": "Unox Hollandse erwtensoep 2-pack",
+   "brand": "Unox",
    "unit": "2 stuks",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 5.92,
@@ -5852,6 +6339,7 @@
   {
    "id": "625824",
    "title": "Blue Band Goede start met calcium 4-pack",
+   "brand": "Blue Band",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 7.16,
@@ -5864,6 +6352,7 @@
   {
    "id": "575066",
    "title": "Melkunie Breaker straciatella yoghurt 6-pack",
+   "brand": "Melkunie",
    "unit": "per stuk",
    "category": "Zuivel, eieren",
    "price": 9.67,
@@ -5876,6 +6365,7 @@
   {
    "id": "601036",
    "title": "Lay's Paprika flavour value pack 2-pack",
+   "brand": "Lay's",
    "unit": "2 stuks",
    "category": "Borrel, chips, snacks",
    "price": 5.02,
@@ -5888,6 +6378,7 @@
   {
    "id": "620661",
    "title": "AH Leverworst 4pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Vleeswaren",
    "price": 7.16,
@@ -5900,6 +6391,7 @@
   {
    "id": "614403",
    "title": "Raak Vruchtensiroop frambozen zs 3-pack",
+   "brand": "Raak",
    "unit": "3 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 7.8,
@@ -5912,6 +6404,7 @@
   {
    "id": "604806",
    "title": "Melkunie Breaker zero aardbei yoghurt 6-pack",
+   "brand": "Melkunie",
    "unit": "6 stuks",
    "category": "Zuivel, eieren",
    "price": 9.13,
@@ -5924,6 +6417,7 @@
   {
    "id": "608434",
    "title": "Campina Botergoud kruidenboter 3-pack",
+   "brand": "Campina",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 6.18,
@@ -5936,6 +6430,7 @@
   {
    "id": "614367",
    "title": "Lay's Sensations Thai sweet chilli 2-pack",
+   "brand": "Lay's",
    "unit": "2 stuks",
    "category": "Borrel, chips, snacks",
    "price": 4.3,
@@ -5948,6 +6443,7 @@
   {
    "id": "614285",
    "title": "Ben & Jerry's Cool-lection classic 3-pack",
+   "brand": "Ben & Jerry's",
    "unit": "3 stuks",
    "category": "Diepvries",
    "price": 18.87,
@@ -5960,6 +6456,7 @@
   {
    "id": "612292",
    "title": "Heinz Tomato frito original 3-pack",
+   "brand": "Heinz",
    "unit": "3 stuks",
    "category": "Pasta, rijst, wereldkeuken",
    "price": 3.75,
@@ -5972,6 +6469,7 @@
   {
    "id": "624118",
    "title": "Knorr Good noodles kip 2-pack",
+   "brand": "Knorr",
    "unit": "2 stuks",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 2.14,
@@ -5984,6 +6482,7 @@
   {
    "id": "614284",
    "title": "Ben & Jerry's Cookie dough 3-pack",
+   "brand": "Ben & Jerry's",
    "unit": "3 stuks",
    "category": "Diepvries",
    "price": 6.45,
@@ -5996,6 +6495,7 @@
   {
    "id": "612135",
    "title": "CoolBest Fruit drink mango 3-pack",
+   "brand": "CoolBest",
    "unit": "3 stuks",
    "category": "Fruit, verse sappen",
    "price": 6.72,
@@ -6008,6 +6508,7 @@
   {
    "id": "609404",
    "title": "Campina Halfvolle melk voordeelverpakking 4-pack",
+   "brand": "Campina",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 6.8,
@@ -6020,6 +6521,7 @@
   {
    "id": "615548",
    "title": "Pringles Paprika 5-pack",
+   "brand": "Pringles",
    "unit": "5 stuks",
    "category": "Borrel, chips, snacks",
    "price": 12.1,
@@ -6032,6 +6534,7 @@
   {
    "id": "615298",
    "title": "AH Wokgroente Chinees 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Groente, aardappelen",
    "price": 6.45,
@@ -6044,6 +6547,7 @@
   {
    "id": "618039",
    "title": "AH Goudse belegen 48+ geraspt 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Kaas",
    "price": 14.0,
@@ -6056,6 +6560,7 @@
   {
    "id": "620344",
    "title": "AH Terra Plantaardig 100% pindakaas naturel 4-pck",
+   "brand": "AH Terra",
    "unit": "4 stuks",
    "category": "Ontbijtgranen, beleg",
    "price": 8.96,
@@ -6068,6 +6573,7 @@
   {
    "id": "614371",
    "title": "Lay's Oven baked naturel 2-pack",
+   "brand": "Lay's",
    "unit": "2 stuks",
    "category": "Borrel, chips, snacks",
    "price": 4.12,
@@ -6080,6 +6586,7 @@
   {
    "id": "202090",
    "title": "AH Ovengratin geraspte kaas",
+   "brand": "AH",
    "unit": "150 g",
    "category": "Kaas",
    "price": 2.5,
@@ -6092,6 +6599,7 @@
   {
    "id": "609353",
    "title": "Arla Biologisch kefir naturel 4-pack",
+   "brand": "Arla",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 8.96,
@@ -6104,6 +6612,7 @@
   {
    "id": "597114",
    "title": "Royal Club Ginger ale 0% suiker 4-pack",
+   "brand": "Royal Club",
    "unit": "4 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 9.32,
@@ -6116,6 +6625,7 @@
   {
    "id": "608862",
    "title": "Unox Chinese tomatensoep 2-pack",
+   "brand": "Unox",
    "unit": "2 stuks",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 7.18,
@@ -6128,6 +6638,7 @@
   {
    "id": "619121",
    "title": "AH Vers bladerdeeg 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Maaltijden, salades",
    "price": 5.0,
@@ -6140,6 +6651,7 @@
   {
    "id": "618359",
    "title": "AH Zalmfilet 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Vis",
    "price": 20.12,
@@ -6152,6 +6664,7 @@
   {
    "id": "624117",
    "title": "Knorr Good noodles kip 2pack",
+   "brand": "Knorr",
    "unit": "2 stuks",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 3.94,
@@ -6164,6 +6677,7 @@
   {
    "id": "617947",
    "title": "AH Brabantse eierkoeken 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Bakkerij",
    "price": 8.6,
@@ -6176,6 +6690,7 @@
   {
    "id": "609425",
    "title": "Campina Volle yoghurt 6-pack",
+   "brand": "Campina",
    "unit": "6 stuks",
    "category": "Zuivel, eieren",
    "price": 10.75,
@@ -6188,6 +6703,7 @@
   {
    "id": "618101",
    "title": "AH Zaanlander Jong belegen 48+ plakken 4-pack",
+   "brand": "AH Zaanlander",
    "unit": "4 stuks",
    "category": "Kaas",
    "price": 15.08,
@@ -6200,6 +6716,7 @@
   {
    "id": "531871",
    "title": "AH Scharrel kipburger gepaneerd 2 stuks",
+   "brand": "AH",
    "unit": "200 g",
    "category": "Vlees",
    "price": 2.5,
@@ -6212,6 +6729,7 @@
   {
    "id": "609355",
    "title": "Arla Biologisch skyr naturel yoghurt 4-pack",
+   "brand": "Arla",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 9.32,
@@ -6224,6 +6742,7 @@
   {
    "id": "619839",
    "title": "AH Gebraden gehakt 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Vleeswaren",
    "price": 8.24,
@@ -6236,6 +6755,7 @@
   {
    "id": "608444",
    "title": "Campina Echte slagroom 4-pack",
+   "brand": "Campina",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 7.16,
@@ -6248,6 +6768,7 @@
   {
    "id": "609423",
    "title": "Campina Volle milde kwark 4-pack",
+   "brand": "Campina",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 8.6,
@@ -6260,6 +6781,7 @@
   {
    "id": "608442",
    "title": "Campina Dubbelvla chocolade vanille smaak 3-pack",
+   "brand": "Campina",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 6.45,
@@ -6272,6 +6794,7 @@
   {
    "id": "608456",
    "title": "Campina Langlekker volle melk 8-pack",
+   "brand": "Campina",
    "unit": "8 stuks",
    "category": "Zuivel, eieren",
    "price": 14.33,
@@ -6284,6 +6807,7 @@
   {
    "id": "615546",
    "title": "Pringles Original 5-pack",
+   "brand": "Pringles",
    "unit": "5 stuks",
    "category": "Borrel, chips, snacks",
    "price": 12.1,
@@ -6296,6 +6820,7 @@
   {
    "id": "604612",
    "title": "Lipton Ice tea sparkling zero sugar 2-pack",
+   "brand": "Lipton",
    "unit": "2 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 6.64,
@@ -6308,6 +6833,7 @@
   {
    "id": "586001",
    "title": "Chio Heartbreakers classic 3-pack",
+   "brand": "Chio",
    "unit": "3 stuks",
    "category": "Borrel, chips, snacks",
    "price": 5.37,
@@ -6320,6 +6846,7 @@
   {
    "id": "608492",
    "title": "Fristi Rood fruitsmaak 3-pack",
+   "brand": "Fristi",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 6.18,
@@ -6332,6 +6859,7 @@
   {
    "id": "609390",
    "title": "Arla Skyr naturel yoghurt 0% vet XL 4-pack",
+   "brand": "Arla",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 15.08,
@@ -6344,6 +6872,7 @@
   {
    "id": "608511",
    "title": "Optimel Magere kwark aardbei 4-pack",
+   "brand": "Optimel",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 8.96,
@@ -6356,6 +6885,7 @@
   {
    "id": "609664",
    "title": "Arla Biologisch halfvolle melk 4-pack",
+   "brand": "Arla",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 8.96,
@@ -6368,6 +6898,7 @@
   {
    "id": "625823",
    "title": "Blue Band Halvarine palmolievrij voordeelpak 4pack",
+   "brand": "Blue Band",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 7.88,
@@ -6380,6 +6911,7 @@
   {
    "id": "609371",
    "title": "Arla Lactofree magere kwark 4-pack",
+   "brand": "Arla",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 7.88,
@@ -6392,6 +6924,7 @@
   {
    "id": "591837",
    "title": "Santa Maria Kruidenmix taco 3-pack",
+   "brand": "Santa Maria",
    "unit": "3 stuks",
    "category": "Pasta, rijst, wereldkeuken",
    "price": 2.67,
@@ -6404,6 +6937,7 @@
   {
    "id": "578588",
    "title": "AH Biologisch Kokosmelk 3-pack",
+   "brand": "AH Biologisch",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 4.02,
@@ -6416,6 +6950,7 @@
   {
    "id": "607910",
    "title": "Snelle Jelle Kruidkoek naturel 10-pack",
+   "brand": "Snelle Jelle",
    "unit": "2 stuks",
    "category": "Ontbijtgranen, beleg",
    "price": 5.38,
@@ -6428,6 +6963,7 @@
   {
    "id": "609666",
    "title": "Arla Biologisch volle melk 4-pack",
+   "brand": "Arla",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 10.04,
@@ -6440,6 +6976,7 @@
   {
    "id": "609414",
    "title": "Campina Magere milde kwark aardbei 4-pack",
+   "brand": "Campina",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 7.16,
@@ -6452,6 +6989,7 @@
   {
    "id": "618229",
    "title": "AH Romige brie 60+ 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Kaas",
    "price": 10.4,
@@ -6464,6 +7002,7 @@
   {
    "id": "611838",
    "title": "Spa Touch of lemon 4-pack",
+   "brand": "Spa",
    "unit": "4 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 6.8,
@@ -6476,6 +7015,7 @@
   {
    "id": "615683",
    "title": "Zuivelhoeve Boer'n muesli aardbei 4-pack",
+   "brand": "Zuivelhoeve",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 6.8,
@@ -6488,6 +7028,7 @@
   {
    "id": "619098",
    "title": "AH Scharrel kipfilet 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Vleeswaren",
    "price": 17.6,
@@ -6500,6 +7041,7 @@
   {
    "id": "609418",
    "title": "Campina Magere yoghurt 6-pack",
+   "brand": "Campina",
    "unit": "6 stuks",
    "category": "Zuivel, eieren",
    "price": 9.13,
@@ -6512,6 +7054,7 @@
   {
    "id": "615519",
    "title": "Crosta & Mollica Pizzetta margherita 3-pack",
+   "brand": "Crosta & Mollica",
    "unit": "3 stuks",
    "category": "Diepvries",
    "price": 18.87,
@@ -6524,6 +7067,7 @@
   {
    "id": "612298",
    "title": "Heinz Tomato ketchup 4-pack",
+   "brand": "Heinz",
    "unit": "4 stuks",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 10.4,
@@ -6536,6 +7080,7 @@
   {
    "id": "618360",
    "title": "AH Zalmfilet 4 pk",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Vis",
    "price": 35.96,
@@ -6548,6 +7093,7 @@
   {
    "id": "614327",
    "title": "Doritos Nacho cheese 3-pack",
+   "brand": "Doritos",
    "unit": "3 stuks",
    "category": "Borrel, chips, snacks",
    "price": 5.37,
@@ -6560,6 +7106,7 @@
   {
    "id": "600438",
    "title": "Doritos Nacho cheese 2-pack",
+   "brand": "Doritos",
    "unit": "2 stuks",
    "category": "Borrel, chips, snacks",
    "price": 5.38,
@@ -6572,6 +7119,7 @@
   {
    "id": "618097",
    "title": "AH Zaanlander Jong 48+ plakken 4-pack",
+   "brand": "AH Zaanlander",
    "unit": "4 stuks",
    "category": "Kaas",
    "price": 13.75,
@@ -6584,6 +7132,7 @@
   {
    "id": "618880",
    "title": "AH Goudse jong belegen 48+ stuk 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Kaas",
    "price": 26.5,
@@ -6596,6 +7145,7 @@
   {
    "id": "608445",
    "title": "Campina halfvolle melk 2,4L can 4-pack",
+   "brand": "Campina",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 10.04,
@@ -6608,6 +7158,7 @@
   {
    "id": "630291",
    "title": "Dreft Afwasmiddel platinum quick wash org 6-pk",
+   "brand": "Dreft",
    "unit": "6 stuks",
    "category": "Huishouden",
    "price": 15.89,
@@ -6620,6 +7171,7 @@
   {
    "id": "601092",
    "title": "AH Soepele Spaanse huiswijn rood 6 flessen",
+   "brand": "AH",
    "unit": "6 stuks",
    "category": "Bier, wijn, aperitieven",
    "price": 26.95,
@@ -6632,6 +7184,7 @@
   {
    "id": "604808",
    "title": "Melkunie Breaker zero peach 6-pack",
+   "brand": "Melkunie",
    "unit": "6 stuks",
    "category": "Zuivel, eieren",
    "price": 9.13,
@@ -6644,6 +7197,7 @@
   {
    "id": "611539",
    "title": "Milka Chocoladereep alpenmelk 6-pack",
+   "brand": "Milka",
    "unit": "6 stuks",
    "category": "Koek, snoep, chocolade",
    "price": 9.13,
@@ -6656,6 +7210,7 @@
   {
    "id": "478232",
    "title": "AH Tex-mex geraspte kaas",
+   "brand": "AH",
    "unit": "150 g",
    "category": "Kaas",
    "price": 2.5,
@@ -6668,6 +7223,7 @@
   {
    "id": "600435",
    "title": "De Ruijter Chocoladehagel puur 2-pack",
+   "brand": "De Ruijter",
    "unit": "2 stuks",
    "category": "Ontbijtgranen, beleg",
    "price": 6.75,
@@ -6680,6 +7236,7 @@
   {
    "id": "614330",
    "title": "Duyvis Borrelnootjes cocktail 2-pack",
+   "brand": "Duyvis",
    "unit": "2 stuks",
    "category": "Borrel, chips, snacks",
    "price": 4.23,
@@ -6692,6 +7249,7 @@
   {
    "id": "615274",
    "title": "AH Boerenkool kleinverpakking 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Groente, aardappelen",
    "price": 5.1,
@@ -6704,6 +7262,7 @@
   {
    "id": "617865",
    "title": "AH Roasted ham 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Vleeswaren",
    "price": 12.56,
@@ -6716,6 +7275,7 @@
   {
    "id": "609351",
    "title": "Arla Biologisch halfvolle yoghurt 4-pack",
+   "brand": "Arla",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 7.52,
@@ -6728,6 +7288,7 @@
   {
    "id": "608400",
    "title": "Campina Magere milde kwark naturel 4-pack",
+   "brand": "Campina",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 12.92,
@@ -6740,6 +7301,7 @@
   {
    "id": "615575",
    "title": "Président Le brie 3-pack",
+   "brand": "Président",
    "unit": "3 stuks",
    "category": "Kaas",
    "price": 8.88,
@@ -6752,6 +7314,7 @@
   {
    "id": "618271",
    "title": "AH Smeuige pindakaas 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Ontbijtgranen, beleg",
    "price": 13.28,
@@ -6764,6 +7327,7 @@
   {
    "id": "615691",
    "title": "Zuivelhoeve Boer'n yoghurt vanille & muesli 4-pack",
+   "brand": "Zuivelhoeve",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 6.8,
@@ -6776,6 +7340,7 @@
   {
    "id": "608883",
    "title": "Unox Klassieke tomatensoep 2-pack",
+   "brand": "Unox",
    "unit": "2 stuks",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 8.44,
@@ -6788,6 +7353,7 @@
   {
    "id": "609367",
    "title": "Arla Lactofree halfvolle yoghurt 4-pack",
+   "brand": "Arla",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 8.6,
@@ -6800,6 +7366,7 @@
   {
    "id": "622349",
    "title": "AH Excellent Forel salade 4-pack",
+   "brand": "AH Excellent",
    "unit": "4 stuks",
    "category": "Vis",
    "price": 12.2,
@@ -6812,6 +7379,7 @@
   {
    "id": "607675",
    "title": "Tony's Chocolonely Reep melk karamel zeezout 3-pack",
+   "brand": "Tony's Chocolonely",
    "unit": "3 stuks",
    "category": "Koek, snoep, chocolade",
    "price": 7.26,
@@ -6824,6 +7392,7 @@
   {
    "id": "614338",
    "title": "Duyvis Borrelnootjes provencale 2-pack",
+   "brand": "Duyvis",
    "unit": "2 stuks",
    "category": "Borrel, chips, snacks",
    "price": 4.23,
@@ -6836,6 +7405,7 @@
   {
    "id": "608463",
    "title": "Campina Vlaflip vanille 3-pack",
+   "brand": "Campina",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 6.72,
@@ -6848,6 +7418,7 @@
   {
    "id": "615292",
    "title": "AH Snijbonen kleinverpakking 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Groente, aardappelen",
    "price": 5.37,
@@ -6860,6 +7431,7 @@
   {
    "id": "590452",
    "title": "Ben & Jerry's Chocolate fudge brownie 3-pack",
+   "brand": "Ben & Jerry's",
    "unit": "3 stuks",
    "category": "Diepvries",
    "price": 4.3,
@@ -6872,6 +7444,7 @@
   {
    "id": "624109",
    "title": "Knorr Good noodles groente 2-pack",
+   "brand": "Knorr",
    "unit": "2 stuks",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 2.14,
@@ -6884,6 +7457,7 @@
   {
    "id": "606946",
    "title": "Red Band Dropfruit duo's 2-pack",
+   "brand": "Red Band",
    "unit": "2 stuks",
    "category": "Koek, snoep, chocolade",
    "price": 5.06,
@@ -6896,6 +7470,7 @@
   {
    "id": "615257",
    "title": "Verkade Nizza kokos 3-pack",
+   "brand": "Verkade",
    "unit": "3 stuks",
    "category": "Koek, snoep, chocolade",
    "price": 5.26,
@@ -6908,6 +7483,7 @@
   {
    "id": "609427",
    "title": "Campina Yoghurt Griekse stijl 2% 4-pack",
+   "brand": "Campina",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 12.56,
@@ -6920,6 +7496,7 @@
   {
    "id": "609392",
    "title": "Arla Skyr vanille yoghurt 0% vet 4-pack",
+   "brand": "Arla",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 8.24,
@@ -6932,6 +7509,7 @@
   {
    "id": "609483",
    "title": "Melkunie Bolletjesvla met vanillesmaak 4-pack",
+   "brand": "Melkunie",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 8.24,
@@ -6944,6 +7522,7 @@
   {
    "id": "620352",
    "title": "AH Terra Plantaardig bio 100% pindakaas 4-pack",
+   "brand": "AH Terra",
    "unit": "4 stuks",
    "category": "Ontbijtgranen, beleg",
    "price": 10.4,
@@ -6956,6 +7535,7 @@
   {
    "id": "618116",
    "title": "AH Kipreepjes 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Vlees",
    "price": 10.77,
@@ -6968,6 +7548,7 @@
   {
    "id": "609401",
    "title": "Campina Griekse stijl yoghurt 4-pack",
+   "brand": "Campina",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 12.92,
@@ -6980,6 +7561,7 @@
   {
    "id": "586003",
    "title": "Chio Pom-bär original 3-pack",
+   "brand": "Chio",
    "unit": "3 stuks",
    "category": "Borrel, chips, snacks",
    "price": 5.1,
@@ -6992,6 +7574,7 @@
   {
    "id": "612280",
    "title": "Heinz Tomaten blokjes naturel 3-pack",
+   "brand": "Heinz",
    "unit": "3 stuks",
    "category": "Pasta, rijst, wereldkeuken",
    "price": 3.75,
@@ -7004,6 +7587,7 @@
   {
    "id": "615179",
    "title": "Santa Maria Tortilla wraps original 6x large 3-pack",
+   "brand": "Santa Maria",
    "unit": "3 stuks",
    "category": "Pasta, rijst, wereldkeuken",
    "price": 7.26,
@@ -7016,6 +7600,7 @@
   {
    "id": "608470",
    "title": "Campina Zacht en luchtig framboos smaak 3-pack",
+   "brand": "Campina",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 6.45,
@@ -7028,6 +7613,7 @@
   {
    "id": "608490",
    "title": "Fristi Rood fruitsmaak 0% suiker 3-pack",
+   "brand": "Fristi",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 6.72,
@@ -7040,6 +7626,7 @@
   {
    "id": "165537",
    "title": "AH Scharrel kippenpoten 2 stuks",
+   "brand": "AH",
    "unit": "ca. 660 g",
    "category": "Vlees",
    "price": 4.22,
@@ -7052,6 +7639,7 @@
   {
    "id": "608751",
    "title": "Lipton Ice tea peach 1.5 L 4-pack",
+   "brand": "Lipton",
    "unit": "4 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 13.28,
@@ -7064,6 +7652,7 @@
   {
    "id": "617743",
    "title": "AH Biologisch Hamburger 2 stuks 5-pack",
+   "brand": "AH Biologisch",
    "unit": "5 stuks",
    "category": "Vlees",
    "price": 19.75,
@@ -7076,6 +7665,7 @@
   {
    "id": "611530",
    "title": "LU Prince ministars melkchocolade 3-pack",
+   "brand": "LU",
    "unit": "3 stuks",
    "category": "Koek, snoep, chocolade",
    "price": 9.04,
@@ -7088,6 +7678,7 @@
   {
    "id": "614350",
    "title": "Lay's Cheese onion 3-pack",
+   "brand": "Lay's",
    "unit": "3 stuks",
    "category": "Borrel, chips, snacks",
    "price": 5.91,
@@ -7100,6 +7691,7 @@
   {
    "id": "618759",
    "title": "AH Greenfields Beefburger bacon 2 stuks 4-pack",
+   "brand": "AH Greenfields",
    "unit": "4 stuks",
    "category": "Vlees",
    "price": 17.96,
@@ -7112,6 +7704,7 @@
   {
    "id": "609230",
    "title": "Smint Peppermint XL mints sugarfree 4-pack",
+   "brand": "Smint",
    "unit": "2 stuks",
    "category": "Koek, snoep, chocolade",
    "price": 8.08,
@@ -7124,6 +7717,7 @@
   {
    "id": "611523",
    "title": "Liga Cracotte vezelrijk 5-pack",
+   "brand": "Liga",
    "unit": "5 stuks",
    "category": "Bakkerij",
    "price": 10.3,
@@ -7136,6 +7730,7 @@
   {
    "id": "614391",
    "title": "Quaker Cruesli zero sugar added nuts 2-pack",
+   "brand": "Quaker",
    "unit": "2 stuks",
    "category": "Ontbijtgranen, beleg",
    "price": 7.18,
@@ -7148,6 +7743,7 @@
   {
    "id": "579585",
    "title": "AH Saksische smeerleverworst",
+   "brand": "AH",
    "unit": "200 g",
    "category": "Vleeswaren",
    "price": 2.24,
@@ -7160,6 +7756,7 @@
   {
    "id": "614393",
    "title": "Quaker Cruesli zsa chocolate 2-pack",
+   "brand": "Quaker",
    "unit": "2 stuks",
    "category": "Ontbijtgranen, beleg",
    "price": 7.18,
@@ -7172,6 +7769,7 @@
   {
    "id": "608699",
    "title": "Knorr Cup-a-soup champignoncrème 2-pack",
+   "brand": "Knorr",
    "unit": "2 stuks",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 3.76,
@@ -7184,6 +7782,7 @@
   {
    "id": "608745",
    "title": "Lipton Ice tea green 12-pack",
+   "brand": "Lipton",
    "unit": "3 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 10.23,
@@ -7196,6 +7795,7 @@
   {
    "id": "622108",
    "title": "AH XL pizzadeeg 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Maaltijden, salades",
    "price": 8.96,
@@ -7208,6 +7808,7 @@
   {
    "id": "617256",
    "title": "AH Biologisch Jong belegen 30+ plakken 4-pack",
+   "brand": "AH Biologisch",
    "unit": "4 stuks",
    "category": "Kaas",
    "price": 14.29,
@@ -7220,6 +7821,7 @@
   {
    "id": "620752",
    "title": "AH Saksische smeerleverworst 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Vleeswaren",
    "price": 6.72,
@@ -7232,6 +7834,7 @@
   {
    "id": "614525",
    "title": "Royal Club Ginger beer 0% suiker 4-pack",
+   "brand": "Royal Club",
    "unit": "4 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 9.32,
@@ -7244,6 +7847,7 @@
   {
    "id": "619832",
    "title": "AH Boterhamworst 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Vleeswaren",
    "price": 7.16,
@@ -7256,6 +7860,7 @@
   {
    "id": "609670",
    "title": "Arla Lactofree halfvolle melk 4-pack",
+   "brand": "Arla",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 10.04,
@@ -7268,6 +7873,7 @@
   {
    "id": "612143",
    "title": "CoolBest Fruit drink strawberry 3-pack",
+   "brand": "CoolBest",
    "unit": "3 stuks",
    "category": "Fruit, verse sappen",
    "price": 6.72,
@@ -7280,6 +7886,7 @@
   {
    "id": "617872",
    "title": "AH Scharrel flinterdunne kipfilet 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Vleeswaren",
    "price": 12.2,
@@ -7292,6 +7899,7 @@
   {
    "id": "230456",
    "title": "AH Scrocchi zeezout",
+   "brand": "AH",
    "unit": "200 g",
    "category": "Borrel, chips, snacks",
    "price": 2.0,
@@ -7304,6 +7912,7 @@
   {
    "id": "617264",
    "title": "AH Verse gnocchi 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Maaltijden, salades",
    "price": 8.25,
@@ -7316,6 +7925,7 @@
   {
    "id": "618994",
    "title": "AH Biologisch Griekse feta 4-pack",
+   "brand": "AH Biologisch",
    "unit": "4 stuks",
    "category": "Kaas",
    "price": 9.53,
@@ -7328,6 +7938,7 @@
   {
    "id": "619220",
    "title": "AH Biologisch Italiaanse parmigiano reggiano 4-pack",
+   "brand": "AH Biologisch",
    "unit": "4 stuks",
    "category": "Kaas",
    "price": 7.32,
@@ -7340,6 +7951,7 @@
   {
    "id": "627755",
    "title": "Dr. Oetker Ristorante pizza salami 3-pack",
+   "brand": "Dr. Oetker",
    "unit": "3 stuks",
    "category": "Diepvries",
    "price": 9.08,
@@ -7352,6 +7964,7 @@
   {
    "id": "618174",
    "title": "AH Pastasaus tomaat mascarpone 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Maaltijden, salades",
    "price": 6.87,
@@ -7364,6 +7977,7 @@
   {
    "id": "618307",
    "title": "AH Tortelloni verdi ricotta spinaci 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Maaltijden, salades",
    "price": 6.87,
@@ -7376,6 +7990,7 @@
   {
    "id": "618340",
    "title": "AH Verse ravioli formaggio e pomodoro 3-pck",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Maaltijden, salades",
    "price": 6.87,
@@ -7388,6 +8003,7 @@
   {
    "id": "627757",
    "title": "Dr. Oetker Ristorante pizza margherita 3-pack",
+   "brand": "Dr. Oetker",
    "unit": "3 stuks",
    "category": "Diepvries",
    "price": 11.01,
@@ -7400,6 +8016,7 @@
   {
    "id": "618304",
    "title": "AH Tagliatelle all' uovo 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Maaltijden, salades",
    "price": 6.87,
@@ -7412,6 +8029,7 @@
   {
    "id": "577719",
    "title": "AH Biologisch Creme fraiche 3-pack",
+   "brand": "AH Biologisch",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 4.11,
@@ -7424,6 +8042,7 @@
   {
    "id": "617776",
    "title": "AH Biologisch Rundergehakt 6-pack",
+   "brand": "AH Biologisch",
    "unit": "6 stuks",
    "category": "Vlees",
    "price": 49.62,
@@ -7436,6 +8055,7 @@
   {
    "id": "617775",
    "title": "AH Biologisch Rundergehakt 6 pck",
+   "brand": "AH Biologisch",
    "unit": "6 stuks",
    "category": "Vlees",
    "price": 27.54,
@@ -7448,6 +8068,7 @@
   {
    "id": "619796",
    "title": "AH Scharrel kipburger 2 stuks 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Vlees",
    "price": 11.0,
@@ -7460,6 +8081,7 @@
   {
    "id": "617757",
    "title": "AH Biologisch Mager rundergehakt 6-pack",
+   "brand": "AH Biologisch",
    "unit": "6 stuks",
    "category": "Vlees",
    "price": 30.3,
@@ -7472,6 +8094,7 @@
   {
    "id": "619661",
    "title": "AH Cappelletti prosciutto crudo 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Maaltijden, salades",
    "price": 6.87,
@@ -7484,6 +8107,7 @@
   {
    "id": "627743",
    "title": "Koopmans Mix voor pannenkoeken origineel 3-pack",
+   "brand": "Koopmans",
    "unit": "3 stuks",
    "category": "Bakkerij",
    "price": 3.17,
@@ -7496,6 +8120,7 @@
   {
    "id": "627751",
    "title": "Dr. Oetker Ristorante pizza mozzarella 3-pack",
+   "brand": "Dr. Oetker",
    "unit": "3 stuks",
    "category": "Diepvries",
    "price": 8.25,
@@ -7508,6 +8133,7 @@
   {
    "id": "618633",
    "title": "Streeckgenoten Boterhamworst 4-pck",
+   "brand": "Streeckgenoten",
    "unit": "4 stuks",
    "category": "Vleeswaren",
    "price": 8.8,
@@ -7520,6 +8146,7 @@
   {
    "id": "2600",
    "title": "AH Goudse jong 48+ plakken",
+   "brand": "AH",
    "unit": "190 g",
    "category": "Kaas",
    "price": 2.75,
@@ -7532,6 +8159,7 @@
   {
    "id": "619219",
    "title": "AH Biologisch Italiaanse parmigiano reggiano 3-pack",
+   "brand": "AH Biologisch",
    "unit": "3 stuks",
    "category": "Kaas",
    "price": 5.55,
@@ -7544,6 +8172,7 @@
   {
    "id": "619120",
    "title": "AH Vers bladerdeeg 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Maaltijden, salades",
    "price": 3.88,
@@ -7556,6 +8185,7 @@
   {
    "id": "618228",
    "title": "AH Romige brie 60+ 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Kaas",
    "price": 8.06,
@@ -7568,6 +8198,7 @@
   {
    "id": "617764",
    "title": "AH Pizzadeeg 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Maaltijden, salades",
    "price": 5.55,
@@ -7580,6 +8211,7 @@
   {
    "id": "611537",
    "title": "Milka Chocoladereep alpenmelk 3-pack",
+   "brand": "Milka",
    "unit": "3 stuks",
    "category": "Koek, snoep, chocolade",
    "price": 4.72,
@@ -7592,6 +8224,7 @@
   {
    "id": "617742",
    "title": "AH Biologisch Hamburger 2 stuks 4-pack",
+   "brand": "AH Biologisch",
    "unit": "4 stuks",
    "category": "Vlees",
    "price": 16.33,
@@ -7604,6 +8237,7 @@
   {
    "id": "622107",
    "title": "AH XL pizzadeeg 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Maaltijden, salades",
    "price": 6.95,
@@ -7616,6 +8250,7 @@
   {
    "id": "476713",
    "title": "Coca-Cola Zero sugar 8-pack",
+   "brand": "Coca-Cola",
    "unit": "8 x 0,25 l",
    "category": "Frisdrank, sappen, water",
    "price": 4.39,
@@ -7628,6 +8263,7 @@
   {
    "id": "602321",
    "title": "AH Goudse jong 48+ plakken 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Kaas",
    "price": 16.21,
@@ -7640,6 +8276,7 @@
   {
    "id": "617653",
    "title": "AH Biologisch Doosje met wilde blauwe bessen 4-pack",
+   "brand": "AH Biologisch",
    "unit": "4 stuks",
    "category": "Fruit, verse sappen",
    "price": 12.37,
@@ -7652,6 +8289,7 @@
   {
    "id": "559302",
    "title": "AH Macadamiamix gezouten",
+   "brand": "AH",
    "unit": "100 g",
    "category": "Borrel, chips, snacks",
    "price": 2.33,
@@ -7664,6 +8302,7 @@
   {
    "id": "567449",
    "title": "AH Rundergehakt 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Vlees",
    "price": 20.18,
@@ -7676,6 +8315,7 @@
   {
    "id": "618342",
    "title": "AH Verse scharreleieren M 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 19.92,
@@ -7688,6 +8328,7 @@
   {
    "id": "559182",
    "title": "AH Zoete kleine appeltjes 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Fruit, verse sappen",
    "price": 8.52,
@@ -7700,6 +8341,7 @@
   {
    "id": "631148",
    "title": "Kips Vega paté vol en smeuig 3-pack",
+   "brand": "Kips",
    "unit": "3 stuks",
    "category": "Vegetarisch, vegan en plantaardig",
    "price": 7.1,
@@ -7712,6 +8354,7 @@
   {
    "id": "618281",
    "title": "AH Biologisch Spekreepjes gerookt 2-pack",
+   "brand": "AH Biologisch",
    "unit": "2 stuks",
    "category": "Vlees",
    "price": 9.48,
@@ -7724,6 +8367,7 @@
   {
    "id": "567333",
    "title": "AH Gerookte zalmfilet 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Vis",
    "price": 13.08,
@@ -7736,6 +8380,7 @@
   {
    "id": "598389",
    "title": "AH Verse scharreleieren M L 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 11.66,
@@ -7748,6 +8393,7 @@
   {
    "id": "566664",
    "title": "AH Gerookte spekreepjes 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Vlees",
    "price": 9.48,
@@ -7760,6 +8406,7 @@
   {
    "id": "615295",
    "title": "AH Spinazie kleinverpakking 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Groente, aardappelen",
    "price": 3.59,
@@ -7772,6 +8419,7 @@
   {
    "id": "617815",
    "title": "AH Biologisch Eieren S M L 4-pack",
+   "brand": "AH Biologisch",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 24.66,
@@ -7784,6 +8432,7 @@
   {
    "id": "567385",
    "title": "AH Verse scharreleieren L/XL 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 11.94,
@@ -7796,6 +8445,7 @@
   {
    "id": "608744",
    "title": "Lipton Ice tea green 1.5L 2-pack",
+   "brand": "Lipton",
    "unit": "2 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 5.98,
@@ -7808,6 +8458,7 @@
   {
    "id": "548937",
    "title": "Danoontje Knijpyoghurt aardbei 5-pack",
+   "brand": "Danoontje",
    "unit": "5 stuks",
    "category": "Zuivel, eieren",
    "price": 4.7,
@@ -7820,6 +8471,7 @@
   {
    "id": "564600",
    "title": "Alpro Amandeldrink zonder suikers 4-pack",
+   "brand": "Alpro",
    "unit": "4 stuks",
    "category": "Vegetarisch, vegan en plantaardig",
    "price": 12.12,
@@ -7832,6 +8484,7 @@
   {
    "id": "582008",
    "title": "Melkunie Breaker Aardbei yoghurt 4-pack",
+   "brand": "Melkunie",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 6.42,
@@ -7844,6 +8497,7 @@
   {
    "id": "609417",
    "title": "Campina Magere milde kwark naturel 2-pack",
+   "brand": "Campina",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 3.78,
@@ -7856,6 +8510,7 @@
   {
    "id": "609405",
    "title": "Campina Halfvolle yoghurt 3-pack",
+   "brand": "Campina",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 5.67,
@@ -7868,6 +8523,7 @@
   {
    "id": "608618",
    "title": "Calvé Pindakaas pot 2-pack",
+   "brand": "Calvé",
    "unit": "2 stuks",
    "category": "Ontbijtgranen, beleg",
    "price": 6.63,
@@ -7880,6 +8536,7 @@
   {
    "id": "566665",
    "title": "AH Mager spekblokjes 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Vlees",
    "price": 8.72,
@@ -7892,6 +8549,7 @@
   {
    "id": "606529",
    "title": "Mars Minimix repen uitdeelzak 2-pack",
+   "brand": "Mars",
    "unit": "2 stuks",
    "category": "Koek, snoep, chocolade",
    "price": 11.38,
@@ -7904,6 +8562,7 @@
   {
    "id": "618630",
    "title": "AH Scharrel roasted kipfilet 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Vleeswaren",
    "price": 10.8,
@@ -7916,6 +8575,7 @@
   {
    "id": "615293",
    "title": "AH Sperziebonen kleinverpakking 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Groente, aardappelen",
    "price": 3.78,
@@ -7928,6 +8588,7 @@
   {
    "id": "615265",
    "title": "AH Andijvie fijngesneden kleinverpak 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Groente, aardappelen",
    "price": 3.02,
@@ -7940,6 +8601,7 @@
   {
    "id": "609675",
    "title": "Campina Magere milde kwark vanille 2-pack",
+   "brand": "Campina",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 3.78,
@@ -7952,6 +8614,7 @@
   {
    "id": "582865",
    "title": "Arla Biologisch halfvolle melk 3-pack",
+   "brand": "Arla",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 5.39,
@@ -7964,6 +8627,7 @@
   {
    "id": "617824",
    "title": "AH Gegrilde beenham 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Vleeswaren",
    "price": 9.95,
@@ -7976,6 +8640,7 @@
   {
    "id": "619843",
    "title": "AH Gelderse gekookte worst 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Vleeswaren",
    "price": 5.67,
@@ -7988,6 +8653,7 @@
   {
    "id": "625801",
    "title": "Blue Band Goede start met calcium 2-pack",
+   "brand": "Blue Band",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 3.78,
@@ -8000,6 +8666,7 @@
   {
    "id": "604676",
    "title": "Alpro Mild & creamy zonder suikers 2-pack",
+   "brand": "Alpro",
    "unit": "2 stuks",
    "category": "Vegetarisch, vegan en plantaardig",
    "price": 5.68,
@@ -8012,6 +8679,7 @@
   {
    "id": "566899",
    "title": "AH Creme Fraiche Light 3-pack",
+   "brand": "AH",
    "unit": "3-pack",
    "category": "Zuivel, eieren",
    "price": 3.96,
@@ -8024,6 +8692,7 @@
   {
    "id": "601157",
    "title": "Wahid Wahid kipfilet 3-pack",
+   "brand": "Wahid",
    "unit": "3 stuks",
    "category": "Vleeswaren",
    "price": 7.67,
@@ -8036,6 +8705,7 @@
   {
    "id": "617828",
    "title": "AH Gerookte slagersachterham 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Vleeswaren",
    "price": 9.95,
@@ -8048,6 +8718,7 @@
   {
    "id": "609672",
    "title": "Campina Langlekker halfvolle melk 3-pack",
+   "brand": "Campina",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 5.1,
@@ -8060,6 +8731,7 @@
   {
    "id": "619218",
    "title": "AH Biologisch Italiaanse parmigiano reggiano 2-pack",
+   "brand": "AH Biologisch",
    "unit": "2 stuks",
    "category": "Kaas",
    "price": 3.78,
@@ -8072,6 +8744,7 @@
   {
    "id": "604650",
    "title": "Arla Biologisch karnemelk 2-pack",
+   "brand": "Arla",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 3.4,
@@ -8084,6 +8757,7 @@
   {
    "id": "574107",
    "title": "Campina Halfvolle Melk 1,5L pakket 2-pack",
+   "brand": "Campina",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 3.59,
@@ -8096,6 +8770,7 @@
   {
    "id": "575060",
    "title": "Melkunie Breaker straciatella yoghurt 4-pack",
+   "brand": "Melkunie",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 6.8,
@@ -8108,6 +8783,7 @@
   {
    "id": "618993",
    "title": "AH Biologisch Griekse feta 3-pack",
+   "brand": "AH Biologisch",
    "unit": "3 stuks",
    "category": "Kaas",
    "price": 7.38,
@@ -8120,6 +8796,7 @@
   {
    "id": "567348",
    "title": "Dr. Oetker Ristorante pizza salami 2-pack",
+   "brand": "Dr. Oetker",
    "unit": "2 stuks",
    "category": "Diepvries",
    "price": 6.25,
@@ -8132,6 +8809,7 @@
   {
    "id": "608757",
    "title": "Lipton Ice tea sparkling original 2-pack",
+   "brand": "Lipton",
    "unit": "2 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 5.49,
@@ -8144,6 +8822,7 @@
   {
    "id": "611390",
    "title": "Maza Hoemoes 4-pack",
+   "brand": "Maza",
    "unit": "4 stuks",
    "category": "Vegetarisch, vegan en plantaardig",
    "price": 9.84,
@@ -8156,6 +8835,7 @@
   {
    "id": "607856",
    "title": "Danio Romige kwark stracciatella 2-pack",
+   "brand": "Danio",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 5.68,
@@ -8168,6 +8848,7 @@
   {
    "id": "611565",
    "title": "Tuc Original 2-pack",
+   "brand": "Tuc",
    "unit": "2 stuks",
    "category": "Borrel, chips, snacks",
    "price": 1.88,
@@ -8180,6 +8861,7 @@
   {
    "id": "582868",
    "title": "Arla Biologisch volle melk 1L 3-pack",
+   "brand": "Arla",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 6.24,
@@ -8192,6 +8874,7 @@
   {
    "id": "618319",
    "title": "AH Vers geperst sap sinaasappel 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Fruit, verse sappen",
    "price": 9.84,
@@ -8204,6 +8887,7 @@
   {
    "id": "594670",
    "title": "Melkunie Breaker zero aardbei yoghurt 4-pack",
+   "brand": "Melkunie",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 6.42,
@@ -8216,6 +8900,7 @@
   {
    "id": "611525",
    "title": "LU Bastogne original 2-pack",
+   "brand": "LU",
    "unit": "2 stuks",
    "category": "Koek, snoep, chocolade",
    "price": 4.08,
@@ -8228,6 +8913,7 @@
   {
    "id": "620660",
    "title": "AH Leverworst 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Vleeswaren",
    "price": 5.67,
@@ -8240,6 +8926,7 @@
   {
    "id": "608433",
    "title": "Campina Botergoud kruidenboter 2-pack",
+   "brand": "Campina",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 4.35,
@@ -8252,6 +8939,7 @@
   {
    "id": "572133",
    "title": "Alpro Barista kokosnoot 4-pack",
+   "brand": "Alpro",
    "unit": "4 stuks",
    "category": "Vegetarisch, vegan en plantaardig",
    "price": 11.36,
@@ -8264,6 +8952,7 @@
   {
    "id": "615547",
    "title": "Pringles Paprika 3-pack",
+   "brand": "Pringles",
    "unit": "3 stuks",
    "category": "Borrel, chips, snacks",
    "price": 7.67,
@@ -8276,6 +8965,7 @@
   {
    "id": "594655",
    "title": "Arla Biologisch kefir naturel 2-pack",
+   "brand": "Arla",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 4.73,
@@ -8288,6 +8978,7 @@
   {
    "id": "594662",
    "title": "Melkunie Breaker banaan yoghurt 4-pack",
+   "brand": "Melkunie",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 6.42,
@@ -8300,6 +8991,7 @@
   {
    "id": "615297",
    "title": "AH Wokgroente Chinees 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Groente, aardappelen",
    "price": 4.54,
@@ -8312,6 +9004,7 @@
   {
    "id": "574103",
    "title": "Campina Halfvolle Melk 2,4l 2-pack",
+   "brand": "Campina",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 5.3,
@@ -8324,6 +9017,7 @@
   {
    "id": "590371",
    "title": "Arla Skyr naturel yoghurt 0% fat XL 2-pack",
+   "brand": "Arla",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 7.96,
@@ -8336,6 +9030,7 @@
   {
    "id": "593710",
    "title": "Alpro Variatie op kwark zonder suikers 2-pack",
+   "brand": "Alpro",
    "unit": "2 stuks",
    "category": "Vegetarisch, vegan en plantaardig",
    "price": 4.73,
@@ -8348,6 +9043,7 @@
   {
    "id": "562392",
    "title": "Alpro Sojadrink original 4-pack",
+   "brand": "Alpro",
    "unit": "4 stuks",
    "category": "Vegetarisch, vegan en plantaardig",
    "price": 7.56,
@@ -8360,6 +9056,7 @@
   {
    "id": "564929",
    "title": "AH Goudse belegen 48+ geraspt 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Kaas",
    "price": 11.09,
@@ -8372,6 +9069,7 @@
   {
    "id": "631149",
    "title": "Kips Vega smeerworst kleintje 3-pack",
+   "brand": "Kips",
    "unit": "3 stuks",
    "category": "Vegetarisch, vegan en plantaardig",
    "price": 6.24,
@@ -8384,6 +9082,7 @@
   {
    "id": "608441",
    "title": "Campina Dubbelvla chocolade vanille smaak 2-pack",
+   "brand": "Campina",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 4.54,
@@ -8396,6 +9095,7 @@
   {
    "id": "617992",
    "title": "AH Biologisch Eieren S M L 4-pack",
+   "brand": "AH Biologisch",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 10.6,
@@ -8408,6 +9108,7 @@
   {
    "id": "609424",
    "title": "Campina Volle yoghurt 3-pack",
+   "brand": "Campina",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 5.67,
@@ -8420,6 +9121,7 @@
   {
    "id": "614356",
    "title": "Lay's Max paprika 2-pack",
+   "brand": "Lay's",
    "unit": "2 stuks",
    "category": "Borrel, chips, snacks",
    "price": 3.97,
@@ -8432,6 +9134,7 @@
   {
    "id": "567029",
    "title": "Optimel Kwark Aardbei 2-pack",
+   "brand": "Optimel",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 4.73,
@@ -8444,6 +9147,7 @@
   {
    "id": "618100",
    "title": "AH Zaanlander Jong belegen 48+ plakken 3-pack",
+   "brand": "AH Zaanlander",
    "unit": "3 stuks",
    "category": "Kaas",
    "price": 11.94,
@@ -8456,6 +9160,7 @@
   {
    "id": "598350",
    "title": "AH Brabantse eierkoeken 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Bakkerij",
    "price": 6.81,
@@ -8468,6 +9173,7 @@
   {
    "id": "625800",
    "title": "Blue Band Halvarine palmolievrij voordeelpak 2pack",
+   "brand": "Blue Band",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 4.16,
@@ -8480,6 +9186,7 @@
   {
    "id": "624036",
    "title": "Calvé Pindakaas pot 2pack",
+   "brand": "Calvé",
    "unit": "2 stuks",
    "category": "Ontbijtgranen, beleg",
    "price": 9.02,
@@ -8492,6 +9199,7 @@
   {
    "id": "567218",
    "title": "AH Zalmfilet 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Vis",
    "price": 15.93,
@@ -8504,6 +9212,7 @@
   {
    "id": "608455",
    "title": "Campina Langlekker volle melk 3-pack",
+   "brand": "Campina",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 5.67,
@@ -8516,6 +9225,7 @@
   {
    "id": "598366",
    "title": "AH Luxe hamburger broodjes 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Bakkerij",
    "price": 5.67,
@@ -8528,6 +9238,7 @@
   {
    "id": "608443",
    "title": "Campina Echte slagroom 2-pack",
+   "brand": "Campina",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 3.78,
@@ -8540,6 +9251,7 @@
   {
    "id": "615545",
    "title": "Pringles Original 3-pack",
+   "brand": "Pringles",
    "unit": "3 stuks",
    "category": "Borrel, chips, snacks",
    "price": 7.67,
@@ -8552,6 +9264,7 @@
   {
    "id": "587372",
    "title": "Campina Magere yoghurt 1L 3-pack",
+   "brand": "Campina",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 4.82,
@@ -8564,6 +9277,7 @@
   {
    "id": "620343",
    "title": "AH Terra Plantaardig 100% pindakaas naturl 3-pack",
+   "brand": "AH Terra",
    "unit": "3 stuks",
    "category": "Ontbijtgranen, beleg",
    "price": 7.1,
@@ -8576,6 +9290,7 @@
   {
    "id": "619838",
    "title": "AH Gebraden gehakt 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Vleeswaren",
    "price": 6.53,
@@ -8588,6 +9303,7 @@
   {
    "id": "612868",
    "title": "Hero Cassis zero 4-pack",
+   "brand": "Hero",
    "unit": "4 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 10.83,
@@ -8600,6 +9316,7 @@
   {
    "id": "615565",
    "title": "Galbani Mozzarella mini 2-pack",
+   "brand": "Galbani",
    "unit": "2 stuks",
    "category": "Kaas",
    "price": 5.49,
@@ -8612,6 +9329,7 @@
   {
    "id": "612295",
    "title": "Heinz Tomato ketchup 2-pack",
+   "brand": "Heinz",
    "unit": "2 stuks",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 5.49,
@@ -8624,6 +9342,7 @@
   {
    "id": "609422",
    "title": "Campina Volle milde kwark 2-pack",
+   "brand": "Campina",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 4.54,
@@ -8636,6 +9355,7 @@
   {
    "id": "619708",
    "title": "AH Scharrel kipfilet stukjes roerbak 6-pack",
+   "brand": "AH",
    "unit": "6 stuks",
    "category": "Vlees",
    "price": 48.39,
@@ -8648,6 +9368,7 @@
   {
    "id": "614354",
    "title": "Lay's Max naturel 2-pack",
+   "brand": "Lay's",
    "unit": "2 stuks",
    "category": "Borrel, chips, snacks",
    "price": 3.97,
@@ -8660,6 +9381,7 @@
   {
    "id": "627722",
    "title": "Dr. Oetker Ristorante pizza margherita 2-pack",
+   "brand": "Dr. Oetker",
    "unit": "2 stuks",
    "category": "Diepvries",
    "price": 7.58,
@@ -8672,6 +9394,7 @@
   {
    "id": "631143",
    "title": "Kips Smeerleverworst 3-pack",
+   "brand": "Kips",
    "unit": "3 stuks",
    "category": "Vleeswaren",
    "price": 6.81,
@@ -8684,6 +9407,7 @@
   {
    "id": "594657",
    "title": "Arla Biologisch skyr naturel yoghurt 2-pack",
+   "brand": "Arla",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 4.92,
@@ -8696,6 +9420,7 @@
   {
    "id": "609674",
    "title": "Campina Magere milde kwark aardbei 2-pack",
+   "brand": "Campina",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 3.78,
@@ -8708,6 +9433,7 @@
   {
    "id": "615467",
    "title": "Douwe Egberts Aroma rood filterkoffie 4-pack",
+   "brand": "Douwe Egberts",
    "unit": "4 stuks",
    "category": "Koffie, thee",
    "price": 36.44,
@@ -8720,6 +9446,7 @@
   {
    "id": "587370",
    "title": "Campina Magere kwark naturel 1kg 2-pack",
+   "brand": "Campina",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 6.82,
@@ -8732,6 +9459,7 @@
   {
    "id": "618358",
    "title": "AH Zalmfilet 3 pk",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Vis",
    "price": 28.47,
@@ -8744,6 +9472,7 @@
   {
    "id": "594705",
    "title": "Arla Biologisch volle melk 3-pack",
+   "brand": "Arla",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 7.95,
@@ -8756,6 +9485,7 @@
   {
    "id": "575713",
    "title": "Fristi 1L voordeelpakket 3-pack",
+   "brand": "Fristi",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 6.53,
@@ -8768,6 +9498,7 @@
   {
    "id": "618096",
    "title": "AH Zaanlander Jong 48+ plakken 3-pack",
+   "brand": "AH Zaanlander",
    "unit": "3 stuks",
    "category": "Kaas",
    "price": 10.89,
@@ -8780,6 +9511,7 @@
   {
    "id": "604699",
    "title": "Arla Lactofree halfvolle yoghurt 2-pack",
+   "brand": "Arla",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 4.54,
@@ -8792,6 +9524,7 @@
   {
    "id": "611394",
    "title": "Maza Hoemoes less salt 4-pack",
+   "brand": "Maza",
    "unit": "4 stuks",
    "category": "Vegetarisch, vegan en plantaardig",
    "price": 9.84,
@@ -8804,6 +9537,7 @@
   {
    "id": "626652",
    "title": "Nutella Hazelnootpasta 2-pack",
+   "brand": "Nutella",
    "unit": "2 stuks",
    "category": "Ontbijtgranen, beleg",
    "price": 7.58,
@@ -8816,6 +9550,7 @@
   {
    "id": "597536",
    "title": "AH Beregoede kids toetenvegers 6-pack",
+   "brand": "AH",
    "unit": "6 stuks",
    "category": "Baby en kind",
    "price": 5.64,
@@ -8828,6 +9563,7 @@
   {
    "id": "607847",
    "title": "Alpro Sojadrink zonder suikers 4-pack",
+   "brand": "Alpro",
    "unit": "4 stuks",
    "category": "Vegetarisch, vegan en plantaardig",
    "price": 7.56,
@@ -8840,6 +9576,7 @@
   {
    "id": "575718",
    "title": "Campina Griekse stijl yoghurt 1kg 2-pack",
+   "brand": "Campina",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 6.82,
@@ -8852,6 +9589,7 @@
   {
    "id": "604675",
    "title": "Alpro Mild & creamy vanille smaak 2-pack",
+   "brand": "Alpro",
    "unit": "2 stuks",
    "category": "Vegetarisch, vegan en plantaardig",
    "price": 5.68,
@@ -8864,6 +9602,7 @@
   {
    "id": "615682",
    "title": "Zuivelhoeve Boer'n muesli aardbei 3-pack",
+   "brand": "Zuivelhoeve",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 5.39,
@@ -8876,6 +9615,7 @@
   {
    "id": "618879",
    "title": "AH Goudse jong belegen 48+ stuk 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Kaas",
    "price": 20.98,
@@ -8888,6 +9628,7 @@
   {
    "id": "567393",
    "title": "AH Verse scharreleieren S M 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 11.37,
@@ -8900,6 +9641,7 @@
   {
    "id": "609426",
    "title": "Campina Yoghurt Griekse stijl 2% 2-pack",
+   "brand": "Campina",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 6.63,
@@ -8912,6 +9654,7 @@
   {
    "id": "611536",
    "title": "Milka Chocoladereep alpenmelk 2-pack",
+   "brand": "Milka",
    "unit": "2 stuks",
    "category": "Koek, snoep, chocolade",
    "price": 3.21,
@@ -8924,6 +9667,7 @@
   {
    "id": "618320",
    "title": "AH Vers geperst sap sinaasappel 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Fruit, verse sappen",
    "price": 15.92,
@@ -8936,6 +9680,7 @@
   {
    "id": "601274",
    "title": "Melkunie Breaker zero perzik 4-pack",
+   "brand": "Melkunie",
    "unit": "4 stuks",
    "category": "Zuivel, eieren",
    "price": 6.42,
@@ -8948,6 +9693,7 @@
   {
    "id": "612863",
    "title": "Hero Cassis 4-pack",
+   "brand": "Hero",
    "unit": "4 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 10.83,
@@ -8960,6 +9706,7 @@
   {
    "id": "615273",
    "title": "AH Boerenkool kleinverpakking 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Groente, aardappelen",
    "price": 3.59,
@@ -8972,6 +9719,7 @@
   {
    "id": "594654",
    "title": "Arla Biologisch halfvolle yoghurt 2-pack",
+   "brand": "Arla",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 3.97,
@@ -8984,6 +9732,7 @@
   {
    "id": "568180",
    "title": "Danoontje Knijpyoghurt banaan 5-pack",
+   "brand": "Danoontje",
    "unit": "5 stuks",
    "category": "Zuivel, eieren",
    "price": 4.7,
@@ -8996,6 +9745,7 @@
   {
    "id": "578336",
    "title": "Doritos Sweet chilli pepper 3-pack",
+   "brand": "Doritos",
    "unit": "3 stuks",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 7.1,
@@ -9008,6 +9758,7 @@
   {
    "id": "616062",
    "title": "AH AH Spaanse rode huiswijn 4 flessen",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Bier, wijn, aperitieven",
    "price": 18.96,
@@ -9020,6 +9771,7 @@
   {
    "id": "603293",
    "title": "AH Kipreepjes 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Vlees",
    "price": 7.58,
@@ -9032,6 +9784,7 @@
   {
    "id": "608462",
    "title": "Campina Vlaflip vanille 2-pack",
+   "brand": "Campina",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 4.73,
@@ -9044,6 +9797,7 @@
   {
    "id": "609558",
    "title": "Optimel Drinkyoghurt framboos voordeelpak 2-pack",
+   "brand": "Optimel",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 5.68,
@@ -9056,6 +9810,7 @@
   {
    "id": "617774",
    "title": "AH Biologisch Rundergehakt 4-pack",
+   "brand": "AH Biologisch",
    "unit": "4 stuks",
    "category": "Vlees",
    "price": 34.16,
@@ -9068,6 +9823,7 @@
   {
    "id": "601029",
    "title": "Beemster Belegen voordeelverpakking 2-pack",
+   "brand": "Beemster",
    "unit": "2 stuks",
    "category": "Kaas",
    "price": 9.78,
@@ -9080,6 +9836,7 @@
   {
    "id": "615574",
    "title": "Président Le brie 2-pack",
+   "brand": "Président",
    "unit": "2 stuks",
    "category": "Kaas",
    "price": 6.25,
@@ -9092,6 +9849,7 @@
   {
    "id": "617773",
    "title": "AH Biologisch Rundergehakt 4-pck",
+   "brand": "AH Biologisch",
    "unit": "4 stuks",
    "category": "Vlees",
    "price": 18.96,
@@ -9104,6 +9862,7 @@
   {
    "id": "587374",
    "title": "Campina Zacht en luchtig framboos 2-pack",
+   "brand": "Campina",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 4.54,
@@ -9116,6 +9875,7 @@
   {
    "id": "615229",
    "title": "John West Tonijnstukken in water 3-pack",
+   "brand": "John West",
    "unit": "3 stuks",
    "category": "Vis",
    "price": 8.12,
@@ -9128,6 +9888,7 @@
   {
    "id": "609370",
    "title": "Arla Lactofree magere kwark 3-pack",
+   "brand": "Arla",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 6.24,
@@ -9140,6 +9901,7 @@
   {
    "id": "615291",
    "title": "AH Snijbonen kleinverpakking 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Groente, aardappelen",
    "price": 3.78,
@@ -9152,6 +9914,7 @@
   {
    "id": "617864",
    "title": "AH Roasted ham 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Vleeswaren",
    "price": 9.95,
@@ -9164,6 +9927,7 @@
   {
    "id": "615256",
    "title": "Verkade Nizza kokos 2-pack",
+   "brand": "Verkade",
    "unit": "2 stuks",
    "category": "Koek, snoep, chocolade",
    "price": 3.7,
@@ -9176,6 +9940,7 @@
   {
    "id": "614747",
    "title": "Arla Lactofree Griekse stijl yoghurt 3-pack",
+   "brand": "Arla",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 6.24,
@@ -9188,6 +9953,7 @@
   {
    "id": "594660",
    "title": "Melkunie Bolletjesvla met vanillesmaak 2-pack",
+   "brand": "Melkunie",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 4.35,
@@ -9200,6 +9966,7 @@
   {
    "id": "619795",
    "title": "AH Scharrel kipburger 2 stuks 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Vlees",
    "price": 8.52,
@@ -9212,6 +9979,7 @@
   {
    "id": "589379",
    "title": "Bifi The Original 14-pack family pack",
+   "brand": "Bifi",
    "unit": "2 stuks",
    "category": "Borrel, chips, snacks",
    "price": 7.01,
@@ -9224,6 +9992,7 @@
   {
    "id": "575712",
    "title": "Optimel magere kwark vanille 2-pack",
+   "brand": "Optimel",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 4.73,
@@ -9236,6 +10005,7 @@
   {
    "id": "622348",
    "title": "AH Excellent Forel salade 3-pack",
+   "brand": "AH Excellent",
    "unit": "3 stuks",
    "category": "Vis",
    "price": 9.66,
@@ -9248,6 +10018,7 @@
   {
    "id": "572389",
    "title": "Liga Cracotte vezelrijk",
+   "brand": "Liga",
    "unit": "3 stuks",
    "category": "Bakkerij",
    "price": 6.53,
@@ -9260,6 +10031,7 @@
   {
    "id": "607857",
    "title": "Danone Hüttenkäse original 2-pack",
+   "brand": "Danone",
    "unit": "2 stuks",
    "category": "Kaas",
    "price": 3.97,
@@ -9272,6 +10044,7 @@
   {
    "id": "617756",
    "title": "AH Biologisch Mager rundergehakt 4-pack",
+   "brand": "AH Biologisch",
    "unit": "4 stuks",
    "category": "Vlees",
    "price": 20.86,
@@ -9284,6 +10057,7 @@
   {
    "id": "614752",
    "title": "Arla Skyr vanille yoghurt 0% vet 3-pack",
+   "brand": "Arla",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 6.53,
@@ -9296,6 +10070,7 @@
   {
    "id": "593116",
    "title": "Campina  Griekse yoghurt 1,5% 1kg 2-pack",
+   "brand": "Campina",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 7.2,
@@ -9308,6 +10083,7 @@
   {
    "id": "613190",
    "title": "Paturain Knoflook 3-pack",
+   "brand": "Paturain",
    "unit": "3 stuks",
    "category": "Kaas",
    "price": 5.67,
@@ -9320,6 +10096,7 @@
   {
    "id": "611239",
    "title": "Tony's Chocolonely Filled melk karam zeezout crunch 2-pack",
+   "brand": "Tony's Chocolonely",
    "unit": "2 stuks",
    "category": "Koek, snoep, chocolade",
    "price": 7.58,
@@ -9332,6 +10109,7 @@
   {
    "id": "618269",
    "title": "AH Smeuige pindakaas 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Ontbijtgranen, beleg",
    "price": 10.52,
@@ -9344,6 +10122,7 @@
   {
    "id": "627709",
    "title": "Koopmans Mix voor pannenkoeken origineel 2-pack",
+   "brand": "Koopmans",
    "unit": "2 stuks",
    "category": "Bakkerij",
    "price": 2.18,
@@ -9356,6 +10135,7 @@
   {
    "id": "615107",
    "title": "Princes Tonijnstukken in water 3-pack",
+   "brand": "Princes",
    "unit": "3 stuks",
    "category": "Vis",
    "price": 7.67,
@@ -9368,6 +10148,7 @@
   {
    "id": "627717",
    "title": "Dr. Oetker Ristorante pizza mozzarella 2-pack",
+   "brand": "Dr. Oetker",
    "unit": "2 stuks",
    "category": "Diepvries",
    "price": 5.68,
@@ -9380,6 +10161,7 @@
   {
    "id": "617255",
    "title": "AH Biologisch Jong belegen 30+ plakken 3-pack",
+   "brand": "AH Biologisch",
    "unit": "3 stuks",
    "category": "Kaas",
    "price": 11.31,
@@ -9392,6 +10174,7 @@
   {
    "id": "617741",
    "title": "AH Biologisch Hamburger 2 stuks 3-pack",
+   "brand": "AH Biologisch",
    "unit": "3 stuks",
    "category": "Vlees",
    "price": 12.51,
@@ -9404,6 +10187,7 @@
   {
    "id": "562459",
    "title": "LU Prince ministars melkchocolade 2-pack",
+   "brand": "LU",
    "unit": "2 stuks",
    "category": "Koek, snoep, chocolade",
    "price": 6.36,
@@ -9416,6 +10200,7 @@
   {
    "id": "615239",
    "title": "Arla Biologisch vanille yoghurt halfvol 2-pck",
+   "brand": "Arla",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 4.73,
@@ -9428,6 +10213,7 @@
   {
    "id": "615564",
    "title": "Galbani Mozzarella maxi 2-pack",
+   "brand": "Galbani",
    "unit": "2 stuks",
    "category": "Kaas",
    "price": 5.68,
@@ -9440,6 +10226,7 @@
   {
    "id": "615690",
    "title": "Zuivelhoeve Boer'n yoghurt vanille & muesli 3-pack",
+   "brand": "Zuivelhoeve",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 5.39,
@@ -9452,6 +10239,7 @@
   {
    "id": "614562",
    "title": "Aviko Aardappelbolletjes 3-pack",
+   "brand": "Aviko",
    "unit": "3 stuks",
    "category": "Diepvries",
    "price": 7.1,
@@ -9464,6 +10252,7 @@
   {
    "id": "620350",
    "title": "AH Terra Plantaardig bio 100% pindakaas 3-pack",
+   "brand": "AH Terra",
    "unit": "3 stuks",
    "category": "Ontbijtgranen, beleg",
    "price": 8.24,
@@ -9476,6 +10265,7 @@
   {
    "id": "618115",
    "title": "AH Biologisch Kipfilet 2 stuks 6-pack",
+   "brand": "AH Biologisch",
    "unit": "6 stuks",
    "category": "Vlees",
    "price": 55.23,
@@ -9488,6 +10278,7 @@
   {
    "id": "608749",
    "title": "Lipton Ice tea peach 1.5 L 2-pack",
+   "brand": "Lipton",
    "unit": "2 stuks",
    "category": "Frisdrank, sappen, water",
    "price": 7.01,
@@ -9500,6 +10291,7 @@
   {
    "id": "612873",
    "title": "La Vache Qui Rit Cheez dippers smeerkaas 3-pack",
+   "brand": "La Vache Qui Rit",
    "unit": "3 stuks",
    "category": "Kaas",
    "price": 9.95,
@@ -9512,6 +10304,7 @@
   {
    "id": "578170",
    "title": "AH Greenfields Beefburger bacon 3-pack",
+   "brand": "AH Greenfields",
    "unit": "3 stuks",
    "category": "Vlees",
    "price": 14.22,
@@ -9524,6 +10317,7 @@
   {
    "id": "618632",
    "title": "Streeckgenoten Boterhamworst 3-pck",
+   "brand": "Streeckgenoten",
    "unit": "3 stuks",
    "category": "Vleeswaren",
    "price": 6.81,
@@ -9536,6 +10330,7 @@
   {
    "id": "609668",
    "title": "Arla Lactofree halfvolle melk 2-pack",
+   "brand": "Arla",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 5.3,
@@ -9548,6 +10343,7 @@
   {
    "id": "615281",
    "title": "AH Luxe wok Japans champignons peultjes 2pk",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Groente, aardappelen",
    "price": 5.87,
@@ -9560,6 +10356,7 @@
   {
    "id": "608288",
    "title": "Tony's Chocolonely Reep melk 2-pack",
+   "brand": "Tony's Chocolonely",
    "unit": "2 stuks",
    "category": "Koek, snoep, chocolade",
    "price": 5.11,
@@ -9572,6 +10369,7 @@
   {
    "id": "609667",
    "title": "Arla Lactofree halfvolle melk 2-pack",
+   "brand": "Arla",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 3.7,
@@ -9584,6 +10382,7 @@
   {
    "id": "618636",
    "title": "Streeckgenoten Filet americain 3-pck",
+   "brand": "Streeckgenoten",
    "unit": "3 stuks",
    "category": "Vleeswaren",
    "price": 9.38,
@@ -9596,6 +10395,7 @@
   {
    "id": "619831",
    "title": "AH Boterhamworst 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Vleeswaren",
    "price": 5.67,
@@ -9608,6 +10408,7 @@
   {
    "id": "617871",
    "title": "AH Scharrel flinterdunne kipfilet 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Vleeswaren",
    "price": 9.66,
@@ -9620,6 +10421,7 @@
   {
    "id": "617248",
    "title": "AH Biologisch Bloemenhoning vloeibaar 2-pack",
+   "brand": "AH Biologisch",
    "unit": "2 stuks",
    "category": "Ontbijtgranen, beleg",
    "price": 5.22,
@@ -9632,6 +10434,7 @@
   {
    "id": "608461",
    "title": "Campina Vla vanille smaak 2-pack",
+   "brand": "Campina",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 3.78,
@@ -9644,6 +10447,7 @@
   {
    "id": "601149",
    "title": "Wahid Kipboterhamworst 3-pack",
+   "brand": "Wahid",
    "unit": "3 stuks",
    "category": "Vleeswaren",
    "price": 5.67,
@@ -9656,6 +10460,7 @@
   {
    "id": "598385",
    "title": "AH Verse gnocchi 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Maaltijden, salades",
    "price": 5.74,
@@ -9668,6 +10473,7 @@
   {
    "id": "598376",
    "title": "AH Pastasaus tomaat mascarpone 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Maaltijden, salades",
    "price": 4.78,
@@ -9680,6 +10486,7 @@
   {
    "id": "598377",
    "title": "AH Pestosaus groen 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Borrel, chips, snacks",
    "price": 4.78,
@@ -9692,6 +10499,7 @@
   {
    "id": "618306",
    "title": "AH Tortelloni verdi ricotta spinaci 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Maaltijden, salades",
    "price": 4.78,
@@ -9704,6 +10512,7 @@
   {
    "id": "618339",
    "title": "AH Verse ravioli formaggio e pomodoro 2-pck",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Maaltijden, salades",
    "price": 4.78,
@@ -9716,6 +10525,7 @@
   {
    "id": "618303",
    "title": "AH Tagliatelle all' uovo 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Maaltijden, salades",
    "price": 4.78,
@@ -9728,6 +10538,7 @@
   {
    "id": "617763",
    "title": "AH Pizzadeeg 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Maaltijden, salades",
    "price": 3.82,
@@ -9740,6 +10551,7 @@
   {
    "id": "617976",
    "title": "AH Biologisch Creme fraiche 2-pack",
+   "brand": "AH Biologisch",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 2.86,
@@ -9752,6 +10564,7 @@
   {
    "id": "598379",
    "title": "AH Spaghetti all' uovo 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Maaltijden, salades",
    "price": 4.78,
@@ -9764,6 +10577,7 @@
   {
    "id": "567484",
    "title": "AH Focaccia mozzarella 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Bakkerij",
    "price": 3.63,
@@ -9776,6 +10590,7 @@
   {
    "id": "598365",
    "title": "AH Lasagne all uovo 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Maaltijden, salades",
    "price": 4.78,
@@ -9788,6 +10603,7 @@
   {
    "id": "617652",
    "title": "AH Biologisch Doosje met wilde blauwe bessen 3-pack",
+   "brand": "AH Biologisch",
    "unit": "3 stuks",
    "category": "Fruit, verse sappen",
    "price": 9.48,
@@ -9800,6 +10616,7 @@
   {
    "id": "619660",
    "title": "AH Cappelletti prosciutto crudo 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Maaltijden, salades",
    "price": 4.78,
@@ -9812,6 +10629,7 @@
   {
    "id": "617768",
    "title": "AH Biologisch Runderchipolata 2-pack",
+   "brand": "AH Biologisch",
    "unit": "2 stuks",
    "category": "Vlees",
    "price": 7.66,
@@ -9824,6 +10642,7 @@
   {
    "id": "620218",
    "title": "AH Flammkuchendeeg 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Maaltijden, salades",
    "price": 4.2,
@@ -9836,6 +10655,7 @@
   {
    "id": "622106",
    "title": "AH XL pizzadeeg 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Maaltijden, salades",
    "price": 4.78,
@@ -9848,6 +10668,7 @@
   {
    "id": "618365",
    "title": "AH Zoete kleine appeltjes 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Fruit, verse sappen",
    "price": 5.8,
@@ -9860,6 +10681,7 @@
   {
    "id": "598457",
    "title": "AH Gerookte zalm 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Vis",
    "price": 8.9,
@@ -9872,6 +10694,7 @@
   {
    "id": "617813",
    "title": "AH Biologisch Eieren S M L 3pack",
+   "brand": "AH Biologisch",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 18.89,
@@ -9884,6 +10707,7 @@
   {
    "id": "598466",
    "title": "AH Grillworst 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Vleeswaren",
    "price": 5.41,
@@ -9896,6 +10720,7 @@
   {
    "id": "598046",
    "title": "AH Yorkham 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Vleeswaren",
    "price": 6.77,
@@ -9908,6 +10733,7 @@
   {
    "id": "598042",
    "title": "AH Scharrel roasted kipfilet 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Vleeswaren",
    "price": 7.35,
@@ -9920,6 +10746,7 @@
   {
    "id": "598459",
    "title": "AH Scharrel kipfilet 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Vleeswaren",
    "price": 7.16,
@@ -9932,6 +10759,7 @@
   {
    "id": "617979",
    "title": "AH Creme fraiche light 15% vet 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Zuivel, eieren",
    "price": 2.7,
@@ -9944,6 +10772,7 @@
   {
    "id": "598169",
    "title": "AH Gelderse gekookte worst 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Vleeswaren",
    "price": 3.86,
@@ -9956,6 +10785,7 @@
   {
    "id": "598024",
    "title": "AH Gegrilde beenham 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Vleeswaren",
    "price": 6.77,
@@ -9968,6 +10798,7 @@
   {
    "id": "598474",
    "title": "AH Gerookte slagersachterham 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Vleeswaren",
    "price": 6.77,
@@ -9980,6 +10811,7 @@
   {
    "id": "574575",
    "title": "AH Filet americain 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Vleeswaren",
    "price": 6.19,
@@ -9992,6 +10824,7 @@
   {
    "id": "598463",
    "title": "AH Grillworst kip 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Vleeswaren",
    "price": 5.41,
@@ -10004,6 +10837,7 @@
   {
    "id": "598489",
    "title": "AH Leverworst 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Vleeswaren",
    "price": 3.86,
@@ -10016,6 +10850,7 @@
   {
    "id": "618317",
    "title": "AH Vers geperst sap sinaasappel 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Fruit, verse sappen",
    "price": 7.54,
@@ -10028,6 +10863,7 @@
   {
    "id": "617946",
    "title": "AH Brabantse eierkoeken 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Bakkerij",
    "price": 4.64,
@@ -10040,6 +10876,7 @@
   {
    "id": "602353",
    "title": "AH Zalmfilet 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Vis",
    "price": 10.84,
@@ -10052,6 +10889,7 @@
   {
    "id": "598464",
    "title": "AH Gegrilde yorkham 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Vleeswaren",
    "price": 6.77,
@@ -10064,6 +10902,7 @@
   {
    "id": "598166",
    "title": "AH Gebraden gehakt 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Vleeswaren",
    "price": 4.44,
@@ -10076,6 +10915,7 @@
   {
    "id": "618803",
    "title": "AH Luxe hamburger broodjes 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Bakkerij",
    "price": 3.86,
@@ -10088,6 +10928,7 @@
   {
    "id": "567552",
    "title": "AH Biologisch Eieren S M L 3-pack",
+   "brand": "AH Biologisch",
    "unit": "3 stuks",
    "category": "Zuivel, eieren",
    "price": 27.0,
@@ -10100,6 +10941,7 @@
   {
    "id": "598030",
    "title": "AH Grillworst met zaanlanderkaas 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Vleeswaren",
    "price": 5.41,
@@ -10112,6 +10954,7 @@
   {
    "id": "620342",
    "title": "AH Terra Plantaardig 100% pindakaas naturel 2-pck",
+   "brand": "AH Terra",
    "unit": "2 stuks",
    "category": "Ontbijtgranen, beleg",
    "price": 4.83,
@@ -10124,6 +10967,7 @@
   {
    "id": "619706",
    "title": "AH Scharrel kipfilet stukjes roerbak 4-pack",
+   "brand": "AH",
    "unit": "4 stuks",
    "category": "Vlees",
    "price": 32.94,
@@ -10136,6 +10980,7 @@
   {
    "id": "618357",
    "title": "AH Zalmfilet 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Vis",
    "price": 19.38,
@@ -10148,6 +10993,7 @@
   {
    "id": "597603",
    "title": "AH Tapas boerenmetworst 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Borrel, chips, snacks",
    "price": 6.58,
@@ -10160,6 +11006,7 @@
   {
    "id": "602967",
    "title": "AH Goudse Jong belegen 48+ stuk kvp 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Kaas",
    "price": 14.28,
@@ -10172,6 +11019,7 @@
   {
    "id": "598475",
    "title": "AH Roasted ham 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Vleeswaren",
    "price": 6.77,
@@ -10184,6 +11032,7 @@
   {
    "id": "618318",
    "title": "AH Vers geperst sap sinaasappel 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Fruit, verse sappen",
    "price": 12.19,
@@ -10196,6 +11045,7 @@
   {
    "id": "617772",
    "title": "AH Biologisch Rundergehakt 3-pack",
+   "brand": "AH Biologisch",
    "unit": "3 stuks",
    "category": "Vlees",
    "price": 26.16,
@@ -10208,6 +11058,7 @@
   {
    "id": "607767",
    "title": "Maggi Jus stamppot 3-pack",
+   "brand": "Maggi",
    "unit": "3 stuks",
    "category": "Soepen, sauzen, kruiden, olie",
    "price": 2.47,
@@ -10220,6 +11071,7 @@
   {
    "id": "617771",
    "title": "AH Biologisch Rundergehakt 3-pack",
+   "brand": "AH Biologisch",
    "unit": "3 stuks",
    "category": "Vlees",
    "price": 14.52,
@@ -10232,6 +11084,7 @@
   {
    "id": "602333",
    "title": "AH Scharrel kipburger 2 stuks 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Vlees",
    "price": 5.8,
@@ -10244,6 +11097,7 @@
   {
    "id": "618061",
    "title": "AH Goudse jong belegen 48+ plakken 3pk",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Kaas",
    "price": 17.43,
@@ -10256,6 +11110,7 @@
   {
    "id": "618268",
    "title": "AH Smeuige pindakaas 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Ontbijtgranen, beleg",
    "price": 7.16,
@@ -10268,6 +11123,7 @@
   {
    "id": "617962",
    "title": "Perla Huisblends Classic koffiepads 4-pack",
+   "brand": "Perla Huisblends",
    "unit": "4 stuks",
    "category": "Koffie, thee",
    "price": 22.47,
@@ -10280,6 +11136,7 @@
   {
    "id": "595593",
    "title": "Perla Huisblends Aroma snelfiltermaling 4-pack",
+   "brand": "Perla Huisblends",
    "unit": "4 stuks",
    "category": "Koffie, thee",
    "price": 60.1,
@@ -10292,6 +11149,7 @@
   {
    "id": "622347",
    "title": "AH Excellent Forel salade 2-pack",
+   "brand": "AH Excellent",
    "unit": "2 stuks",
    "category": "Vis",
    "price": 6.58,
@@ -10304,6 +11162,7 @@
   {
    "id": "617755",
    "title": "AH Biologisch Mager rundergehakt 3-pack",
+   "brand": "AH Biologisch",
    "unit": "3 stuks",
    "category": "Vlees",
    "price": 15.98,
@@ -10316,6 +11175,7 @@
   {
    "id": "598465",
    "title": "AH Flinterdunne gegrilde beenham 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Vleeswaren",
    "price": 6.96,
@@ -10328,6 +11188,7 @@
   {
    "id": "598476",
    "title": "AH Scharrel flinterdunne kipfilet 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Vleeswaren",
    "price": 6.58,
@@ -10340,6 +11201,7 @@
   {
    "id": "620348",
    "title": "AH Terra Plantaardig biolgisch 100% pindakas 2pk",
+   "brand": "AH Terra",
    "unit": "2 stuks",
    "category": "Ontbijtgranen, beleg",
    "price": 5.61,
@@ -10352,6 +11214,7 @@
   {
    "id": "602331",
    "title": "AH Pancetta blokjes 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Vlees",
    "price": 5.02,
@@ -10364,6 +11227,7 @@
   {
    "id": "598484",
    "title": "AH Boterhamworst 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Vleeswaren",
    "price": 3.86,
@@ -10376,6 +11240,7 @@
   {
    "id": "598038",
    "title": "AH Scharrel gerookte kipfilet 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Vlees",
    "price": 7.16,
@@ -10388,6 +11253,7 @@
   {
    "id": "618114",
    "title": "AH Biologisch Kipfilet 2 stuks 4-pack",
+   "brand": "AH Biologisch",
    "unit": "4 stuks",
    "category": "Vlees",
    "price": 37.6,
@@ -10400,6 +11266,7 @@
   {
    "id": "618992",
    "title": "AH Biologisch Griekse feta 2-pack",
+   "brand": "AH Biologisch",
    "unit": "2 stuks",
    "category": "Kaas",
    "price": 5.08,
@@ -10412,6 +11279,7 @@
   {
    "id": "618315",
    "title": "AH Vers geperst sap sinaasappel 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Fruit, verse sappen",
    "price": 5.08,
@@ -10424,6 +11292,7 @@
   {
    "id": "619704",
    "title": "AH Scharrel kipfilet stukjes roerbak 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Vlees",
    "price": 24.96,
@@ -10436,6 +11305,7 @@
   {
    "id": "602978",
    "title": "AH Romige brie 60+ 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Kaas",
    "price": 5.66,
@@ -10448,6 +11318,7 @@
   {
    "id": "618316",
    "title": "AH Vers geperst sap sinaasappel 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Fruit, verse sappen",
    "price": 8.21,
@@ -10460,6 +11331,7 @@
   {
    "id": "617651",
    "title": "AH Biologisch Doosje met wilde blauwe bessen 2-pack",
+   "brand": "AH Biologisch",
    "unit": "2 stuks",
    "category": "Fruit, verse sappen",
    "price": 6.45,
@@ -10472,6 +11344,7 @@
   {
    "id": "618113",
    "title": "AH Biologisch Kipfilet 2 stuks 3-pack",
+   "brand": "AH Biologisch",
    "unit": "3 stuks",
    "category": "Vlees",
    "price": 28.49,
@@ -10484,6 +11357,7 @@
   {
    "id": "619406",
    "title": "AH Dunne maiswafels melkchocolade 4x 2-pack",
+   "brand": "AH",
    "unit": "2 stuks",
    "category": "Ontbijtgranen, beleg",
    "price": 4.29,
@@ -10496,6 +11370,7 @@
   {
    "id": "618255",
    "title": "AH Biologisch Rundersoepballetjes 2-pack",
+   "brand": "AH Biologisch",
    "unit": "2 stuks",
    "category": "Vlees",
    "price": 8.8,
@@ -10508,6 +11383,7 @@
   {
    "id": "577858",
    "title": "AH Scharrel gebraden kipflakes kebab 3-pack",
+   "brand": "AH",
    "unit": "3 stuks",
    "category": "Vlees",
    "price": 11.73,
@@ -10520,6 +11396,7 @@
   {
    "id": "618249",
    "title": "AH Greenfields Runder riblap 2-pack",
+   "brand": "AH Greenfields",
    "unit": "2 stuks",
    "category": "Vlees",
    "price": 30.36,
