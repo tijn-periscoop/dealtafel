@@ -2,8 +2,7 @@ name: Aanbiedingen ophalen
 
 on:
   schedule:
-    - cron: "17 4 * * 1"   # elke maandag ~05:17 Nederlandse tijd (nieuwe bonusweek)
-    - cron: "17 4 * * 4"   # donderdag nog eens, voor aanvullingen
+    - cron: "17 4 * * *"   # elke ochtend rond 05:17 (winkels wisselen op verschillende dagen)
   workflow_dispatch:        # handmatig starten via het tabblad Actions
 
 permissions:

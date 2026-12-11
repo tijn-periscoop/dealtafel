@@ -23,7 +23,7 @@ BRANDS = sorted({
     "Karvan Cévitam", "Lassie", "Lotus", "Mars", "Mentos", "Twix", "Snickers", "M&M's", "Oreo", "Philadelphia",
     "Président", "Schwartau", "Silvo", "Vifit", "Yoplait", "Zonnatura", "Ben & Jerry's", "Cup-a-Soup", "Old Amsterdam",
     "Beemster", "Leerdammer", "Galbani", "Unox", "Dubbelfrisss", "DubbelFrisss", "Tuc", "Doritos", "Cheetos", "Kotányi",
-    "Verstegen", "Silan", "Biotex", "Witte Reus", "Sunil", "Omo", "Glorix", "HG", "Swiffer", "Cif", "Ajax",
+    "Verstegen", "Axe", "Rexona", "Leffe", "Hertog Jan", "Amstel", "Bavaria", "Jupiler", "Hollandia", "Gillette", "Head & Shoulders", "Pantene", "Sensodyne", "Zendium", "Prodent", "Sisi", "7-Up", "Royal Club", "Brand", "Kwatta", "Lu", "Hak", "Silan", "Biotex", "Witte Reus", "Sunil", "Omo", "Glorix", "HG", "Swiffer", "Cif", "Ajax",
 }, key=len, reverse=True)
 
 
