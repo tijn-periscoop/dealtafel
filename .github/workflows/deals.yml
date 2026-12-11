@@ -1,0 +1,28 @@
+name: AH-bonus ophalen
+
+on:
+  schedule:
+    - cron: "17 4 * * 1"   # elke maandag ~05:17 Nederlandse tijd (nieuwe bonusweek)
+    - cron: "17 4 * * 4"   # donderdag nog eens, voor aanvullingen
+  workflow_dispatch:        # handmatig starten via het tabblad Actions
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Bonus ophalen
+        run: python3 scripts/fetch_ah.py
+      - name: Opslaan als er iets veranderd is
+        run: |
+          git config user.name "dealtafel-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/deals-ah.json
+          git diff --cached --quiet || git commit -m "AH-bonus week $(date +%V)"
+          git push
