@@ -2,7 +2,7 @@
 <html lang="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Bonuspot</title>
 <meta name="claude:search" content="Bonuspot is een installeerbare weekmenu-app die gerechten samenstelt uit supermarktaanbiedingen. Je kiest een supermarkt, gezin, weekbudget en ontbijt, lunch of avondeten, swipet door de deals, krijgt een weekmenu binnen budget met besparing, wisselt gerechten, opent recepten met hoeveelheden, bewaart en schrijft eigen recepten, importeert recepten van een link en vinkt een boodschappenlijst af. Lijkt op een maaltijdplanner of recepten-app met aanbiedingen, in een retro verpakkingsstijl: kraftpapier, bordeauxrode inkt, gekleurde etiketten en geschulpte strepen.">
 <link rel="manifest" href="manifest.webmanifest">
@@ -444,7 +444,12 @@ footer{border-top:0;padding-block:0 26px;font-family:'DM Mono',monospace;font-si
 .step button{flex:none;width:44px;height:44px;display:grid;place-items:center;padding:0}
 .sr>span{flex:1 1 auto;min-width:0}
 .deal .tag{position:static;align-self:flex-start;margin:0 0 6px;font-size:16px}
-@media (display-mode: standalone) and (max-width:700px){.tabs{position:fixed;left:0;right:0;bottom:0;z-index:6;max-width:none;background:var(--bg);border-top:2px solid var(--ink);padding:8px 10px calc(10px + env(safe-area-inset-bottom,0px))}.tabs a{font-size:11px;padding:9px 12px}body{padding-bottom:86px}.toast{bottom:96px}}
+@media (display-mode: standalone) and (max-width:700px){
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:6;max-width:none;gap:10px;background:var(--bg);border-top:2px solid var(--ink);padding:14px max(14px,env(safe-area-inset-left,0px)) calc(18px + env(safe-area-inset-bottom,0px));scroll-snap-type:x proximity;scroll-padding-inline:14px;-webkit-overflow-scrolling:touch;box-shadow:0 -6px 0 color-mix(in srgb,var(--ink) 8%,transparent)}
+.tabs a{font-size:13px;padding:0 18px;min-height:56px;display:flex;align-items:center;scroll-snap-align:start}
+.tabs::after{content:'';flex:0 0 4px}
+body{padding-bottom:calc(110px + env(safe-area-inset-bottom,0px))}.toast{bottom:calc(120px + env(safe-area-inset-bottom,0px))}}
+body{padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px);padding-top:env(safe-area-inset-top,0px)}
 @media(max-width:600px){.save{transform:rotate(-2deg);justify-self:start}.hero h1{max-width:none}.stripes i{height:16px;margin-top:-6px;background-size:16px 8px,100% 8px}}
 </style>
 <script>
@@ -465,9 +470,17 @@ yoghurt:['Halfvolle yoghurt','1 liter',1.45,'Zuivel','#f7f5ee'],havermout:['Have
 brood:['Volkorenbrood','heel',2.19,'Brood','#b07a45'],kaas:['Jong belegen kaas plakken','190 g',2.89,'Kaas','#f5cf55'],ham:['Achterham','150 g',2.19,'Vleeswaren','#f0a6a0'],
 melk:['Halfvolle melk','1,5 liter',1.59,'Zuivel','#fbfaf5'],banaan:['Bananen','5 stuks',1.49,'Fruit','#f7d84a'],appel:['Appels','1 kg',2.29,'Fruit','#9fc442'],
 komkommer:['Komkommer','per stuk',0.89,'Groente','#4f9a4a'],tomaten:['Trostomaten','500 g',1.99,'Groente','#e5452f'],pindakaas:['Pindakaas','350 g',2.29,'Broodbeleg','#a86a32'],
-soep:['Tomatensoep','570 ml',1.69,'Soep','#d4442c']};
+soep:['Tomatensoep','570 ml',1.69,'Soep','#d4442c'],
+courgette:['Courgette','per stuk',.99,'Groente','#5c9b3a'],wortel:['Winterpeen','1 kg',1.29,'Groente','#f08a24'],sperziebonen:['Sperziebonen','400 g',2.19,'Groente','#4f8f2f'],
+bloemkool:['Bloemkool','per stuk',2.29,'Groente','#f1ead5'],zoeteaardappel:['Zoete aardappel','1 kg',2.99,'Groente','#e98b3a'],rodekool:['Rode kool gesneden','500 g',1.49,'Groente','#7a2f5a'],
+witlof:['Witlof','500 g',1.79,'Groente','#e9e6b5'],spekjes:['Spekreepjes','250 g',2.49,'Vlees','#e09a9a'],mozzarella:['Mozzarella','125 g',1.19,'Kaas','#f7f5ee'],
+mie:['Mie','250 g',1.29,'Basis','#f0cf7a'],kidneybonen:['Kidneybonen','400 g',.89,'Basis','#8a2d2a'],mais:['Maïs','300 g',.99,'Basis','#f6d743'],linzen:['Rode linzen','500 g',1.89,'Basis','#e07a4a'],
+garnalen:['Garnalen','200 g',4.99,'Vis','#f4a28c'],tonijn:['Tonijn in water','160 g',1.49,'Vis','#c9a68a'],pizzadeeg:['Pizzadeeg','400 g',1.79,'Basis','#e8d1a0'],
+hagelslag:['Hagelslag','400 g',1.99,'Broodbeleg','#4a2a1a'],mandarijnen:['Mandarijnen','1 kg',2.49,'Fruit','#f59a2a'],kwark:['Magere kwark','500 g',1.29,'Zuivel','#f7f5ee'],
+crackers:['Volkoren crackers','250 g',1.39,'Brood','#d9a866'],avocado:['Avocado','2 stuks',1.99,'Groente','#6b8e23']};
 const DEALABLE=['kip','gehakt','rookworst','zalm','kabeljauw','tofu','feta','pasta','prei','boerenkool','spinazie','paprika','broccoli','champignons','kikkererwten','eieren','aardappelen',
- 'yoghurt','havermout','granola','brood','kaas','ham','melk','banaan','appel','komkommer','tomaten','pindakaas','soep'];
+ 'yoghurt','havermout','granola','brood','kaas','ham','melk','banaan','appel','komkommer','tomaten','pindakaas','soep',
+ 'courgette','wortel','sperziebonen','bloemkool','zoeteaardappel','rodekool','witlof','spekjes','mozzarella','mie','kidneybonen','mais','linzen','garnalen','tonijn','pizzadeeg','hagelslag','mandarijnen','kwark','crackers','avocado'];
 // [naam, keuken, minuten, apparaat, type, [[product, deel van verpakking per volwassen portie]], [in huis], maaltijd, pittig]
 const REC=[
 ['Gewokte kipdij met paprika en rijst','Aziatisch',25,'','vlees',[['kip',.35],['paprika',.33],['rijst',.08]],['sojasaus','knoflook','gember'],'diner'],
@@ -495,7 +508,48 @@ const REC=[
 ['Omelet met paprika en kaas','Lunch',10,'','vega',[['eieren',.3],['paprika',.2],['kaas',.15]],['boter'],'lunch'],
 ['Wrap met hummus en rauwkost','Lunch',10,'','vega',[['wraps',.25],['kikkererwten',.25],['komkommer',.25],['tomaten',.2]],['citroen','tahin'],'lunch'],
 ['Pastasalade met feta en tomaat','Lunch',20,'','vega',[['pasta',.35],['tomaten',.25],['komkommer',.25],['feta',.2]],['olijfolie'],'lunch'],
-['Broodje ei met komkommer','Lunch',15,'','vega',[['brood',.15],['eieren',.2],['komkommer',.2]],['mayonaise'],'lunch']];
+['Broodje ei met komkommer','Lunch',15,'','vega',[['brood',.15],['eieren',.2],['komkommer',.2]],['mayonaise'],'lunch'],
+['Pasta pesto met courgette en kip','Italiaans',20,'','vlees',[['pasta',0.5],['courgette',0.5],['kip',0.3]],['groene pesto','Parmezaanse kaas'],'diner'],
+['Kip tikka met bloemkool en rijst','Indiaas',30,'','vlees',[['kip',0.35],['bloemkool',0.3],['yoghurt',0.1],['rijst',0.08]],['tikka masala kruiden','ui'],'diner',1],
+['Chili sin carne','Mexicaans',30,'','vega',[['kidneybonen',0.5],['mais',0.4],['paprika',0.33],['tomaat',0.5],['rijst',0.08]],['chilikruiden','ui'],'diner',1],
+['Chili con carne','Mexicaans',35,'','vlees',[['gehakt',0.35],['kidneybonen',0.5],['tomaat',0.5],['rijst',0.08]],['chilikruiden','ui'],'diner',1],
+['Nasi met kip en sperziebonen','Indonesisch',30,'','vlees',[['rijst',0.08],['kip',0.3],['sperziebonen',0.4],['eieren',0.1]],['nasikruiden','ketjap','ui'],'diner'],
+['Bami met spekjes en groente','Indonesisch',25,'','vlees',[['mie',0.5],['spekjes',0.3],['wortel',0.1],['prei',0.3]],['bamikruiden','ketjap'],'diner'],
+['Hutspot met rookworst','Hollands',35,'','vlees',[['aardappelen',0.15],['wortel',0.25],['rookworst',0.5]],['ui','boter','melk'],'diner'],
+['Rode kool met gehaktballen en aardappelen','Hollands',40,'','vlees',[['rodekool',0.35],['aardappelen',0.15],['gehakt',0.35]],['kruidnagel','appelstroop','boter'],'diner'],
+['Witlof met ham en kaas uit de oven','Hollands',45,'oven','vlees',[['witlof',0.5],['ham',0.5],['kaas',0.25],['aardappelen',0.15]],['bloem','boter','melk','nootmuskaat'],'diner'],
+['Zoete-aardappelcurry met linzen','Indiaas',30,'','vega',[['zoeteaardappel',0.25],['linzen',0.12],['kokos',0.5],['spinazie',0.3]],['kerriepoeder','ui'],'diner'],
+['Pizza met mozzarella en paprika','Italiaans',30,'oven','vega',[['pizzadeeg',0.5],['mozzarella',1],['tomaat',0.3],['paprika',0.3]],['oregano','olijfolie'],'diner'],
+['Roerbak met garnalen en mie','Aziatisch',20,'','vis',[['garnalen',0.5],['mie',0.5],['paprika',0.33],['sperziebonen',0.3]],['sojasaus','knoflook','gember'],'diner'],
+['Ovenschotel met zoete aardappel en gehakt','Hollands',45,'oven','vlees',[['zoeteaardappel',0.3],['gehakt',0.35],['spinazie',0.3],['kaas',0.15]],['ui','nootmuskaat'],'diner'],
+['Tonijnpasta met tomaat','Italiaans',20,'','vis',[['pasta',0.5],['tonijn',1],['tomaat',0.5]],['kappertjes','ui','knoflook'],'diner'],
+['Gevulde paprika\'s met gehakt en rijst','Hollands',40,'oven','vlees',[['paprika',0.67],['gehakt',0.3],['rijst',0.06],['kaas',0.15]],['ui','paprikapoeder'],'diner'],
+['Kip met courgette en krieltjes uit de oven','Hollands',35,'oven','vlees',[['kip',0.35],['courgette',0.5],['krieltjes',0.33]],['olijfolie','Italiaanse kruiden'],'diner'],
+['Bloemkool met kaassaus en gehaktballetjes','Hollands',40,'','vlees',[['bloemkool',0.4],['kaas',0.2],['aardappelen',0.15],['gehakt',0.3]],['bloem','boter','melk','nootmuskaat'],'diner'],
+['Wraps met kip, avocado en maïs','Mexicaans',20,'','vlees',[['wraps',0.25],['kip',0.3],['avocado',0.5],['mais',0.3]],['tacokruiden','zure room'],'diner'],
+['Spaghetti bolognese','Italiaans',35,'','vlees',[['pasta',0.5],['gehakt',0.3],['tomaat',0.5],['wortel',0.1]],['ui','knoflook','oregano'],'diner'],
+['Risotto met spinazie en spekjes','Italiaans',35,'','vlees',[['risotto',0.2],['spinazie',0.4],['spekjes',0.3]],['bouillon','ui','Parmezaanse kaas'],'diner'],
+['Pannenkoeken met spek','Hollands',30,'','vlees',[['eieren',0.2],['melk',0.25],['spekjes',0.25]],['bloem','stroop','boter'],'diner'],
+['Zalm teriyaki met rijst en broccoli','Japans',25,'','vis',[['zalm',0.5],['rijst',0.08],['broccoli',0.4]],['teriyakisaus','sesamzaad'],'diner'],
+['Linzendahl met rijst','Indiaas',30,'','vega',[['linzen',0.12],['tomaat',0.5],['kokos',0.4],['rijst',0.08]],['kerriepoeder','ui','gember'],'diner'],
+['Kabeljauw met zoete-aardappelpuree en sperziebonen','Hollands',30,'','vis',[['kabeljauw',0.5],['zoeteaardappel',0.3],['sperziebonen',0.4]],['boter'],'diner'],
+['Mie goreng met ei en groente','Indonesisch',20,'','vega',[['mie',0.5],['eieren',0.2],['wortel',0.1],['sperziebonen',0.3]],['ketjap','knoflook','sambal'],'diner'],
+['Kwark met mandarijn en granola','Ontbijt',5,'','vega',[['kwark',0.3],['mandarijnen',0.15],['granola',0.1]],['honing'],'ontbijt'],
+['Crackers met avocado en ei','Ontbijt',10,'','vega',[['crackers',0.12],['avocado',0.25],['eieren',0.1]],['citroen'],'ontbijt'],
+['Brood met hagelslag','Ontbijt',3,'','vega',[['brood',0.12],['hagelslag',0.06]],['boter'],'ontbijt'],
+['Overnight oats met banaan','Ontbijt',5,'','vega',[['havermout',0.1],['melk',0.15],['banaan',0.2]],['honing','kaneel'],'ontbijt'],
+['Wentelteefjes','Ontbijt',15,'','vega',[['brood',0.12],['eieren',0.1],['melk',0.1]],['kaneel','suiker','boter'],'ontbijt'],
+['Yoghurt met appel en havermout','Ontbijt',5,'','vega',[['yoghurt',0.2],['appel',0.15],['havermout',0.06]],['kaneel'],'ontbijt'],
+['Bananenpannenkoekjes','Ontbijt',15,'','vega',[['banaan',0.2],['eieren',0.1],['havermout',0.06]],['boter'],'ontbijt'],
+['Crackers met kaas en komkommer','Ontbijt',5,'','vega',[['crackers',0.12],['kaas',0.2],['komkommer',0.15]],[],'ontbijt'],
+['Linzensoep met brood','Lunch',30,'','vega',[['linzen',0.08],['wortel',0.1],['tomaat',0.25],['brood',0.12]],['bouillon','ui','kerriepoeder'],'lunch'],
+['Wrap met tonijn en maïs','Lunch',10,'','vis',[['wraps',0.25],['tonijn',0.5],['mais',0.25],['komkommer',0.2]],['mayonaise'],'lunch'],
+['Tosti caprese','Lunch',10,'','vega',[['brood',0.15],['mozzarella',0.5],['tomaten',0.15]],['groene pesto'],'lunch'],
+['Courgettesoep met brood','Lunch',25,'','vega',[['courgette',0.5],['brood',0.12]],['bouillon','ui','kookroom'],'lunch'],
+['Avocadotoast met ei','Lunch',10,'','vega',[['brood',0.12],['avocado',0.25],['eieren',0.2]],['citroen'],'lunch'],
+['Rijstsalade met tonijn en maïs','Lunch',20,'','vis',[['rijst',0.06],['tonijn',0.5],['mais',0.25],['paprika',0.2]],['olijfolie','citroen'],'lunch'],
+['Pizzabroodjes','Lunch',15,'oven','vlees',[['brood',0.15],['tomaat',0.15],['kaas',0.2],['ham',0.25]],['oregano'],'lunch'],
+['Eiersalade op crackers','Lunch',15,'','vega',[['crackers',0.12],['eieren',0.2],['komkommer',0.15]],['mayonaise'],'lunch']];
 const STEPS=[
 ["Kook de rijst volgens de verpakking.","Snijd de kipdij in reepjes en de paprika in stukjes; hak knoflook en gember fijn.","Bak de kip in een hete wok met wat olie 5 minuten bruin.","Wok paprika, knoflook en gember 4 minuten mee, blus af met sojasaus en serveer met de rijst."],
 ["Kook de tagliatelle 2–3 minuten in ruim water met zout.","Fruit de knoflook kort in olijfolie en laat de spinazie erin slinken.","Schep de pasta door de spinazie en verkruimel de feta erover. Op smaak met peper."],
@@ -522,9 +576,50 @@ const STEPS=[
 ["Klop de eieren los met peper en zout.","Bak de paprika 3 minuten in boter.","Giet de eieren erover, strooi de kaas erop en laat op laag vuur stollen."],
 ["Pureer de kikkererwten met citroensap, tahin en een scheut water tot hummus.","Snijd komkommer en tomaat in reepjes.","Besmeer de wraps met hummus, beleg met de rauwkost en rol op."],
 ["Kook de pasta en spoel af met koud water.","Snijd tomaat en komkommer in blokjes.","Meng alles met olijfolie en verkruimel de feta erover."],
-["Kook de eieren 8 minuten, laat schrikken en pel ze.","Prak de eieren met mayonaise, peper en zout.","Beleg het brood met de eiersalade en plakjes komkommer."]];
+["Kook de eieren 8 minuten, laat schrikken en pel ze.","Prak de eieren met mayonaise, peper en zout.","Beleg het brood met de eiersalade en plakjes komkommer."],
+["Kook de pasta.","Snijd de kip en de courgette in blokjes.","Bak de kip goudbruin en bak de courgette 4 minuten mee.","Schep pasta en pesto erdoor en bestrooi met Parmezaanse kaas."],
+["Kook de rijst. Snijd de kip in blokjes en de bloemkool in kleine roosjes.","Fruit de ui, bak de kip met de kruiden 5 minuten.","Voeg de bloemkool en een scheut water toe en laat 10 minuten garen.","Roer de yoghurt erdoor en serveer met de rijst."],
+["Kook de rijst. Snipper de ui en snijd de paprika.","Bak ui en paprika 5 minuten met de chilikruiden.","Voeg tomaten, uitgelekte bonen en maïs toe en laat 15 minuten pruttelen.","Serveer met de rijst."],
+["Kook de rijst. Rul het gehakt met de ui.","Voeg de chilikruiden en tomaten toe.","Doe de uitgelekte bonen erbij en laat 15 minuten zachtjes koken.","Serveer met de rijst."],
+["Kook de rijst, liefst een uur van tevoren, en laat afkoelen.","Kook de sperziebonen 5 minuten en snijd ze in stukjes.","Bak ui en kip met de nasikruiden, voeg bonen en rijst toe en roerbak 5 minuten.","Breng op smaak met ketjap en serveer met een gebakken ei."],
+["Kook de mie volgens de verpakking.","Bak de spekjes uit.","Roerbak de prei en wortel in reepjes 5 minuten mee met de bamikruiden.","Schep de mie erdoor en breng op smaak met ketjap."],
+["Schil de aardappelen, snijd ze met de wortel en ui in stukken.","Kook alles samen in 20 minuten gaar.","Verwarm de rookworst 10 minuten in heet water.","Stamp grof met boter en een scheut melk en serveer met de rookworst."],
+["Stoof de rode kool met een kruidnagel en een lepel appelstroop 30 minuten.","Draai van het gehakt met peper en zout ballen en braad ze 15 minuten in boter.","Kook de aardappelen gaar.","Serveer alles samen met de jus uit de pan."],
+["Verwarm de oven op 200 °C. Kook de witlof 5 minuten en laat uitlekken.","Rol elke struik in een plak ham en leg in een ovenschaal.","Maak een kaassaus van boter, bloem, melk en de helft van de kaas met nootmuskaat.","Giet de saus erover, strooi de rest van de kaas erop en bak 25 minuten. Serveer met gekookte aardappelen."],
+["Snijd de zoete aardappel in blokjes en snipper de ui.","Fruit de ui met kerriepoeder, voeg aardappel, linzen, kokosmelk en een scheut water toe.","Laat 20 minuten zachtjes koken.","Laat de spinazie erin slinken."],
+["Verwarm de oven op 225 °C en rol het deeg uit op bakpapier.","Besmeer met gezeefde tomaten en strooi oregano erover.","Beleg met paprika en stukjes mozzarella en besprenkel met olijfolie.","Bak 12–15 minuten tot de rand goudbruin is."],
+["Kook de mie en de sperziebonen.","Roerbak knoflook, gember en paprika 3 minuten.","Voeg de garnalen toe en bak 2 minuten.","Schep mie en bonen erdoor en blus af met sojasaus."],
+["Verwarm de oven op 200 °C. Kook de zoete aardappel gaar en stamp fijn.","Rul het gehakt met de ui en laat de spinazie erin slinken.","Doe het gehakt in een ovenschaal en verdeel de puree erover.","Strooi de kaas erop en bak 20 minuten."],
+["Kook de pasta.","Fruit ui en knoflook, voeg de gezeefde tomaten toe en laat 5 minuten koken.","Roer de uitgelekte tonijn en kappertjes erdoor.","Schep de pasta door de saus."],
+["Verwarm de oven op 200 °C en kook de rijst.","Rul het gehakt met ui en paprikapoeder en meng met de rijst.","Halveer de paprika's, vul ze en strooi de kaas erop.","Bak 25 minuten in de oven."],
+["Verwarm de oven op 210 °C.","Halveer de krieltjes en snijd courgette en kip in stukken.","Meng alles met olijfolie, kruiden, peper en zout op een bakplaat.","Rooster 30 minuten en schep halverwege om."],
+["Kook de aardappelen en de bloemkoolroosjes gaar.","Draai kleine gehaktballetjes en bak ze rondom bruin.","Maak een saus van boter, bloem en melk en smelt de kaas erin.","Giet de saus over de bloemkool en serveer met aardappelen en balletjes."],
+["Snijd de kip in reepjes en bak met de tacokruiden gaar.","Prak de avocado met wat zout.","Verwarm de wraps kort.","Vul met avocado, kip, maïs en een lepel zure room."],
+["Rul het gehakt met ui, knoflook en geraspte wortel.","Voeg de tomaten en oregano toe en laat 20 minuten pruttelen.","Kook de pasta.","Serveer de saus op de pasta."],
+["Bak de spekjes uit en zet apart.","Fruit de ui en bak de risottorijst 1 minuut mee.","Voeg beetje bij beetje hete bouillon toe, ongeveer 20 minuten.","Roer spinazie, spekjes en Parmezaanse kaas erdoor."],
+["Klop bloem, eieren en melk tot een glad beslag.","Bak wat spekreepjes in de pan.","Giet een laag beslag erover en bak beide kanten goudbruin.","Serveer met stroop."],
+["Kook de rijst en stoom de broccoli 5 minuten.","Bak de zalm 3 minuten per kant.","Schenk de teriyakisaus erbij en laat kort inkoken.","Serveer met rijst en broccoli en bestrooi met sesamzaad."],
+["Kook de rijst.","Fruit ui en gember met de kerriepoeder.","Voeg linzen, tomaten, kokosmelk en een scheut water toe.","Laat 20 minuten zachtjes koken tot de linzen zacht zijn."],
+["Kook de zoete aardappel gaar en stamp met boter.","Kook de sperziebonen 6 minuten.","Bak de kabeljauw 3–4 minuten per kant.","Serveer met de puree en de bonen."],
+["Kook de mie en de sperziebonen.","Roerbak knoflook en wortel in reepjes 3 minuten.","Schep mie en bonen erdoor en breng op smaak met ketjap.","Serveer met een gebakken ei en sambal apart voor wie dat lust."],
+["Schep de kwark in kommen.","Pel de mandarijnen en verdeel de partjes erover.","Strooi de granola erop en eventueel wat honing."],
+["Kook de eieren 8 minuten.","Prak de avocado met een beetje citroen en zout.","Besmeer de crackers en leg plakjes ei erop."],
+["Besmeer het brood met boter.","Strooi er ruim hagelslag op."],
+["Meng de havermout met melk en kaneel in een potje.","Zet een nacht in de koelkast.","Leg 's ochtends plakjes banaan erop en eventueel wat honing."],
+["Klop eieren, melk en kaneel los.","Haal de sneetjes brood door het eimengsel.","Bak ze in boter goudbruin en bestrooi met suiker."],
+["Schep de yoghurt in kommen.","Snijd de appel in blokjes.","Strooi havermout, appel en kaneel erover."],
+["Prak de banaan en meng met de eieren en havermout.","Bak kleine pannenkoekjes in boter, 2 minuten per kant."],
+["Beleg de crackers met kaas.","Leg er plakjes komkommer op."],
+["Fruit de ui met de kerriepoeder en de wortel in blokjes.","Voeg linzen, tomaten en bouillon toe.","Laat 20 minuten koken en pureer grof.","Serveer met brood."],
+["Meng de uitgelekte tonijn met maïs en een lepel mayonaise.","Snijd de komkommer in reepjes.","Vul de wraps en rol ze op."],
+["Besmeer het brood met pesto.","Beleg met mozzarella en plakjes tomaat.","Bak in een tosti-ijzer of pan tot de kaas smelt."],
+["Fruit de ui en bak de courgette in stukjes kort mee.","Voeg bouillon toe en kook 15 minuten.","Pureer en roer een scheut kookroom erdoor. Serveer met brood."],
+["Rooster het brood.","Prak de avocado met citroen, peper en zout.","Bak of pocheer de eieren en leg ze op de toast."],
+["Kook de rijst en laat afkoelen.","Snijd de paprika in blokjes.","Meng alles met olijfolie, citroensap, peper en zout."],
+["Verwarm de oven op 200 °C.","Besmeer het brood met gezeefde tomaten en strooi oregano erover.","Beleg met ham en kaas en bak 8–10 minuten."],
+["Kook de eieren 8 minuten en pel ze.","Prak ze met mayonaise, peper en zout.","Beleg de crackers met eiersalade en komkommer."]];
 // prijsindicatie voor spullen die je meestal in huis hebt
-const PANTRY={sojasaus:1.79,knoflook:.99,gember:.79,olijfolie:5.49,melk:1.15,mosterd:1.09,citroen:.49,ui:1.19,oregano:1.29,boter:2.49,nootmuskaat:1.49,'rode currypasta':1.99,limoen:.45,kerriepoeder:1.29,paprikapoeder:1.19,bouillon:1.39,'Parmezaanse kaas':2.99,komijn:1.29,brood:2.19,tacokruiden:.99,'zure room':1.09,kookroom:1.29,honing:2.79,kaneel:1.29,peterselie:.99,tahin:3.49,mayonaise:1.99,bloem:.99};
+const PANTRY={sojasaus:1.79,knoflook:.99,gember:.79,olijfolie:5.49,melk:1.15,mosterd:1.09,citroen:.49,ui:1.19,oregano:1.29,boter:2.49,nootmuskaat:1.49,'rode currypasta':1.99,limoen:.45,kerriepoeder:1.29,paprikapoeder:1.19,bouillon:1.39,'Parmezaanse kaas':2.99,komijn:1.29,brood:2.19,tacokruiden:.99,'zure room':1.09,kookroom:1.29,honing:2.79,kaneel:1.29,peterselie:.99,tahin:3.49,mayonaise:1.99,bloem:.99,'groene pesto':1.99,'tikka masala kruiden':1.29,chilikruiden:.99,nasikruiden:.99,bamikruiden:.99,ketjap:1.99,kruidnagel:1.49,appelstroop:1.69,teriyakisaus:2.49,sesamzaad:1.29,kappertjes:1.49,stroop:1.89,suiker:1.19,sambal:1.29,'Italiaanse kruiden':1.29};
 const SIZE=k=>{const u=PROD[k][1];let m;if(m=/([\d,]+)\s*kg/.exec(u))return[parseFloat(m[1].replace(',','.'))*1000,'g'];if(m=/([\d,]+)\s*liter/.exec(u))return[parseFloat(m[1].replace(',','.'))*1000,'ml'];
  if(m=/(\d+)\s*ml/.exec(u))return[+m[1],'ml'];if(m=/(\d+)\s*g\b/.exec(u))return[+m[1],'g'];if(m=/(\d+)\s*stuks/.exec(u))return[+m[1],'st'];if(u==='heel')return[22,'snee'];return[1,'st']};
 const qty=(k,share)=>{const[sz,u]=SIZE(k),x=sz*share*portions();if(u==='g'||u==='ml'){const r=x>100?25:5;return Math.max(r,Math.round(x/r)*r)+' '+u}
@@ -546,7 +641,11 @@ const MATCH={kip:[/kipdij/i],gehakt:[/gehakt/i,/bal|worst|schotel|gebraden/i],ro
  paprika:[/paprika/i,/chips|pringles|lay|poeder|saus|spread|kruiden|snoep|worst/i],broccoli:[/broccoli/i,/soep|maaltijd/i],champignons:[/champignon/i,/saus|soep|cup|wok|cr[eè]me|pizza/i],kikkererwten:[/kikkererwt/i,/hummus/i],eieren:[/\beieren\b/i],aardappelen:[/aardappel/i,/bolletje|zoete|chips|kroket|puree|schijf|partjes|salade|r[oö]sti|frites|gratin/i],
  yoghurt:[/\byoghurt\b/i,/drink|optimel|kwark|ijs|room|choco|breaker|hoekje|perzik|aardbei|vanille|framboos|mango|kers|perzik/i],havermout:[/havermout/i],granola:[/granola|muesli/i,/yoghurt|reep|bar\b/i],brood:[/\bbrood\b|volkorenbrood|tarwebrood|meergranen/i,/beleg|kruim|paneer|chips|stokbrood/i],
  kaas:[/belegen|gouda|\bkaas\b/i,/smeer|room|feta|geit|snack|saus|stengel/i],ham:[/\bham\b|achterham/i,/kaas.*ham.*tosti/i],melk:[/\bmelk\b/i,/choco|kokos|karne|chocolade|haver|soja|amandel/i],
- banaan:[/banan/i,/chips|smoothie|brood/i],appel:[/\bappel/i,/sap|moes|taart|flap|chips|stroop|kool|hak|stukjes|azijn|kaneel|crumble|koek/i],komkommer:[/komkommer/i],tomaten:[/tomaat|tomaten/i,/saus|gezeefd|puree|ketchup|soep|gedroogd|blik/i],pindakaas:[/pindakaas/i],soep:[/soep/i,/groentepakket|balletjes/i]};
+ banaan:[/banan/i,/chips|smoothie|brood/i],appel:[/\bappel/i,/sap|moes|taart|flap|chips|stroop|kool|hak|stukjes|azijn|kaneel|crumble|koek/i],komkommer:[/komkommer/i],tomaten:[/tomaat|tomaten/i,/saus|gezeefd|puree|ketchup|soep|gedroogd|blik/i],courgette:[/courgette/i,/soep|maaltijd|spaghetti|noodle/i],wortel:[/winterpeen|wortel|\bpeen\b/i,/sap|soep|cake|taart|snack/i],sperziebonen:[/sperzieb/i],bloemkool:[/bloemkool/i,/rijst|soep|maaltijd|kaas/i],
+ zoeteaardappel:[/zoete aardappel/i,/friet|chips/i],rodekool:[/rode kool/i,/stamppot|maaltijd/i],witlof:[/witlof/i],spekjes:[/spekblok|spekreep|spekjes|ontbijtspek/i],mozzarella:[/mozzarella/i,/snack|stick/i],
+ mie:[/\bmie\b|noedel|noodle/i,/kip|soep|cup|maaltijd|saus/i],kidneybonen:[/kidney/i],mais:[/\bma[iï]s\b/i,/chips|wafel|olie|zetmeel|pop/i],linzen:[/linzen/i,/soep|chips/i],garnalen:[/garnal/i,/salade|cocktail|kroket|sushi/i],
+ tonijn:[/tonijn/i,/salade|spread|sushi/i],pizzadeeg:[/pizzadeeg|deeg voor pizza/i],hagelslag:[/hagelslag/i],mandarijnen:[/mandarijn/i],kwark:[/kwark/i,/drink|toetje|vla|ijs/i],crackers:[/cracker/i,/kaas|snack/i],avocado:[/avocado/i,/salade|spread|olie/i],
+ pindakaas:[/pindakaas/i],soep:[/soep/i,/groentepakket|balletjes/i]};
 let REAL=null;
 const fmtUntil=s=>{const m=/^(\d{4})-(\d\d)-(\d\d)/.exec(s||'');if(!m)return sampleUntil;const d=new Date(+m[1],m[2]-1,+m[3]);return 't/m '+['zo','ma','di','wo','do','vr','za'][d.getDay()]+' '+d.getDate()+' '+MON[d.getMonth()]};
 
@@ -759,7 +858,7 @@ const SYN=[[/kipdij|kippendij|kipfilet|kippenfilet|\bkip\b/,'kip'],[/gehakt/,'ge
  [/paprika(?!poeder|\s*poeder|kruiden)/,'paprika'],[/broccoli/,'broccoli'],[/champignon/,'champignons'],[/kikkererwt/,'kikkererwten'],[/\beieren\b|\bei\b|\beieren\b/,'eieren'],[/krieltjes|kriel/,'krieltjes'],
  [/(?<!zoete )aardappel/,'aardappelen'],[/gezeefde tomaten|tomatenblokjes|passata|tomaten uit blik|tomatenpuree/,'tomaat'],[/kokosmelk/,'kokos'],[/wraps?\b|tortilla/,'wraps'],[/yoghurt/,'yoghurt'],
  [/havermout/,'havermout'],[/granola|muesli/,'granola'],[/\bbrood|sneetjes|boterham/,'brood'],[/(?<!parmezaanse |geraspte parmezaanse )\bkaas\b|belegen|gouda/,'kaas'],[/\bham\b/,'ham'],[/(?<!kokos|karne)\bmelk\b/,'melk'],
- [/banaan|bananen/,'banaan'],[/\bappels?\b/,'appel'],[/komkommer/,'komkommer'],[/tomaat|tomaten/,'tomaten'],[/pindakaas/,'pindakaas'],[/tomatensoep/,'soep']];
+ [/banaan|bananen/,'banaan'],[/\bappels?\b/,'appel'],[/komkommer/,'komkommer'],[/tomaat|tomaten/,'tomaten'],[/pindakaas/,'pindakaas'],[/tomatensoep/,'soep'],[/courgette/,'courgette'],[/winterpeen|wortel|\bpeen/,'wortel'],[/sperzieb/,'sperziebonen'],[/bloemkool/,'bloemkool'],[/zoete aardappel/,'zoeteaardappel'],[/rode kool/,'rodekool'],[/witlof/,'witlof'],[/spek/,'spekjes'],[/mozzarella/,'mozzarella'],[/\bmie\b|noedel|noodle/,'mie'],[/kidney/,'kidneybonen'],[/\bma[iï]s\b/,'mais'],[/linzen/,'linzen'],[/garnal/,'garnalen'],[/tonijn/,'tonijn'],[/pizzadeeg/,'pizzadeeg'],[/hagelslag/,'hagelslag'],[/mandarijn/,'mandarijnen'],[/kwark/,'kwark'],[/cracker/,'crackers'],[/avocado/,'avocado']];
 const findKey=t=>{t=t.toLowerCase();if(/poeder|bouillon|azijn|saus\b|sambal|kruiden|ketjap/.test(t)&&!/tomatensaus/.test(t))return null;const h=SYN.find(([re])=>re.test(t));return h?h[1]:null};
 const numOf=x=>{if(!x)return null;x=x.replace('½','.5').replace('¼','.25').replace('¾','.75').replace(',','.');const f=/^(\d+)\s*\/\s*(\d+)$/.exec(x);if(f)return f[1]/f[2];const m=/(\d*\.?\d+)/.exec(x);return m?parseFloat(m[1]):null};
 const ING_RE=/^\s*([\d.,\/½¼¾]+(?:\s*[-–]\s*[\d.,]+)?)?\s*(kg|kilo|gram|gr|g|ml|cl|dl|liter|l|eetlepels?|el|theelepels?|tl|stuks?|tenen|teen|blikjes?|blik|pakjes?|pak|zakjes?|zak|bosjes?|bos|snufje|plakjes?|plakken|sneetjes?|sneden|snee)?\b\.?\s*(.*)$/i;
