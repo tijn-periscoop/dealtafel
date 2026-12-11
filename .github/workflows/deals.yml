@@ -1,4 +1,4 @@
-name: AH-bonus ophalen
+name: Aanbiedingen ophalen
 
 on:
   schedule:
@@ -17,12 +17,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Bonus ophalen
+      - name: Albert Heijn ophalen
         run: python3 scripts/fetch_ah.py
+        continue-on-error: true
+      - name: Jumbo, Lidl, Aldi en Dirk ophalen
+        run: python3 scripts/fetch_stores.py
+        continue-on-error: true
       - name: Opslaan als er iets veranderd is
         run: |
           git config user.name "dealtafel-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/deals-ah.json
-          git diff --cached --quiet || git commit -m "AH-bonus week $(date +%V)"
+          git add data/deals-*.json
+          git diff --cached --quiet || git commit -m "Aanbiedingen week $(date +%V)"
           git push

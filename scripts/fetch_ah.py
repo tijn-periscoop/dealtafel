@@ -18,6 +18,9 @@ import sys
 import urllib.parse
 import urllib.request
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from brands import guess_brand  # noqa: E402
+
 API = "https://api.ah.nl"
 HEADERS = {
     "User-Agent": "Appie/8.22.3 Model/phone Android/14",
@@ -101,6 +104,7 @@ def normalise(p, group=None):
     return {
         "id": str(p.get("webshopId") or p.get("id") or (group or {}).get("id") or title),
         "title": title.strip(),
+        "brand": (p.get("brand") or (group or {}).get("brand") or guess_brand(title, "ah") or "").strip(),
         "unit": (p.get("salesUnitSize") or p.get("unitSize") or "").strip(),
         "category": p.get("mainCategory") or p.get("category") or (group or {}).get("category") or "Overig",
         "price": round(now, 2),
