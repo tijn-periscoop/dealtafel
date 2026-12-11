@@ -1,5 +1,5 @@
 // Bonuspot service worker: app werkt offline, aanbiedingen worden vers opgehaald zodra er internet is.
-const VERSION = 'bonuspot-v6';
+const VERSION = 'bonuspot-v7';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
@@ -13,7 +13,7 @@ self.addEventListener('activate', e => {
 const networkFirst = async req => {
   const cache = await caches.open(VERSION);
   try {
-    const res = await fetch(req);
+    const res = await fetch(req, { cache: 'no-cache' });
     if (res && (res.ok || res.type === 'opaque')) cache.put(req, res.clone());
     return res;
   } catch (err) {
