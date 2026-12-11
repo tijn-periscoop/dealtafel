@@ -640,17 +640,27 @@ const fillForm=d=>{resetForm();imp={url:d.url||'',serv:d.serv};$('#rName').value
  $('#rfT').textContent='Geïmporteerd recept controleren';$('#rCancel').hidden=false;$('#rform').scrollIntoView({behavior:'smooth',block:'start'})};
 const fromLD=(r,url)=>({name:clean(r.name),url,serv:servOf(r.recipeYield),min:minOf(r.totalTime)||((minOf(r.prepTime)||0)+(minOf(r.cookTime)||0))||30,meal:mealOf(r.recipeCategory,clean(r.name)),
  ings:(Array.isArray(r.recipeIngredient)?r.recipeIngredient:r.ingredients||[]).map(clean).filter(Boolean).slice(0,40),steps:stepsOf(r.recipeInstructions)});
-const fromText=(txt,url)=>{const L=txt.replace(/!\[[^\]]*\]\([^)]*\)/g,'').replace(/\[([^\]]*)\]\([^)]*\)/g,'$1').split(/\r?\n/).map(x=>x.replace(/^#+\s*|^[-*•]\s+|^\d+[.)]\s+|\*\*/g,'').trim()).filter(x=>x&&!/^(title|url source|markdown content|published time):/i.test(x));const hi=L.findIndex(l=>/^ingredi[eë]nten\b/i.test(l)),hs=L.findIndex((l,n)=>n>hi&&/^(bereiding|bereidingswijze|werkwijze|instructies|zo maak je|stappen|aan de slag)\b/i.test(l));
- let ings,steps;if(hi>=0){ings=L.slice(hi+1,hs>hi?hs:hi+25);steps=hs>hi?L.slice(hs+1,hs+31):[]}else{ings=L.filter(l=>ING_RE.test(l)&&/^[\d½¼¾]/.test(l)&&l.length<70);steps=L.filter(l=>l.length>=40)}
- ings=ings.filter(l=>l.length<90&&!/^(\d+\s*)?(personen|porties)/i.test(l));const sm=/(\d+)\s*(personen|porties|pers\b)/i.exec(txt),tm=/(\d+)\s*min/i.exec(txt);const name=L.find(l=>l.length>3&&l.length<80&&!/^ingredi/i.test(l))||'Recept';
- return{name,url,serv:sm?Math.min(24,+sm[1]):4,min:tm?+tm[1]:30,meal:mealOf('',name),ings:ings.slice(0,40),steps:steps.map(clean).filter(l=>l.length>2).slice(0,30)}};
+const fromText=(txt,url)=>{
+ const raw=txt.replace(/!\[[^\]]*\]\([^)]*\)/g,'').replace(/\[([^\]]*)\]\([^)]*\)/g,'$1').split(/\r?\n/);
+ const R=raw.map(x=>({h:/^#{1,6}\s/.test(x.trim()),t:x.replace(/^\s*(?:#+\s*|[-*•]\s+|\[[ xX]\]\s*|\d+[.)]\s+)+/,'').replace(/\*\*|__|_/g,'').trim()})).filter(x=>x.t&&!/^(title|url source|markdown content|published time):/i.test(x.t)&&!/^\d+$/.test(x.t));
+ const h1=R.findIndex(x=>/^#\s/.test(x.t)||false),start=Math.max(0,R.findIndex((x,n)=>x.h&&/^#\s/.test(raw.find(r=>r.includes(x.t))||'')));
+ const hi=R.findIndex(x=>/^ingredi[eë]nten\b/i.test(x.t)),hs=R.findIndex((x,n)=>n>hi&&/^(bereiding|bereidingswijze|werkwijze|instructies|zo maak je|stappen|aan de slag|instructions|method)\b/i.test(x.t));
+ const until=(from,max)=>{const out=[];for(let n=from;n<R.length&&out.length<max;n++){if(R[n].h)break;out.push(R[n].t)}return out};
+ let ings,steps;
+ if(hi>=0){ings=hs>hi?R.slice(hi+1,hs).map(x=>x.t):until(hi+1,30);steps=hs>hi?until(hs+1,30):[]}
+ else{ings=R.map(x=>x.t).filter(l=>/^[\d½¼¾]/.test(l)&&l.length<70&&/\b(g|gr|gram|kg|ml|dl|l|el|tl|stuks?|tenen|teen|blik|pak|zak)\b/i.test(l));steps=R.map(x=>x.t).filter(l=>l.length>=40&&/^[A-ZÀ-Ý]/.test(l)).slice(0,20)}
+ ings=ings.filter(l=>l.length<90&&!/^[−\-+]?\s*\d+\s*(personen|porties|pers)\b/i.test(l)&&!/^(keukengerei|benodigdheden|dit heb je nodig|aantal personen)/i.test(l)&&!/^[−\-+\s\d]*personen[+\s]*$/i.test(l));
+ const H1raw=raw.find(x=>/^#\s+\S/.test(x.trim()));const name=H1raw?clean(H1raw.replace(/^#\s+/,'')):(R.find(x=>x.t.length>3&&x.t.length<80&&!/^ingredi/i.test(x.t))||{t:'Recept'}).t;
+ const body=H1raw?txt.slice(txt.indexOf(H1raw)):txt;
+ const sm=/(\d+)\s*(personen|porties|pers\b)/i.exec(body),tm=/(\d+)\s*min\.?\s*(totaal|bereiden|bereidingstijd|in totaal)/i.exec(body)||/bereidingstijd:?\s*(\d+)/i.exec(body)||/(\d+)\s*min/i.exec(body);
+ return{name:name.slice(0,80),url,serv:sm?Math.max(1,Math.min(24,+sm[1])):4,min:tm?+tm[1]:30,meal:mealOf('',name),ings:ings.slice(0,40),steps:steps.map(clean).filter(l=>l.length>2).slice(0,30)}};
 const fromHTML=(html,url)=>{const doc=new DOMParser().parseFromString(html,'text/html');for(const sc of doc.querySelectorAll('script[type="application/ld+json"]')){let j;try{j=JSON.parse(sc.textContent)}catch(e){continue}const r=findRecipe(j);if(r)return fromLD(r,url)}return null};
 const impErr=t=>{const m=$('#impMsg');m.textContent=t;m.classList.add('over');m.hidden=false};
 const PROXIES=[[u=>u,'html'],[u=>'https://api.codetabs.com/v1/proxy/?quest='+encodeURIComponent(u),'html'],[u=>'https://api.allorigins.win/raw?url='+encodeURIComponent(u),'html'],[u=>'https://r.jina.ai/'+u,'text']];
 $('#impForm').addEventListener('submit',async e=>{e.preventDefault();const url=$('#impUrl').value.trim();if(!/^https?:\/\/\S+\.\S+/.test(url)){impErr('Plak een volledige link die begint met https://');return}
  const btn=$('#impGo');btn.disabled=true;btn.textContent='Bezig…';const m=$('#impMsg');m.classList.remove('over');m.hidden=false;m.textContent='Recept ophalen…';
  let d=null;for(const[p,kind]of PROXIES){try{const ctl=new AbortController(),to=setTimeout(()=>ctl.abort(),15000);const r=await fetch(p(url),{signal:ctl.signal});clearTimeout(to);if(!r.ok)continue;const h=await r.text();
-  d=kind==='html'?fromHTML(h,url):(()=>{const x=fromText(h,url);const t=/^Title:\s*(.+)$/m.exec(h);if(t)x.name=clean(t[1]).replace(/\s*[|–-]\s*[^|–-]*$/,'').slice(0,80);return x})();if(d&&d.ings.length)break;d=null}catch(err){}}
+  d=kind==='html'?fromHTML(h,url):(()=>{const x=fromText(h,url);const t=/^Title:\s*(.+)$/m.exec(h);if(t&&!/^#\s+\S/m.test(h))x.name=clean(t[1]).replace(/\s*[|–-]\s*[^|–-]*$/,'').slice(0,80);return x})();if(d&&d.ings.length>=2)break;d=null}catch(err){}}
  btn.disabled=false;btn.textContent='Ophalen';
  if(d)fillForm(d);else{impErr('Dit recept kon niet automatisch worden opgehaald. Plak de tekst hieronder, of gebruik de bladwijzerknop.');document.querySelector('.imp details').open=true}});
 $('#impParse').onclick=()=>{const t=$('#impText').value;if(t.trim().length<20){impErr('Plak eerst de tekst van het recept.');return}const d=fromText(t,$('#impUrl').value.trim());if(!d.ings.length){impErr('Geen ingrediëntenlijst gevonden. Zorg dat het kopje "Ingrediënten" in de tekst staat.');return}fillForm(d)};
