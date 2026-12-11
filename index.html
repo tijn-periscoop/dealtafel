@@ -237,9 +237,9 @@ const sunday=new Date(today);sunday.setDate(today.getDate()+((7-today.getDay())%
 const sampleUntil='t/m zo '+sunday.getDate()+' '+MON[sunday.getMonth()];let until=sampleUntil;
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // zoekwoorden om echte bonusproducten aan de receptingrediënten te koppelen: [moet bevatten, mag niet bevatten]
-const MATCH={kip:[/kipdij/i],gehakt:[/gehakt/i,/bal|worst|schotel/i],rookworst:[/rookworst/i],zalm:[/zalm/i,/salade|spread|sushi/i],kabeljauw:[/kabeljauw/i],tofu:[/tofu/i],feta:[/feta/i],
+const MATCH={kip:[/kipdij/i],gehakt:[/gehakt/i,/bal|worst|schotel|gebraden/i],rookworst:[/rookworst/i],zalm:[/zalm/i,/salade|spread|sushi|gerookt/i],kabeljauw:[/kabeljauw/i],tofu:[/tofu/i],feta:[/feta/i],
  pasta:[/tagliatelle|pasta|penne|fusilli|spaghetti/i,/saus|salade|maaltijd/i],prei:[/\bprei\b/i],boerenkool:[/boerenkool/i,/stamppot|maaltijd/i],spinazie:[/spinazie/i,/maaltijd|soep/i],
- paprika:[/paprika/i,/chips|poeder|saus|spread|kruiden/i],broccoli:[/broccoli/i,/soep|maaltijd/i],champignons:[/champignon/i,/saus|soep/i],kikkererwten:[/kikkererwt/i,/hummus/i],eieren:[/\beieren\b/i],aardappelen:[/aardappel/i,/chips|kroket|puree|schijf|partjes|salade/i]};
+ paprika:[/paprika/i,/chips|poeder|saus|spread|kruiden|snoep|lay/i],broccoli:[/broccoli/i,/soep|maaltijd/i],champignons:[/champignon/i,/saus|soep/i],kikkererwten:[/kikkererwt/i,/hummus/i],eieren:[/\beieren\b/i],aardappelen:[/aardappel/i,/chips|kroket|puree|schijf|partjes|salade/i]};
 let REAL=null;
 const fmtUntil=s=>{const m=/^(\d{4})-(\d\d)-(\d\d)/.exec(s||'');if(!m)return sampleUntil;const d=new Date(+m[1],m[2]-1,+m[3]);return 't/m '+['zo','ma','di','wo','do','vr','za'][d.getDay()]+' '+d.getDate()+' '+MON[d.getMonth()]};
 const isReal=()=>REAL&&st.store===0;

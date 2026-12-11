@@ -135,6 +135,14 @@ def walk(obj, found, group=None):
             walk(v, found, group)
 
 
+def valid_until(deals, today):
+    """Meest voorkomende einddatum binnen 3 weken (sommige producten hebben 2999-12-31)."""
+    limit = (today + dt.timedelta(days=21)).isoformat()
+    dates = [(d["until"] or "")[:10] for d in deals]
+    dates = [x for x in dates if today.isoformat() <= x <= limit]
+    return max(set(dates), key=dates.count) if dates else None
+
+
 def main():
     today = dt.date.today()
     token = request("/mobile-auth/v1/auth/token/anonymous", body={"clientId": "appie"})["access_token"]
@@ -180,7 +188,7 @@ def main():
         "store": "Albert Heijn",
         "fetched": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "week": today.isocalendar()[1],
-        "validUntil": max((d["until"] or "")[:10] for d in deals) or sunday.isoformat(),
+        "validUntil": valid_until(deals, today) or sunday.isoformat(),
         "count": len(deals),
         "deals": deals,
     }
