@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dealtafel weekmenu</title>
-<meta name="claude:search" content="Een weekmenu-webapp die gerechten samenstelt uit supermarktaanbiedingen. Je kiest een supermarkt, gezin, weekbudget en ontbijt, lunch of avondeten, swipet door de deals, krijgt een weekmenu binnen budget met besparing, wisselt gerechten, opent recepten met hoeveelheden en vinkt een boodschappenlijst af. Lijkt op een maaltijdplanner of recepten-app met aanbiedingen, in rood, groen en mosterdgeel met getekende borden.">
+<meta name="claude:search" content="Een weekmenu-webapp die gerechten samenstelt uit supermarktaanbiedingen. Je kiest een supermarkt, gezin, weekbudget en ontbijt, lunch of avondeten, swipet door de deals, krijgt een weekmenu binnen budget met besparing, wisselt gerechten, opent recepten met hoeveelheden, bewaart en schrijft eigen recepten en vinkt een boodschappenlijst af. Lijkt op een maaltijdplanner of recepten-app met aanbiedingen, in rood, groen en mosterdgeel met getekende borden.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
@@ -60,7 +60,7 @@ button{cursor:pointer}
   <div class="save"><span id="saveL">Je bespaart deze week</span><b id="saveV" class="nw">€0,00</b><span id="saveS"></span></div>
  </div>
  <nav class="wrap tabs" id="tabs">
-  <a href="#menu">Weekmenu</a><a href="#swipe">Swipe deals</a><a href="#deals">Alle deals</a><a href="#lijst">Boodschappen</a><a href="#favorieten">Favorieten</a><a href="#instellingen">Voorkeuren</a>
+  <a href="#menu">Weekmenu</a><a href="#swipe">Swipe deals</a><a href="#deals">Alle deals</a><a href="#lijst">Boodschappen</a><a href="#recepten">Mijn recepten</a><a href="#instellingen">Voorkeuren</a>
  </nav>
 </header>
 
@@ -219,9 +219,40 @@ details.ing ul{margin:6px 0 0;padding-left:18px}
  <div class="list"><div class="grp" id="items"></div><aside class="bon" id="bon"></aside></div>
 </section>
 
-<section class="view" id="v-favorieten" hidden>
- <div class="vh"><h2>Opgeslagen gerechten</h2><span class="note">Prijzen bij je huidige supermarkt</span></div>
- <div class="days" id="favs"></div>
+<style>
+.rgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,420px);gap:28px;align-items:start}
+.days>.empty{grid-column:1/-1}
+.sub{font-size:22px;margin:0 0 12px}.sub+.days{margin-bottom:30px}
+.rform{position:sticky;top:16px}
+.fl{display:flex;flex-direction:column;gap:4px;font-weight:500;margin-bottom:12px}
+.fl small{font-weight:400;color:var(--soft)}
+.fl input,.fl select,.fl textarea,.irow input,.irow select,.dsel select{font:inherit;font-size:16px;color:var(--ink);border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:9px 10px;min-height:44px;width:100%}
+.fl textarea{resize:vertical;line-height:1.45}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+fieldset{border:0;padding:0;margin:0 0 12px}legend{font-weight:500;margin-bottom:6px;padding:0}
+.irow{display:grid;grid-template-columns:minmax(0,1fr) 76px 46px 44px;gap:6px;align-items:center;margin-bottom:6px}
+.irow [data-it]{display:none}.irow.free{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) 44px}.irow.free [data-it]{display:block}.irow.free [data-ia],.irow.free [data-iu]{display:none}
+.irow [data-iu]{font-size:14px;color:var(--soft)}
+.irow [data-irm]{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-size:18px}
+.dsel{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px}
+.dsel .btn{font-size:14px;padding:8px 10px}
+@media(max-width:860px){.rgrid{grid-template-columns:1fr}.rform{position:static}}
+</style>
+<section class="view" id="v-recepten" hidden>
+ <div class="vh"><h2>Mijn recepten</h2><span class="note">Kies een dag en zet een recept in je menu wanneer je er zin in hebt</span></div>
+ <div class="rgrid">
+  <div><h3 class="sub">Eigen recepten</h3><div class="days" id="own"></div><h3 class="sub">Bewaard</h3><div class="days" id="favs"></div></div>
+  <form class="pb rform" id="rform" novalidate>
+   <h3 id="rfT" style="font-size:22px;margin-bottom:12px">Nieuw recept</h3>
+   <label class="fl">Naam<input id="rName" maxlength="80" placeholder="Bijv. Oma's nasi"></label>
+   <div class="two"><label class="fl">Maaltijd<select id="rMeal"><option value="ontbijt">Ontbijt</option><option value="lunch">Lunch</option><option value="diner" selected>Avondeten</option></select></label>
+   <label class="fl">Tijd in minuten<input id="rMin" type="number" min="1" max="600" value="20" inputmode="numeric"></label></div>
+   <fieldset><legend>Ingrediënten per volwassene</legend><p class="note" style="margin:0 0 8px">Kies een product voor prijs en bonus, of typ zelf iets bij "Eigen ingrediënt".</p><div id="rIngs"></div><button type="button" class="btn" id="rAdd">+ Ingrediënt</button></fieldset>
+   <label class="fl">Bereiding <small>één stap per regel</small><textarea id="rSteps" rows="6" placeholder="Kook de rijst.&#10;Bak de groenten in de wok."></textarea></label>
+   <p class="bm over" id="rErr" hidden></p>
+   <div class="row"><button class="btn pri" type="submit" id="rSave">Recept opslaan</button><button class="btn" type="button" id="rCancel" hidden>Annuleren</button></div>
+  </form>
+ </div>
 </section>
 
 <style>
@@ -250,7 +281,7 @@ footer{border-top:1px solid var(--line);padding-block:22px;font-size:14px;color:
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:12px;opacity:0;transition:opacity .2s;pointer-events:none}
 .toast.on{opacity:1}
 </style>
-<footer><div class="wrap">Dealtafel is een prototype. Aanbiedingen en prijzen zijn voorbeelden; jouw keuzes blijven alleen in deze browser.</div></footer>
+<footer><div class="wrap">Dealtafel is een prototype. Prijzen zijn een indicatie; controleer de actuele prijs in de winkel. Je menu, keuzes en eigen recepten worden alleen in deze browser bewaard.</div></footer>
 <div class="toast" id="toast" role="status"></div>
 <div class="modal" id="modal" hidden><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="recT"><button class="x" id="mClose" aria-label="Sluiten">×</button><div id="mBody"></div></div></div>
 
@@ -336,6 +367,7 @@ const SIZE=k=>{const u=PROD[k][1];let m;if(m=/([\d,]+)\s*kg/.exec(u))return[pars
  if(m=/(\d+)\s*ml/.exec(u))return[+m[1],'ml'];if(m=/(\d+)\s*g\b/.exec(u))return[+m[1],'g'];if(m=/(\d+)\s*stuks/.exec(u))return[+m[1],'st'];if(u==='heel')return[22,'snee'];return[1,'st']};
 const qty=(k,share)=>{const[sz,u]=SIZE(k),x=sz*share*portions();if(u==='g'||u==='ml'){const r=x>100?25:5;return Math.max(r,Math.round(x/r)*r)+' '+u}
  if(u==='snee'){const n=Math.ceil(x);return n+(n===1?' snee':' sneetjes')}const h=['prei','komkommer','paprika'].includes(k)?Math.max(.5,Math.round(x*2)/2):Math.max(1,Math.ceil(x-.15));return (h<1?'½':(h%1?Math.floor(h)+'½':h))+'×'};
+const BASE=REC.length;
 const MEALS=[['ontbijt','Ontbijt',.6],['lunch','Lunch',1],['diner','Avondeten',2.2]];
 const STORES=['Albert Heijn','Jumbo','Lidl','Aldi','Plus','Dirk'];
 const DAYN=['zondag','maandag','dinsdag','woensdag','donderdag','vrijdag','zaterdag'];
@@ -362,6 +394,9 @@ let st;try{st=Object.assign({},DEF,JSON.parse(localStorage.getItem(KEY)||'{}'))}
 if(st.persons&&st.adults===DEF.adults&&!st.migrated){st.adults=st.persons;st.migrated=1}
 if(!st.meals||typeof st.meals!=='object')st.meals=Object.assign({},DEF.meals);
 if(!st.buy||typeof st.buy!=='object')st.buy={};
+if(!Array.isArray(st.custom))st.custom=[];if(!st.nextId)st.nextId=1000;
+const install=()=>{REC.length=BASE;STEPS.length=BASE;st.custom.forEach(c=>{REC[c.id]=[c.name,'Eigen recept',c.min,'','vega',c.ings.filter(x=>x.k&&PROD[x.k]).map(x=>[x.k,x.share]),c.ings.filter(x=>!x.k).map(x=>x.t),c.meal];STEPS[c.id]=c.steps})};
+install();
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
 const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),1800)};
 const isReal=()=>REAL&&st.store===0;
@@ -377,7 +412,7 @@ const buildDeals=()=>{until=isReal()?fmtUntil(REAL.validUntil):sampleUntil;DEALS
  DEALABLE.forEach(k=>{if(r()<.5){const pct=pcts[Math.floor(r()*pcts.length)],was=PROD[k][2];const p=Math.max(.39,Math.round(was*(100-pct)/10)/10-.01);DEALS[k]={pct:Math.round((1-p/was)*100),price:p,one:pct===50&&r()<.5}}})};
 const price=k=>DEALS[k]?DEALS[k].price:PROD[k][2];
 const cost=i=>{let c=0,w=0;REC[i][5].forEach(([k,s])=>{c+=price(k)*s;w+=PROD[k][2]*s});return{pp:c,was:w,save:w-c}};
-const allowed=(i,type)=>{const r=REC[i];if(r[7]!==type)return false;if(st.xVis&&r[4]==='vis')return false;if(st.xVlees&&r[4]==='vlees'||st.xVlees&&r[4]==='vis')return false;
+const allowed=(i,type)=>{const r=REC[i];if(!r||i>=BASE||r[7]!==type)return false;if(st.xVis&&r[4]==='vis')return false;if(st.xVlees&&r[4]==='vlees'||st.xVlees&&r[4]==='vis')return false;
  if(st.xChamp&&r[5].some(x=>x[0]==='champignons'))return false;if(r[3]==='oven'&&!st.oven)return false;if(r[3]==='airfryer'&&!st.air)return false;if(st.kidMild&&r[8])return false;return true};
 const target=type=>{const w=types().reduce((a,m)=>a+m[2],0)||1,m=MEALS.find(x=>x[0]===type);return st.budgetWeek/Math.max(1,st.days*portions())*m[2]/w};
 const score=(i,j)=>{const r=REC[i],c=cost(i),t=target(r[7]);let s=0;r[5].forEach(([k])=>{if(DEALS[k])s+=2+DEALS[k].pct/25;if(st.rate[k]===1)s+=3;if(st.rate[k]===-1)s-=4});if(c.pp>t)s-=(c.pp/t-1)*4;return s+j};
@@ -404,23 +439,25 @@ const plate=(keys,seed,w=150,h=110)=>{const r=rnd(seed*7+3);const cx=w/2,cy=h*.5
  return `<svg viewBox="0 0 ${w} ${h}" aria-hidden="true"><ellipse cx="${cx}" cy="${cy+R*.66}" rx="${R*1.3}" ry="${R*.22}" fill="rgba(0,0,0,.12)"/><ellipse cx="${cx}" cy="${cy}" rx="${R*1.45}" ry="${R*.9}" fill="#fff" stroke="#e8ddd3"/><ellipse cx="${cx}" cy="${cy+2}" rx="${R*1.08}" ry="${R*.66}" fill="#f7f1ea"/><g style="mix-blend-mode:multiply">${b}</g><path d="M${cx-R*1.2} ${cy-R*.3}q${R*.3} -${R*.55} ${R*.9} -${R*.62}" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".9"/></svg>`};
 const product=(k,w=150,h=110)=>{const c=PROD[k][4];return `<svg viewBox="0 0 ${w} ${h}" aria-hidden="true"><ellipse cx="${w/2}" cy="${h*.86}" rx="${w*.32}" ry="${h*.06}" fill="rgba(0,0,0,.12)"/><rect x="${w*.22}" y="${h*.2}" width="${w*.56}" height="${h*.62}" rx="16" fill="${c}"/><rect x="${w*.22}" y="${h*.2}" width="${w*.56}" height="${h*.2}" rx="16" fill="#fff" opacity=".28"/><rect x="${w*.3}" y="${h*.5}" width="${w*.4}" height="${h*.16}" rx="5" fill="#fff" opacity=".85"/><circle cx="${w*.7}" cy="${h*.3}" r="${h*.05}" fill="#fff" opacity=".6"/></svg>`};
 
-const mealCard=(i,n,ty,mode)=>{const r=REC[i],c=cost(i),fav=st.favs.includes(i),P=portions(),big=mode==='fav'||ty==='diner'||types().length===1;
+const dayOpts=()=>(st.plan||[]).map((_,n)=>{const dt=new Date(today);dt.setDate(today.getDate()+n);return `<option value="${n}">${DAYN[dt.getDay()]} ${dt.getDate()} ${MON[dt.getMonth()]}</option>`}).join('');
+const mealCard=(i,n,ty,mode)=>{const r=REC[i],c=cost(i),fav=st.favs.includes(i),P=portions(),big=mode==='fav'||ty==='diner'||types().length===1,own=i>=BASE;
  const deals=r[5].filter(x=>DEALS[x[0]]).length,lbl=MEALS.find(m=>m[0]===r[7])[1];
- return `<div class="meal ${big?'big':'sm'} ${r[7]}"><div class="mt">${lbl}</div>${plate(r[5].map(x=>x[0]),i+1)}<h3>${r[0]}</h3>
+ return `<div class="meal ${big?'big':'sm'} ${r[7]}"><div class="mt">${lbl}</div>${plate(r[5].map(x=>x[0]),i+1)}<h3>${esc(r[0])}</h3>
  <div class="meta"><span class="nw">${r[2]} min</span>${r[3]?`<span>${r[3]}</span>`:''}${deals?`<span>${deals} in de aanbieding</span>`:''}</div>
 
  <div class="pp"><b class="nw">${eur(c.pp*P)} <small style="font-size:13px;font-weight:400">totaal</small></b><i class="nw">${c.save>.005?'−'+eur(c.save*P):''}</i></div>
- <div class="acts">${mode==='fav'?`<button class="btn" data-add="${i}">Zet in menu</button>`:`<button class="btn" data-swap="${n}:${ty}">Wissel</button>`}<button class="btn" data-rec="${i}">Recept</button><button class="btn fav" data-fav="${i}" aria-pressed="${fav}">${fav?'Bewaard':'Bewaar'}</button></div></div>`};
+ ${mode==='fav'?`<div class="dsel"><select data-dsel="${i}" aria-label="Kies een dag">${dayOpts()}</select><button class="btn pri" data-addday="${i}">Zet op dag</button></div>`:''}
+ <div class="acts">${mode==='fav'?'':`<button class="btn" data-swap="${n}:${ty}">Wissel</button>`}<button class="btn" data-rec="${i}">Recept</button>${own?(mode==='fav'?`<button class="btn" data-edit="${i}">Bewerk</button><button class="btn" data-del="${i}">Verwijder</button>`:''):`<button class="btn fav" data-fav="${i}" aria-pressed="${fav}">${fav?'Bewaard':'Bewaar'}</button>`}</div></div>`};
 const dayCard=(d,n)=>{const dt=new Date(today);dt.setDate(today.getDate()+n);
  const off=d.off||{},T=types().filter(([t])=>d[t]!=null);
  return `<article class="day"><div class="dhead"><div class="dn">${DAYN[dt.getDay()]} ${dt.getDate()} ${MON[dt.getMonth()]}</div>${T.length>1?`<div class="dt">${T.map(([t,l])=>`<button class="${t}" data-off="${n}:${t}" aria-pressed="${!off[t]}" aria-label="${l} op ${DAYN[dt.getDay()]} ${off[t]?'aanzetten':'uitzetten'}">${l}</button>`).join('')}</div>`:''}</div>
  ${T.filter(([t])=>!off[t]).map(([t])=>mealCard(d[t],n,t)).join('')||'<p class="skipped">Geen maaltijden gepland op deze dag.</p>'}</article>`};
 const openRecipe=i=>{const r=REC[i],c=cost(i),P=portions(),lbl=MEALS.find(m=>m[0]===r[7])[1];
- $('#mBody').innerHTML=`<div class="meal ${r[7]}" style="background:none;padding:0"><span class="mt">${lbl}</span></div><h2 id="recT">${r[0]}</h2>
+ $('#mBody').innerHTML=`<div class="meal ${r[7]}" style="background:none;padding:0"><span class="mt">${lbl}</span></div><h2 id="recT">${esc(r[0])}</h2>
  <div class="meta"><span class="nw">${r[2]} min</span>${r[3]?`<span>${r[3]}</span>`:''}<span>${r[1]}</span><span class="nw">${eur(c.pp*P)} totaal</span></div>${plate(r[5].map(x=>x[0]),i+1,300,190)}
  <h3>Ingrediënten voor ${famText()}</h3><ul>${r[5].map(([k,s])=>`<li><span class="q">${qty(k,s)}</span> ${PROD[k][0].toLowerCase()}${DEALS[k]?` <b style="color:var(--leaf)">−${DEALS[k].pct}%</b>${DEALS[k].src?` <small class="note">bonus: ${esc(DEALS[k].src.title)}</small>`:''}`:''}</li>`).join('')}</ul>
- ${r[6].length?`<p class="note" style="font-size:15px;margin:8px 0 0">Uit de voorraadkast: ${r[6].join(', ')}, plus zout en peper.</p>`:''}
- <h3>Bereiding</h3><ol>${(STEPS[i]||[]).map(x=>`<li>${x}</li>`).join('')}</ol>
+ ${r[6].length?`<p class="note" style="font-size:15px;margin:8px 0 0">${i>=BASE?'Ook nodig':'Uit de voorraadkast'}: ${r[6].map(esc).join(', ')}${i>=BASE?'':', plus zout en peper'}.</p>`:''}
+ <h3>Bereiding</h3><ol>${(STEPS[i]||[]).map(x=>`<li>${esc(x)}</li>`).join('')||'<li>Geen stappen ingevuld.</li>'}</ol>
  ${st.toddlers?'<p class="kid">Voor de kleintjes: schep hun portie apart op vóór het zouten en snijd alles klein.</p>':''}`;
  $('#modal').hidden=false;$('#mClose').focus()};
 const closeRecipe=()=>{$('#modal').hidden=true};
@@ -455,13 +492,14 @@ const render=()=>{
  // lijst
  const dl=L.items.filter(x=>DEALS[x.k]),ol=L.items.filter(x=>!DEALS[x.k]);
  const it=x=>{const ok=!!st.check[x.k];return `<label class="it${ok?' done':''}"><input type="checkbox" data-chk="${x.k}" ${ok?'checked':''}><span>${x.n}× ${PROD[x.k][0]}<small>${PROD[x.k][1]}</small></span><span class="p">${eur(x.price)}${DEALS[x.k]?`<s>${eur(x.was)}</s>`:''}</span></label>`};
- const bt=x=>{const ok=!!st.check['p:'+x.p];return `<label class="it${ok?' done':''}"><input type="checkbox" data-chk="p:${x.p}" ${ok?'checked':''}><span>${x.p[0].toUpperCase()+x.p.slice(1)}<small>uit de voorraadkast</small></span><span class="p">ca. ${eur(x.price)}</span></label>`};
+ const bt=x=>{const ok=!!st.check['p:'+x.p];return `<label class="it${ok?' done':''}"><input type="checkbox" data-chk="p:${esc(x.p)}" ${ok?'checked':''}><span>${esc(x.p[0].toUpperCase()+x.p.slice(1))}<small>uit de voorraadkast</small></span><span class="p">ca. ${eur(x.price)}</span></label>`};
  $('#items').innerHTML=(dl.length?`<h3>In de aanbieding</h3>${dl.map(it).join('')}`:'')+(ol.length?`<h3>Overige boodschappen</h3>${ol.map(it).join('')}`:'')+(L.buys.length?`<h3>Toch nodig uit de voorraadkast</h3>${L.buys.map(bt).join('')}`:'')+
-  (L.pantry.length?`<h3>Waarschijnlijk al in huis</h3><p class="note" style="font-size:14px;margin:0 0 8px">Is iets op? Vink het aan, dan komt het op je lijst.</p><div class="pan">${L.pantry.map(p=>`<label><input type="checkbox" data-buy="${p}" ${st.buy[p]?'checked':''}>${p} <small class="nw">ca. ${eur(PANTRY[p]||1.5)}</small></label>`).join('')}</div>`:'');
+  (L.pantry.length?`<h3>Waarschijnlijk al in huis</h3><p class="note" style="font-size:14px;margin:0 0 8px">Is iets op? Vink het aan, dan komt het op je lijst.</p><div class="pan">${L.pantry.map(p=>`<label><input type="checkbox" data-buy="${esc(p)}" ${st.buy[p]?'checked':''}>${esc(p)} <small class="nw">ca. ${eur(PANTRY[p]||1.5)}</small></label>`).join('')}</div>`:'');
  const done=L.items.filter(x=>st.check[x.k]).length+L.buys.filter(x=>st.check['p:'+x.p]).length,nAll=L.items.length+L.buys.length,btot=L.buys.reduce((a,b)=>a+b.price,0);
  $('#bon').innerHTML=`<div><span>${S}</span><span>${done}/${nAll} afgevinkt</span></div><div><span>Normale prijs</span><span>${eur(was)}</span></div><div class="g"><span>Korting</span><span>−${eur(was-tot)}</span></div>${btot?`<div><span>Uit de voorraadkast</span><span>${eur(btot)}</span></div>`:''}<div class="t"><span>Totaal</span><span>${eur(tot+btot)}</span></div><div><span>Weekbudget</span><span>${eur(st.budgetWeek)}</span></div><div class="${over?'':'g'}"><span>${over?'Boven budget':'Over'}</span><span>${eur(Math.abs(st.budgetWeek-tot-btot))}</span></div>`;
  // favorieten
- $('#favs').innerHTML=st.favs.length?st.favs.filter(i=>REC[i]).map(i=>`<article class="day">${mealCard(i,0,REC[i][7],'fav')}</article>`).join(''):'<div class="empty">Nog niets bewaard. Tik op Bewaar bij een gerecht dat je vaker wilt maken.</div>';
+ $('#favs').innerHTML=st.favs.filter(i=>REC[i]&&i<BASE).length?st.favs.filter(i=>REC[i]&&i<BASE).map(i=>`<article class="day">${mealCard(i,0,REC[i][7],'fav')}</article>`).join(''):'<div class="empty">Nog niets bewaard. Tik op Bewaar bij een gerecht in je weekmenu.</div>';
+ $('#own').innerHTML=st.custom.length?st.custom.map(c=>`<article class="day">${mealCard(c.id,0,c.meal,'fav')}</article>`).join(''):'<div class="empty">Nog geen eigen recepten. Voeg er een toe met het formulier.</div>';
  // voorkeuren
  $('#xVis').checked=st.xVis;$('#xVlees').checked=st.xVlees;$('#xChamp').checked=st.xChamp;$('#aOven').checked=st.oven;$('#aAir').checked=st.air;$('#kMild').checked=st.kidMild;
  renderDeck()};
@@ -483,8 +521,8 @@ const drag=c=>{let x0=null,dx=0;const stamp=c.querySelector('.stamp');
  c.addEventListener('pointerup',end);c.addEventListener('pointercancel',end)};
 
 // navigatie
-const VIEWS=['menu','swipe','deals','lijst','favorieten','instellingen'];
-const route=()=>{const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'menu';VIEWS.forEach(n=>$('#v-'+n).hidden=n!==v);document.querySelectorAll('#tabs a').forEach(a=>{if(a.hash!=='#'+v)a.removeAttribute('aria-current');else a.setAttribute('aria-current','page')})};
+const VIEWS=['menu','swipe','deals','lijst','recepten','instellingen'];
+const route=()=>{const h=location.hash.slice(1)==='favorieten'?'recepten':location.hash.slice(1);const v=VIEWS.includes(h)?h:'menu';VIEWS.forEach(n=>$('#v-'+n).hidden=n!==v);document.querySelectorAll('#tabs a').forEach(a=>{if(a.hash!=='#'+v)a.removeAttribute('aria-current');else a.setAttribute('aria-current','page')})};
 addEventListener('hashchange',route);
 
 // bediening
@@ -505,8 +543,16 @@ document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)r
   const used=st.plan.map(d=>d[ty]);let alt=ranked(ty,st.seed+ +n+st.skip.length,used.concat(st.skip));if(!alt.length){st.skip=[];alt=ranked(ty,st.seed+ +n,[cur])}
   if(alt.length){st.plan[n][ty]=alt[0];save();const tt=total();over=tt>st.budgetWeek+.005?tt:0;render();toast('Gewisseld: '+REC[alt[0]][0])}else toast('Geen ander gerecht dat past')}
  if(t.dataset.fav){const i=+t.dataset.fav;st.favs=st.favs.includes(i)?st.favs.filter(x=>x!==i):st.favs.concat(i);save();render()}
- if(t.dataset.add){const i=+t.dataset.add,ty=REC[i][7];if(!st.meals[ty]){st.meals[ty]=true;makeMenu()}const last=st.plan.length-1;
-  if(st.plan.some(d=>d[ty]===i))toast('Staat al in je menu');else{st.plan[last][ty]=i;save();const tt=total();over=tt>st.budgetWeek+.005?tt:0;render();toast('Op de laatste dag gezet')}}
+ if(t.dataset.addday){const i=+t.dataset.addday,ty=REC[i][7],sel=document.querySelector(`[data-dsel="${i}"]`),n=+(sel?sel.value:0);
+  if(!st.meals[ty]){st.meals[ty]=true;const l=ranked(ty,st.seed+7);st.plan.forEach((d,m)=>{d.off=d.off||{};if(l.length)d[ty]=l[m%l.length];d.off[ty]=true})}
+  const d=st.plan[n];d.off=d.off||{};d[ty]=i;d.off[ty]=false;save();const tt=total();over=tt>st.budgetWeek+.005?tt:0;render();
+  const dt=new Date(today);dt.setDate(today.getDate()+n);toast(`${REC[i][0]} staat op ${DAYN[dt.getDay()]}`)}
+ if(t.dataset.edit){editRecipe(+t.dataset.edit);return}
+ if(t.dataset.del){const id=+t.dataset.del;if(!t.dataset.armed){t.dataset.armed=1;t.textContent='Zeker weten?';setTimeout(()=>{if(t.isConnected){delete t.dataset.armed;t.textContent='Verwijder'}},3000);return}
+  st.custom=st.custom.filter(c=>c.id!==id);st.favs=st.favs.filter(x=>x!==id);install();
+  (st.plan||[]).forEach((d,n)=>MEALS.forEach(([ty])=>{if(d[ty]===id){const l=ranked(ty,st.seed+n);if(l.length)d[ty]=l[0];else delete d[ty]}}));
+  if(editing===id)resetForm();save();const tt=total();over=tt>st.budgetWeek+.005?tt:0;render();toast('Recept verwijderd')}
+ if(t.dataset.irm){t.closest('.irow').remove();if(!$('#rIngs').children.length)addIng();return}
  if(t.dataset.cat){render.cat=t.dataset.cat;render()}});
 document.addEventListener('change',e=>{const k=e.target.dataset.chk,b=e.target.dataset.buy;if(k){st.check[k]=e.target.checked;save();render()}
  if(b){if(e.target.checked)st.buy[b]=true;else{delete st.buy[b];delete st.check['p:'+b]}save();const tt=total();over=tt>st.budgetWeek+.005?tt:0;render();toast(e.target.checked?b+' staat op je lijst':b+' van je lijst gehaald')}});
@@ -520,8 +566,32 @@ $('#copyL').onclick=async()=>{const L=listData();const txt=L.items.map(x=>`${st.
 $('#clearL').onclick=()=>{st.check={};save();render()};
 [['xVis','xVis'],['xVlees','xVlees'],['xChamp','xChamp'],['aOven','oven'],['aAir','air'],['kMild','kidMild']].forEach(([id,k])=>$('#'+id).onchange=e=>{st[k]=e.target.checked;replan()});
 
+// eigen recepten
+let editing=null;
+const prodOpts=Object.keys(PROD).sort((a,b)=>PROD[a][0].localeCompare(PROD[b][0],'nl')).map(k=>`<option value="${k}">${PROD[k][0]} (${PROD[k][1]})</option>`).join('');
+const unitOf=k=>{const[,u]=SIZE(k);return u==='st'?'stuk':u};
+const addIng=(x={})=>{const row=document.createElement('div');row.className='irow'+(x.k?'':' free');
+ row.innerHTML=`<select data-ik aria-label="Product"><option value="">Eigen ingrediënt</option>${prodOpts}</select><input data-ia type="number" min="0" step="any" inputmode="decimal" aria-label="Hoeveelheid per persoon"><span data-iu></span><input data-it maxlength="60" placeholder="Bijv. 2 el sambal" aria-label="Eigen ingrediënt"><button type="button" data-irm aria-label="Ingrediënt verwijderen">×</button>`;
+ $('#rIngs').append(row);const sel=row.querySelector('[data-ik]');
+ if(x.k){sel.value=x.k;const[sz]=SIZE(x.k);row.querySelector('[data-ia]').value=+(x.share*sz).toFixed(2);row.querySelector('[data-iu]').textContent=unitOf(x.k)}else row.querySelector('[data-it]').value=x.t||''};
+$('#rIngs').addEventListener('change',e=>{if(!e.target.matches('[data-ik]'))return;const row=e.target.closest('.irow'),k=e.target.value;row.classList.toggle('free',!k);
+ if(k){row.querySelector('[data-iu]').textContent=unitOf(k);const a=row.querySelector('[data-ia]');if(!a.value){const[sz,u]=SIZE(k);a.value=u==='g'||u==='ml'?Math.round(sz/4/5)*5||50:1}a.focus()}else row.querySelector('[data-it]').focus()});
+const resetForm=()=>{editing=null;$('#rform').reset();$('#rIngs').innerHTML='';addIng();addIng();$('#rfT').textContent='Nieuw recept';$('#rSave').textContent='Recept opslaan';$('#rCancel').hidden=true;$('#rErr').hidden=true};
+const editRecipe=id=>{const c=st.custom.find(x=>x.id===id);if(!c)return;editing=id;$('#rName').value=c.name;$('#rMeal').value=c.meal;$('#rMin').value=c.min;$('#rSteps').value=c.steps.join('\n');
+ $('#rIngs').innerHTML='';c.ings.forEach(addIng);$('#rfT').textContent='Recept bewerken';$('#rSave').textContent='Wijzigingen opslaan';$('#rCancel').hidden=false;$('#rform').scrollIntoView({behavior:'smooth',block:'start'});$('#rName').focus()};
+$('#rAdd').onclick=()=>{addIng();const r=$('#rIngs').lastElementChild;r.querySelector('[data-ik]').focus()};
+$('#rCancel').onclick=resetForm;
+$('#rform').addEventListener('submit',e=>{e.preventDefault();const name=$('#rName').value.trim(),err=$('#rErr');
+ const ings=[...$('#rIngs').children].map(row=>{const k=row.querySelector('[data-ik]').value;if(k){const a=parseFloat(row.querySelector('[data-ia]').value);if(!(a>0))return null;const[sz]=SIZE(k);return{k,share:a/sz}}const t=row.querySelector('[data-it]').value.trim();return t?{t}:null}).filter(Boolean);
+ if(!name){err.textContent='Geef het recept een naam.';err.hidden=false;$('#rName').focus();return}
+ if(!ings.length){err.textContent='Voeg minstens één ingrediënt toe, met een hoeveelheid als je een product kiest.';err.hidden=false;return}
+ const c={name,meal:$('#rMeal').value,min:Math.max(1,Math.min(600,parseInt($('#rMin').value)||20)),ings,steps:$('#rSteps').value.split('\n').map(x=>x.trim()).filter(Boolean)};
+ if(editing!=null){const old=st.custom.find(x=>x.id===editing);Object.assign(old,c);toast('Recept bijgewerkt')}else{c.id=st.nextId++;st.custom.push(c);toast('Recept opgeslagen')}
+ install();save();resetForm();const tt=total();over=tt>st.budgetWeek+.005?tt:0;render()});
+resetForm();
+
 const start=()=>{buildDeals();
- const bad=!Array.isArray(st.plan)||!st.plan.length||st.plan.length!==st.days||st.plan.some(d=>Object.values(d).some(i=>!REC[i]));
+ const bad=!Array.isArray(st.plan)||!st.plan.length||st.plan.length!==st.days||st.plan.some(d=>MEALS.some(([t])=>d[t]!=null&&!REC[d[t]]));
  if(bad||(isReal()&&st.realWeek!==REAL.week)){if(REAL)st.realWeek=REAL.week;makeMenu()}else{const tt=total();over=tt>st.budgetWeek+.005?tt:0}
  render();route()};
 start();
