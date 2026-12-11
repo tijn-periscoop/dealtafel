@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dealtafel weekmenu</title>
-<meta name="claude:search" content="Een weekmenu-webapp die gerechten samenstelt uit supermarktaanbiedingen. Je kiest een supermarkt, gezin, weekbudget en ontbijt, lunch of avondeten, swipet door de deals, krijgt een weekmenu binnen budget met besparing, wisselt gerechten en vinkt een boodschappenlijst af. Lijkt op een maaltijdplanner of recepten-app met aanbiedingen, in rood, groen en mosterdgeel met getekende borden.">
+<meta name="claude:search" content="Een weekmenu-webapp die gerechten samenstelt uit supermarktaanbiedingen. Je kiest een supermarkt, gezin, weekbudget en ontbijt, lunch of avondeten, swipet door de deals, krijgt een weekmenu binnen budget met besparing, wisselt gerechten, opent recepten met hoeveelheden en vinkt een boodschappenlijst af. Lijkt op een maaltijdplanner of recepten-app met aanbiedingen, in rood, groen en mosterdgeel met getekende borden.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
@@ -93,14 +93,36 @@ main{padding-block:28px 56px}
 @media(max-width:600px){.plan{grid-template-columns:1fr}}
 .day{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px;display:flex;flex-direction:column;gap:8px}
 .day .dn{font-weight:700;color:var(--tomd);font-size:14px}
-.meal{display:flex;flex-direction:column;gap:6px;padding-top:10px;border-top:1px dashed var(--line)}
-.mt{font-size:13px;font-weight:700;color:var(--soft)}
+:root{--c-ont:#e8a900;--t-ont:light-dark(#fff4cc,#2e2610);--c-lun:#2f7fc4;--t-lun:light-dark(#e3effb,#122231);--c-din:#d63a2a;--t-din:light-dark(#fde6e2,#311815)}
+.ontbijt{--c:var(--c-ont);--t:var(--t-ont);--on:#2a2000}.lunch{--c:var(--c-lun);--t:var(--t-lun);--on:#fff}.diner{--c:var(--c-din);--t:var(--t-din);--on:#fff}
+.meal{display:flex;flex-direction:column;gap:6px;padding:12px;border-radius:14px;background:var(--t)}
+.mt{align-self:flex-start;justify-self:start;background:var(--c);color:var(--on);font-weight:700;font-size:13px;border-radius:99px;padding:2px 10px}
+.dhead{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.dt{display:flex;gap:5px;flex-wrap:wrap}
+.dt button{border:2px solid var(--c);background:var(--c);color:var(--on);border-radius:99px;padding:3px 10px;font-size:13px;min-height:36px}
+.dt button[aria-pressed=false]{background:transparent;color:var(--soft);text-decoration:line-through}
+.skipped{font-size:14px;color:var(--soft);padding:4px 2px}
+.chip.ontbijt[aria-pressed=true],.chip.lunch[aria-pressed=true],.chip.diner[aria-pressed=true]{background:var(--c);border-color:var(--c);color:var(--on)}
+.modal{position:fixed;inset:0;background:rgba(20,14,10,.55);display:grid;place-items:center;padding:16px;z-index:10}
+.modal[hidden]{display:none}
+.sheet{background:var(--bg);color:var(--ink);border-radius:22px;max-width:640px;width:100%;max-height:90vh;overflow:auto;padding:22px;position:relative}
+.sheet .x{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-size:20px}
+.sheet h2{font-size:clamp(26px,4vw,34px);margin:8px 50px 6px 0}
+.sheet svg{width:100%;max-width:340px;height:auto;display:block;margin:4px auto}
+.sheet h3{font-size:18px;margin:18px 0 6px}
+.sheet ul,.sheet ol{margin:0;padding-left:22px}.sheet li{margin:4px 0}
+.sheet .q{font-weight:700;white-space:nowrap}
+.pan{display:flex;flex-wrap:wrap;gap:8px}
+.pan label{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:8px 12px;min-height:44px;cursor:pointer;font-size:15px}
+.pan input{width:20px;height:20px;accent-color:var(--tom)}
+.pan small{color:var(--soft)}
 .meal.big svg{width:100%;height:auto;aspect-ratio:1.35;display:block}
 .meal h3{font-size:19px;line-height:1.15}
 .meal.sm{display:grid;grid-template-columns:76px minmax(0,1fr);gap:4px 12px;align-items:center}
 .meal.sm svg{width:76px;height:auto;aspect-ratio:1.35;grid-row:span 2}
 .meal.sm h3{font-size:16px}
-.meal.sm .mt,.meal.sm .acts,.meal.sm details,.meal.sm .pp{grid-column:1/-1}
+.meal.sm .mt,.meal.sm .acts,.meal.sm .pp{grid-column:1/-1}
+.acts .btn{font-size:14px;padding:8px 6px}
 .kid{color:var(--leaf);font-size:13px;margin:4px 0 0}
 .meta{display:flex;gap:6px;flex-wrap:wrap;font-size:13px;color:var(--soft)}
 .meta span{background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:2px 9px}
@@ -230,6 +252,7 @@ footer{border-top:1px solid var(--line);padding-block:22px;font-size:14px;color:
 </style>
 <footer><div class="wrap">Dealtafel is een prototype. Aanbiedingen en prijzen zijn voorbeelden; jouw keuzes blijven alleen in deze browser.</div></footer>
 <div class="toast" id="toast" role="status"></div>
+<div class="modal" id="modal" hidden><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="recT"><button class="x" id="mClose" aria-label="Sluiten">×</button><div id="mBody"></div></div></div>
 
 <script>
 {
@@ -280,6 +303,39 @@ const REC=[
 ['Wrap met hummus en rauwkost','Lunch',10,'','vega',[['wraps',.25],['kikkererwten',.25],['komkommer',.25],['tomaten',.2]],['citroen','tahin'],'lunch'],
 ['Pastasalade met feta en tomaat','Lunch',20,'','vega',[['pasta',.35],['tomaten',.25],['komkommer',.25],['feta',.2]],['olijfolie'],'lunch'],
 ['Broodje ei met komkommer','Lunch',15,'','vega',[['brood',.15],['eieren',.2],['komkommer',.2]],['mayonaise'],'lunch']];
+const STEPS=[
+["Kook de rijst volgens de verpakking.","Snijd de kipdij in reepjes en de paprika in stukjes; hak knoflook en gember fijn.","Bak de kip in een hete wok met wat olie 5 minuten bruin.","Wok paprika, knoflook en gember 4 minuten mee, blus af met sojasaus en serveer met de rijst."],
+["Kook de tagliatelle 2–3 minuten in ruim water met zout.","Fruit de knoflook kort in olijfolie en laat de spinazie erin slinken.","Schep de pasta door de spinazie en verkruimel de feta erover. Op smaak met peper."],
+["Schil de aardappelen, snijd ze in stukken en kook ze 10 minuten.","Leg de boerenkool erop en kook nog 10 minuten mee.","Verwarm de rookworst 10 minuten in heet, niet kokend water.","Giet af en stamp met warme melk en een klontje boter. Serveer met rookworst en mosterd."],
+["Verwarm de oven voor op 200 °C.","Halveer de krieltjes, meng met olijfolie, peper en zout en rooster 15 minuten.","Leg zalm en broccoliroosjes erbij, besprenkel met olie en citroen en bak nog 12–15 minuten."],
+["Meng het gehakt met peper, zout en oregano en draai er kleine balletjes van.","Bak de balletjes rondom bruin in olie.","Fruit de ui mee, voeg de gezeefde tomaten toe en laat 10 minuten zachtjes pruttelen.","Kook de tagliatelle en schep de saus erdoor."],
+["Verwarm de oven voor op 200 °C. Kook de aardappelen gaar en stamp tot puree met boter en nootmuskaat.","Rul het gehakt en bak de prei in ringen 5 minuten mee.","Doe het mengsel in een ovenschaal en verdeel de puree erover.","Bak 20 minuten tot de bovenkant goudbruin is."],
+["Kook de rijst. Snijd de tofu in blokjes en bak goudbruin in olie.","Bak de currypasta 1 minuut, schenk de kokosmelk erbij en breng aan de kook.","Doe de tofu terug, laat de spinazie erin slinken en breng op smaak met limoensap."],
+["Kook de aardappelen gaar en stamp tot puree met boter.","Snijd de prei in ringen en smoor 8 minuten in boter.","Bestrooi de kabeljauw met peper en zout en bak 3–4 minuten per kant.","Serveer de vis op de prei met puree en een likje mosterd."],
+["Kook de rijst. Fruit de ui met de kerriepoeder 3 minuten.","Voeg de uitgelekte kikkererwten en de kokosmelk toe en laat 10 minuten pruttelen.","Kook de broccoliroosjes 4 minuten mee en serveer met de rijst."],
+["Halveer de krieltjes en meng met olijfolie en paprikapoeder.","Bestrooi de kip met paprikapoeder, peper en zout.","Airfry de krieltjes 10 minuten op 200 °C, leg de kip erbij en bak 15 minuten mee.","Kook of stoom intussen de broccoli 5 minuten."],
+["Snijd de champignons in plakjes, bak ze bruin en zet apart.","Fruit de ui en bak de risottorijst 1 minuut mee.","Voeg steeds een scheut hete bouillon toe en roer tot die is opgenomen, ongeveer 20 minuten.","Roer de champignons en de Parmezaanse kaas erdoor."],
+["Snijd de paprika in reepjes en bak 5 minuten met komijn.","Voeg de gezeefde tomaten toe en laat 5 minuten inkoken.","Maak kuiltjes, breek er de eieren in en laat met deksel 6–8 minuten garen.","Verkruimel de feta erover en serveer met brood."],
+["Rul het gehakt met de tacokruiden.","Bak de paprika in reepjes 4 minuten mee.","Verwarm de wraps kort in een droge pan.","Vul de wraps met het gehakt en een lepel zure room."],
+["Kook de tagliatelle.","Snijd de zalm in blokjes en bak 3 minuten met knoflook.","Voeg de kookroom toe en laat de spinazie erin slinken.","Schep de pasta erdoor en breng op smaak met peper."],
+["Schep de yoghurt in kommen.","Snijd de banaan in plakjes en leg erop.","Strooi de granola erover en eventueel wat honing."],
+["Breng de havermout met de melk aan de kook en roer 3–4 minuten.","Rasp of snijd de appel en roer erdoor.","Bestrooi met kaneel."],
+["Besmeer het brood met boter.","Beleg met kaas en plakjes komkommer."],
+["Klop de eieren los met peper en zout.","Roer ze in gesmolten boter op laag vuur tot ze net gestold zijn.","Rooster het brood en serveer met het roerei en tomaat."],
+["Besmeer het brood met pindakaas.","Leg plakjes banaan erop."],
+["Klop eieren, melk en bloem tot een glad beslag.","Rasp de appel erdoor.","Bak kleine pannenkoekjes in boter, 1–2 minuten per kant."],
+["Beleg een snee brood met ham, kaas en plakjes tomaat en leg er een snee op.","Besmeer de buitenkant met wat boter.","Bak in een tosti-ijzer of pan tot goudbruin en de kaas gesmolten is."],
+["Verwarm de soep in een pan.","Bestrooi met peterselie en serveer met brood."],
+["Klop de eieren los met peper en zout.","Bak de paprika 3 minuten in boter.","Giet de eieren erover, strooi de kaas erop en laat op laag vuur stollen."],
+["Pureer de kikkererwten met citroensap, tahin en een scheut water tot hummus.","Snijd komkommer en tomaat in reepjes.","Besmeer de wraps met hummus, beleg met de rauwkost en rol op."],
+["Kook de pasta en spoel af met koud water.","Snijd tomaat en komkommer in blokjes.","Meng alles met olijfolie en verkruimel de feta erover."],
+["Kook de eieren 8 minuten, laat schrikken en pel ze.","Prak de eieren met mayonaise, peper en zout.","Beleg het brood met de eiersalade en plakjes komkommer."]];
+// prijsindicatie voor spullen die je meestal in huis hebt
+const PANTRY={sojasaus:1.79,knoflook:.99,gember:.79,olijfolie:5.49,melk:1.15,mosterd:1.09,citroen:.49,ui:1.19,oregano:1.29,boter:2.49,nootmuskaat:1.49,'rode currypasta':1.99,limoen:.45,kerriepoeder:1.29,paprikapoeder:1.19,bouillon:1.39,'Parmezaanse kaas':2.99,komijn:1.29,brood:2.19,tacokruiden:.99,'zure room':1.09,kookroom:1.29,honing:2.79,kaneel:1.29,peterselie:.99,tahin:3.49,mayonaise:1.99,bloem:.99};
+const SIZE=k=>{const u=PROD[k][1];let m;if(m=/([\d,]+)\s*kg/.exec(u))return[parseFloat(m[1].replace(',','.'))*1000,'g'];if(m=/([\d,]+)\s*liter/.exec(u))return[parseFloat(m[1].replace(',','.'))*1000,'ml'];
+ if(m=/(\d+)\s*ml/.exec(u))return[+m[1],'ml'];if(m=/(\d+)\s*g\b/.exec(u))return[+m[1],'g'];if(m=/(\d+)\s*stuks/.exec(u))return[+m[1],'st'];if(u==='heel')return[22,'snee'];return[1,'st']};
+const qty=(k,share)=>{const[sz,u]=SIZE(k),x=sz*share*portions();if(u==='g'||u==='ml'){const r=x>100?25:5;return Math.max(r,Math.round(x/r)*r)+' '+u}
+ if(u==='snee'){const n=Math.ceil(x);return n+(n===1?' snee':' sneetjes')}const h=['prei','komkommer','paprika'].includes(k)?Math.max(.5,Math.round(x*2)/2):Math.max(1,Math.ceil(x-.15));return (h<1?'½':(h%1?Math.floor(h)+'½':h))+'×'};
 const MEALS=[['ontbijt','Ontbijt',.6],['lunch','Lunch',1],['diner','Avondeten',2.2]];
 const STORES=['Albert Heijn','Jumbo','Lidl','Aldi','Plus','Dirk'];
 const DAYN=['zondag','maandag','dinsdag','woensdag','donderdag','vrijdag','zaterdag'];
@@ -292,19 +348,20 @@ const rnd=seed=>{let s=seed%2147483647||7;return()=>(s=s*16807%2147483647)/21474
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // zoekwoorden om echte bonusproducten aan de ingrediënten te koppelen: [moet bevatten, mag niet bevatten]
 const MATCH={kip:[/kipdij/i],gehakt:[/gehakt/i,/bal|worst|schotel|gebraden/i],rookworst:[/rookworst/i],zalm:[/zalm/i,/salade|spread|sushi|gerookt/i],kabeljauw:[/kabeljauw/i],tofu:[/tofu/i],feta:[/feta/i],
- pasta:[/tagliatelle|pasta|penne|fusilli|spaghetti/i,/saus|salade|maaltijd/i],prei:[/\bprei\b/i],boerenkool:[/boerenkool/i,/stamppot|maaltijd/i],spinazie:[/spinazie/i,/maaltijd|soep/i],
- paprika:[/paprika/i,/chips|poeder|saus|spread|kruiden|snoep|lay/i],broccoli:[/broccoli/i,/soep|maaltijd/i],champignons:[/champignon/i,/saus|soep/i],kikkererwten:[/kikkererwt/i,/hummus/i],eieren:[/\beieren\b/i],aardappelen:[/aardappel/i,/chips|kroket|puree|schijf|partjes|salade/i],
- yoghurt:[/yoghurt/i,/drink|optimel|kwark|ijs|griekse.*honing/i],havermout:[/havermout/i],granola:[/granola|muesli/i],brood:[/\bbrood\b|volkorenbrood|tarwebrood|meergranen/i,/beleg|kruim|paneer|chips|stokbrood/i],
+ pasta:[/\b(tagliatelle|pasta|penne|fusilli|spaghetti|macaroni)\b/i,/tand|prodent|saus|salade|maaltijd|basis voor|honig/i],prei:[/\bprei\b/i],boerenkool:[/boerenkool/i,/stamppot|maaltijd/i],spinazie:[/spinazie/i,/maaltijd|soep/i],
+ paprika:[/paprika/i,/chips|pringles|lay|poeder|saus|spread|kruiden|snoep|worst/i],broccoli:[/broccoli/i,/soep|maaltijd/i],champignons:[/champignon/i,/saus|soep|cup|wok|cr[eè]me|pizza/i],kikkererwten:[/kikkererwt/i,/hummus/i],eieren:[/\beieren\b/i],aardappelen:[/aardappel/i,/bolletje|zoete|chips|kroket|puree|schijf|partjes|salade|r[oö]sti|frites|gratin/i],
+ yoghurt:[/\byoghurt\b/i,/drink|optimel|kwark|ijs|room|choco|breaker|hoekje|perzik|aardbei|vanille|framboos|mango|kers|perzik/i],havermout:[/havermout/i],granola:[/granola|muesli/i,/yoghurt|reep|bar\b/i],brood:[/\bbrood\b|volkorenbrood|tarwebrood|meergranen/i,/beleg|kruim|paneer|chips|stokbrood/i],
  kaas:[/belegen|gouda|\bkaas\b/i,/smeer|room|feta|geit|snack|saus|stengel/i],ham:[/\bham\b|achterham/i,/kaas.*ham.*tosti/i],melk:[/\bmelk\b/i,/choco|kokos|karne|chocolade|haver|soja|amandel/i],
- banaan:[/banan/i,/chips|smoothie|brood/i],appel:[/\bappel/i,/sap|moes|taart|flap|chips|stroop/i],komkommer:[/komkommer/i],tomaten:[/tomaat|tomaten/i,/saus|gezeefd|puree|ketchup|soep|gedroogd|blik/i],pindakaas:[/pindakaas/i],soep:[/soep/i,/groentepakket|balletjes/i]};
+ banaan:[/banan/i,/chips|smoothie|brood/i],appel:[/\bappel/i,/sap|moes|taart|flap|chips|stroop|kool|hak|stukjes|azijn|kaneel|crumble|koek/i],komkommer:[/komkommer/i],tomaten:[/tomaat|tomaten/i,/saus|gezeefd|puree|ketchup|soep|gedroogd|blik/i],pindakaas:[/pindakaas/i],soep:[/soep/i,/groentepakket|balletjes/i]};
 let REAL=null;
 const fmtUntil=s=>{const m=/^(\d{4})-(\d\d)-(\d\d)/.exec(s||'');if(!m)return sampleUntil;const d=new Date(+m[1],m[2]-1,+m[3]);return 't/m '+['zo','ma','di','wo','do','vr','za'][d.getDay()]+' '+d.getDate()+' '+MON[d.getMonth()]};
 
 const KEY='dealtafel.v1';
-const DEF={store:0,adults:2,kids:0,toddlers:0,days:7,meals:{ontbijt:false,lunch:false,diner:true},budgetWeek:80,kidMild:false,xVis:false,xVlees:false,xChamp:false,oven:true,air:false,rate:{},plan:null,seed:week*31,check:{},favs:[]};
+const DEF={buy:{},store:0,adults:2,kids:0,toddlers:0,days:7,meals:{ontbijt:false,lunch:false,diner:true},budgetWeek:80,kidMild:false,xVis:false,xVlees:false,xChamp:false,oven:true,air:false,rate:{},plan:null,seed:week*31,check:{},favs:[]};
 let st;try{st=Object.assign({},DEF,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){st=Object.assign({},DEF)}
 if(st.persons&&st.adults===DEF.adults&&!st.migrated){st.adults=st.persons;st.migrated=1}
 if(!st.meals||typeof st.meals!=='object')st.meals=Object.assign({},DEF.meals);
+if(!st.buy||typeof st.buy!=='object')st.buy={};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
 const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),1800)};
 const isReal=()=>REAL&&st.store===0;
@@ -325,10 +382,11 @@ const allowed=(i,type)=>{const r=REC[i];if(r[7]!==type)return false;if(st.xVis&&
 const target=type=>{const w=types().reduce((a,m)=>a+m[2],0)||1,m=MEALS.find(x=>x[0]===type);return st.budgetWeek/Math.max(1,st.days*portions())*m[2]/w};
 const score=(i,j)=>{const r=REC[i],c=cost(i),t=target(r[7]);let s=0;r[5].forEach(([k])=>{if(DEALS[k])s+=2+DEALS[k].pct/25;if(st.rate[k]===1)s+=3;if(st.rate[k]===-1)s-=4});if(c.pp>t)s-=(c.pp/t-1)*4;return s+j};
 const ranked=(type,seed,skip=[])=>{const r=rnd(seed);return REC.map((_,i)=>[i,score(i,r()*2.5)]).filter(([i])=>allowed(i,type)&&!skip.includes(i)).sort((a,b)=>b[1]-a[1]).map(x=>x[0])};
-const slots=()=>{const out=[];(st.plan||[]).forEach((d,n)=>types().forEach(([t])=>{if(d[t]!=null)out.push([n,t,d[t]])}));return out};
+const slots=()=>{const out=[];(st.plan||[]).forEach((d,n)=>types().forEach(([t])=>{if(d[t]!=null&&!(d.off&&d.off[t]))out.push([n,t,d[t]])}));return out};
 const listData=()=>{const need={},pantry=new Set(),P=portions();slots().forEach(([,,i])=>{REC[i][5].forEach(([k,s])=>need[k]=(need[k]||0)+s*P);REC[i][6].forEach(p=>pantry.add(p))});
- const items=Object.entries(need).map(([k,q])=>{const n=Math.max(1,Math.ceil(q-.05));return{k,n,price:price(k)*n,was:PROD[k][2]*n}});return{items,pantry:[...pantry]}};
-const total=()=>listData().items.reduce((a,b)=>a+b.price,0);
+ const items=Object.entries(need).map(([k,q])=>{const n=Math.max(1,Math.ceil(q-.05));return{k,n,price:price(k)*n,was:PROD[k][2]*n}});
+ const pan=[...pantry].sort((a,b)=>a.localeCompare(b,'nl'));const buys=pan.filter(p=>st.buy[p]).map(p=>({p,price:PANTRY[p]||1.5}));return{items,pantry:pan,buys}};
+const total=()=>{const L=listData();return L.items.reduce((a,b)=>a+b.price,0)+L.buys.reduce((a,b)=>a+b.price,0)};
 let over=0;
 const fitBudget=()=>{let t=total(),guard=0;
  while(t>st.budgetWeek&&guard++<300){let best=null;
@@ -336,8 +394,8 @@ const fitBudget=()=>{let t=total(),guard=0;
    if(alt!=null&&(!best||cur>best.cur))best={n,ty,alt,cur}});
   if(!best)break;st.plan[best.n][best.ty]=best.alt;t=total()}
  over=t>st.budgetWeek+.005?t:0};
-const makeMenu=()=>{st.plan=[];const lists={};types().forEach(([t],k)=>lists[t]=ranked(t,st.seed+k*97));
- for(let n=0;n<st.days;n++){const d={};types().forEach(([t])=>{const l=lists[t];if(l.length)d[t]=l[n%l.length]});st.plan.push(d)}
+const makeMenu=()=>{const prevOff=(st.plan||[]).map(d=>d.off||{});st.plan=[];const lists={};types().forEach(([t],k)=>lists[t]=ranked(t,st.seed+k*97));
+ for(let n=0;n<st.days;n++){const d={off:prevOff[n]||{}};types().forEach(([t])=>{const l=lists[t];if(l.length)d[t]=l[n%l.length]});st.plan.push(d)}
  fitBudget();save()};
 
 const plate=(keys,seed,w=150,h=110)=>{const r=rnd(seed*7+3);const cx=w/2,cy=h*.52,R=h*.44;let b='';
@@ -348,28 +406,39 @@ const product=(k,w=150,h=110)=>{const c=PROD[k][4];return `<svg viewBox="0 0 ${w
 
 const mealCard=(i,n,ty,mode)=>{const r=REC[i],c=cost(i),fav=st.favs.includes(i),P=portions(),big=mode==='fav'||ty==='diner'||types().length===1;
  const deals=r[5].filter(x=>DEALS[x[0]]).length,lbl=MEALS.find(m=>m[0]===r[7])[1];
- return `<div class="meal ${big?'big':'sm'}"><div class="mt">${lbl}</div>${plate(r[5].map(x=>x[0]),i+1)}<h3>${r[0]}</h3>
+ return `<div class="meal ${big?'big':'sm'} ${r[7]}"><div class="mt">${lbl}</div>${plate(r[5].map(x=>x[0]),i+1)}<h3>${r[0]}</h3>
  <div class="meta"><span class="nw">${r[2]} min</span>${r[3]?`<span>${r[3]}</span>`:''}${deals?`<span>${deals} in de aanbieding</span>`:''}</div>
- <details class="ing"><summary>Ingrediënten</summary><ul>${r[5].map(([k])=>`<li>${PROD[k][0]}${DEALS[k]?' <b style="color:var(--leaf)">deal</b>':''}</li>`).join('')}${r[6].map(p=>`<li style="color:var(--soft)">${p} (in huis)</li>`).join('')}</ul>${st.toddlers?'<p class="kid">Voor de kleintjes: apart opscheppen vóór het zouten en klein snijden.</p>':''}</details>
+
  <div class="pp"><b class="nw">${eur(c.pp*P)} <small style="font-size:13px;font-weight:400">totaal</small></b><i class="nw">${c.save>.005?'−'+eur(c.save*P):''}</i></div>
- <div class="acts">${mode==='fav'?`<button class="btn" data-add="${i}">Zet in menu</button>`:`<button class="btn" data-swap="${n}:${ty}">Wissel</button>`}<button class="btn fav" data-fav="${i}" aria-pressed="${fav}">${fav?'Bewaard':'Bewaar'}</button></div></div>`};
+ <div class="acts">${mode==='fav'?`<button class="btn" data-add="${i}">Zet in menu</button>`:`<button class="btn" data-swap="${n}:${ty}">Wissel</button>`}<button class="btn" data-rec="${i}">Recept</button><button class="btn fav" data-fav="${i}" aria-pressed="${fav}">${fav?'Bewaard':'Bewaar'}</button></div></div>`};
 const dayCard=(d,n)=>{const dt=new Date(today);dt.setDate(today.getDate()+n);
- return `<article class="day"><div class="dn">${DAYN[dt.getDay()]} ${dt.getDate()} ${MON[dt.getMonth()]}</div>${types().filter(([t])=>d[t]!=null).map(([t])=>mealCard(d[t],n,t)).join('')}</article>`};
+ const off=d.off||{},T=types().filter(([t])=>d[t]!=null);
+ return `<article class="day"><div class="dhead"><div class="dn">${DAYN[dt.getDay()]} ${dt.getDate()} ${MON[dt.getMonth()]}</div>${T.length>1?`<div class="dt">${T.map(([t,l])=>`<button class="${t}" data-off="${n}:${t}" aria-pressed="${!off[t]}" aria-label="${l} op ${DAYN[dt.getDay()]} ${off[t]?'aanzetten':'uitzetten'}">${l}</button>`).join('')}</div>`:''}</div>
+ ${T.filter(([t])=>!off[t]).map(([t])=>mealCard(d[t],n,t)).join('')||'<p class="skipped">Geen maaltijden gepland op deze dag.</p>'}</article>`};
+const openRecipe=i=>{const r=REC[i],c=cost(i),P=portions(),lbl=MEALS.find(m=>m[0]===r[7])[1];
+ $('#mBody').innerHTML=`<div class="meal ${r[7]}" style="background:none;padding:0"><span class="mt">${lbl}</span></div><h2 id="recT">${r[0]}</h2>
+ <div class="meta"><span class="nw">${r[2]} min</span>${r[3]?`<span>${r[3]}</span>`:''}<span>${r[1]}</span><span class="nw">${eur(c.pp*P)} totaal</span></div>${plate(r[5].map(x=>x[0]),i+1,300,190)}
+ <h3>Ingrediënten voor ${famText()}</h3><ul>${r[5].map(([k,s])=>`<li><span class="q">${qty(k,s)}</span> ${PROD[k][0].toLowerCase()}${DEALS[k]?` <b style="color:var(--leaf)">−${DEALS[k].pct}%</b>${DEALS[k].src?` <small class="note">bonus: ${esc(DEALS[k].src.title)}</small>`:''}`:''}</li>`).join('')}</ul>
+ ${r[6].length?`<p class="note" style="font-size:15px;margin:8px 0 0">Uit de voorraadkast: ${r[6].join(', ')}, plus zout en peper.</p>`:''}
+ <h3>Bereiding</h3><ol>${(STEPS[i]||[]).map(x=>`<li>${x}</li>`).join('')}</ol>
+ ${st.toddlers?'<p class="kid">Voor de kleintjes: schep hun portie apart op vóór het zouten en snijd alles klein.</p>':''}`;
+ $('#modal').hidden=false;$('#mClose').focus()};
+const closeRecipe=()=>{$('#modal').hidden=true};
 
 const render=()=>{
  const S=STORES[st.store],P=portions(),T=types();
- const L=listData(),tot=L.items.reduce((a,b)=>a+b.price,0),was=L.items.reduce((a,b)=>a+b.was,0),nMeals=slots().length;
+ const L=listData(),tot=L.items.reduce((a,b)=>a+b.price,0),was=L.items.reduce((a,b)=>a+b.was,0),nMeals=slots().length,all=tot+L.buys.reduce((a,b)=>a+b.price,0);
  $('#saveV').textContent=eur(was-tot);
  $('#saveS').textContent=was?Math.round((was-tot)/was*100)+'% goedkoper bij '+S:'';
- $('#heroT').textContent=`Week ${week}: ${nMeals} maaltijden voor ${eur(tot)}`;
+ $('#heroT').textContent=`Week ${week}: ${nMeals} maaltijden voor ${eur(all)}`;
  $('#heroP').textContent=`${st.days} ${st.days===1?'dag':'dagen'} ${T.map(m=>m[1].toLowerCase()).join(', ').replace(/, ([^,]*)$/,' en $1')} voor ${famText()}, bij ${S} met de aanbiedingen ${until}.`;
  // planner
  $('#bud').value=st.budgetWeek;$('#budV').textContent=eur0(st.budgetWeek);
- const pct=Math.min(100,tot/st.budgetWeek*100);$('#budBar').style.width=pct+'%';$('#meter').classList.toggle('over',!!over);
+ const pct=Math.min(100,all/st.budgetWeek*100);$('#budBar').style.width=pct+'%';$('#meter').classList.toggle('over',!!over);
  const msg=$('#budMsg');msg.classList.toggle('over',!!over);
- msg.textContent=over?`Lukt niet binnen dit budget: het goedkoopste menu met deze keuzes kost ${eur(over)}. Verhoog het budget, kies minder maaltijden of dagen.`:`${eur(tot)} gepland, ${eur(st.budgetWeek-tot)} over · ${eur(tot/Math.max(1,P*st.days))} per persoon per dag`;
+ msg.textContent=over?`Lukt niet binnen dit budget: het goedkoopste menu met deze keuzes kost ${eur(over)}. Verhoog het budget, kies minder maaltijden of dagen.`:`${eur(all)} gepland, ${eur(st.budgetWeek-all)} over · ${eur(all/Math.max(1,P*st.days))} per persoon per dag`;
  ['adults','kids','toddlers','days'].forEach(k=>$('#s-'+k).textContent=st[k]);
- $('#mealChips').innerHTML=MEALS.map(([k,l])=>`<button class="chip" data-meal="${k}" aria-pressed="${!!st.meals[k]}">${l}</button>`).join('');
+ $('#mealChips').innerHTML=MEALS.map(([k,l])=>`<button class="chip ${k}" data-meal="${k}" aria-pressed="${!!st.meals[k]}">${l}</button>`).join('');
  $('#days').innerHTML=nMeals?st.plan.map(dayCard).join(''):'<div class="empty">Geen gerechten die passen bij je keuzes. Kies minstens één maaltijd of zet een filter uit bij Voorkeuren.</div>';
  // deals
  const cat=render.cat||'Alles',dk=Object.keys(DEALS).sort((a,b)=>DEALS[b].pct-DEALS[a].pct);
@@ -386,9 +455,11 @@ const render=()=>{
  // lijst
  const dl=L.items.filter(x=>DEALS[x.k]),ol=L.items.filter(x=>!DEALS[x.k]);
  const it=x=>{const ok=!!st.check[x.k];return `<label class="it${ok?' done':''}"><input type="checkbox" data-chk="${x.k}" ${ok?'checked':''}><span>${x.n}× ${PROD[x.k][0]}<small>${PROD[x.k][1]}</small></span><span class="p">${eur(x.price)}${DEALS[x.k]?`<s>${eur(x.was)}</s>`:''}</span></label>`};
- $('#items').innerHTML=(dl.length?`<h3>In de aanbieding</h3>${dl.map(it).join('')}`:'')+(ol.length?`<h3>Overige boodschappen</h3>${ol.map(it).join('')}`:'')+(L.pantry.length?`<h3>Waarschijnlijk al in huis</h3><p class="note" style="font-size:15px">${L.pantry.join(', ')}</p>`:'');
- const done=L.items.filter(x=>st.check[x.k]).length;
- $('#bon').innerHTML=`<div><span>${S}</span><span>${done}/${L.items.length} afgevinkt</span></div><div><span>Normale prijs</span><span>${eur(was)}</span></div><div class="g"><span>Korting</span><span>−${eur(was-tot)}</span></div><div class="t"><span>Totaal</span><span>${eur(tot)}</span></div><div><span>Weekbudget</span><span>${eur(st.budgetWeek)}</span></div><div class="${over?'':'g'}"><span>${over?'Boven budget':'Over'}</span><span>${eur(Math.abs(st.budgetWeek-tot))}</span></div>`;
+ const bt=x=>{const ok=!!st.check['p:'+x.p];return `<label class="it${ok?' done':''}"><input type="checkbox" data-chk="p:${x.p}" ${ok?'checked':''}><span>${x.p[0].toUpperCase()+x.p.slice(1)}<small>uit de voorraadkast</small></span><span class="p">ca. ${eur(x.price)}</span></label>`};
+ $('#items').innerHTML=(dl.length?`<h3>In de aanbieding</h3>${dl.map(it).join('')}`:'')+(ol.length?`<h3>Overige boodschappen</h3>${ol.map(it).join('')}`:'')+(L.buys.length?`<h3>Toch nodig uit de voorraadkast</h3>${L.buys.map(bt).join('')}`:'')+
+  (L.pantry.length?`<h3>Waarschijnlijk al in huis</h3><p class="note" style="font-size:14px;margin:0 0 8px">Is iets op? Vink het aan, dan komt het op je lijst.</p><div class="pan">${L.pantry.map(p=>`<label><input type="checkbox" data-buy="${p}" ${st.buy[p]?'checked':''}>${p} <small class="nw">ca. ${eur(PANTRY[p]||1.5)}</small></label>`).join('')}</div>`:'');
+ const done=L.items.filter(x=>st.check[x.k]).length+L.buys.filter(x=>st.check['p:'+x.p]).length,nAll=L.items.length+L.buys.length,btot=L.buys.reduce((a,b)=>a+b.price,0);
+ $('#bon').innerHTML=`<div><span>${S}</span><span>${done}/${nAll} afgevinkt</span></div><div><span>Normale prijs</span><span>${eur(was)}</span></div><div class="g"><span>Korting</span><span>−${eur(was-tot)}</span></div>${btot?`<div><span>Uit de voorraadkast</span><span>${eur(btot)}</span></div>`:''}<div class="t"><span>Totaal</span><span>${eur(tot+btot)}</span></div><div><span>Weekbudget</span><span>${eur(st.budgetWeek)}</span></div><div class="${over?'':'g'}"><span>${over?'Boven budget':'Over'}</span><span>${eur(Math.abs(st.budgetWeek-tot-btot))}</span></div>`;
  // favorieten
  $('#favs').innerHTML=st.favs.length?st.favs.filter(i=>REC[i]).map(i=>`<article class="day">${mealCard(i,0,REC[i][7],'fav')}</article>`).join(''):'<div class="empty">Nog niets bewaard. Tik op Bewaar bij een gerecht dat je vaker wilt maken.</div>';
  // voorkeuren
@@ -426,6 +497,9 @@ let bt;$('#bud').oninput=e=>{st.budgetWeek=+e.target.value;$('#budV').textConten
 document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;
  if(t.dataset.step){const[k,d]=t.dataset.step.split(':');const v=Math.min(LIM[k][1],Math.max(LIM[k][0],st[k]+ +d));if(v===st[k])return;
   if(k==='toddlers'&&v>st.toddlers&&!st.toddlers&&!st.kidMild){st.kidMild=true;toast('Kindvriendelijk aangezet: geen pittige gerechten')}st[k]=v;replan()}
+ if(t.dataset.off){const[n,ty]=t.dataset.off.split(':');const d=st.plan[n];d.off=d.off||{};d.off[ty]=!d.off[ty];save();const tt=total();over=tt>st.budgetWeek+.005?tt:0;render();return}
+ if(t.dataset.rec){openRecipe(+t.dataset.rec);return}
+ if(t.id==='mClose'){closeRecipe();return}
  if(t.dataset.meal){const k=t.dataset.meal;st.meals[k]=!st.meals[k];replan()}
  if(t.dataset.swap){const[n,ty]=t.dataset.swap.split(':');const cur=st.plan[n][ty];st.skip=(st.skip||[]).concat(cur);
   const used=st.plan.map(d=>d[ty]);let alt=ranked(ty,st.seed+ +n+st.skip.length,used.concat(st.skip));if(!alt.length){st.skip=[];alt=ranked(ty,st.seed+ +n,[cur])}
@@ -434,12 +508,15 @@ document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)r
  if(t.dataset.add){const i=+t.dataset.add,ty=REC[i][7];if(!st.meals[ty]){st.meals[ty]=true;makeMenu()}const last=st.plan.length-1;
   if(st.plan.some(d=>d[ty]===i))toast('Staat al in je menu');else{st.plan[last][ty]=i;save();const tt=total();over=tt>st.budgetWeek+.005?tt:0;render();toast('Op de laatste dag gezet')}}
  if(t.dataset.cat){render.cat=t.dataset.cat;render()}});
-document.addEventListener('change',e=>{const k=e.target.dataset.chk;if(k){st.check[k]=e.target.checked;save();render()}});
+document.addEventListener('change',e=>{const k=e.target.dataset.chk,b=e.target.dataset.buy;if(k){st.check[k]=e.target.checked;save();render()}
+ if(b){if(e.target.checked)st.buy[b]=true;else{delete st.buy[b];delete st.check['p:'+b]}save();const tt=total();over=tt>st.budgetWeek+.005?tt:0;render();toast(e.target.checked?b+' staat op je lijst':b+' van je lijst gehaald')}});
+$('#modal').addEventListener('click',e=>{if(e.target.id==='modal')closeRecipe()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#modal').hidden)closeRecipe()});
 $('#yesB').onclick=()=>decide(1);$('#noB').onclick=()=>decide(-1);
 addEventListener('keydown',e=>{if($('#v-swipe').hidden||e.target.matches('input,select'))return;if(e.key==='ArrowRight')decide(1);if(e.key==='ArrowLeft')decide(-1)});
 $('#mkMenu').onclick=()=>{st.seed++;replan();location.hash='menu';toast('Je menu is klaar')};
 $('#resetR').onclick=()=>{st.rate={};save();renderDeck()};
-$('#copyL').onclick=async()=>{const L=listData();const txt=L.items.map(x=>`${st.check[x.k]?'[x]':'[ ]'} ${x.n}x ${PROD[x.k][0]} (${PROD[x.k][1]}) ${eur(x.price)}`).join('\n')+(L.pantry.length?'\nIn huis: '+L.pantry.join(', '):'');try{await navigator.clipboard.writeText(txt);toast('Lijst gekopieerd')}catch(err){toast('Kopiëren lukt hier niet')}};
+$('#copyL').onclick=async()=>{const L=listData();const txt=L.items.map(x=>`${st.check[x.k]?'[x]':'[ ]'} ${x.n}x ${PROD[x.k][0]} (${PROD[x.k][1]}) ${eur(x.price)}`).join('\n')+L.buys.map(x=>`\n${st.check['p:'+x.p]?'[x]':'[ ]'} ${x.p}`).join('')+(L.pantry.length?'\nIn huis: '+L.pantry.filter(p=>!st.buy[p]).join(', '):'');try{await navigator.clipboard.writeText(txt);toast('Lijst gekopieerd')}catch(err){toast('Kopiëren lukt hier niet')}};
 $('#clearL').onclick=()=>{st.check={};save();render()};
 [['xVis','xVis'],['xVlees','xVlees'],['xChamp','xChamp'],['aOven','oven'],['aAir','air'],['kMild','kidMild']].forEach(([id,k])=>$('#'+id).onchange=e=>{st[k]=e.target.checked;replan()});
 
