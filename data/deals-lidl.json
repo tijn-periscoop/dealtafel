@@ -1,6 +1,6 @@
 {
  "store": "Lidl",
- "fetched": "2026-12-11T12:44:44+00:00",
+ "fetched": "2026-12-11T12:47:00+00:00",
  "week": 50,
  "validUntil": "2026-12-13",
  "count": 32,
@@ -8,7 +8,7 @@
   {
    "id": "11306113",
    "title": "Leffe Blond 0.0",
-   "brand": "",
+   "brand": "Leffe",
    "unit": "6 x 330 ml",
    "category": "Food",
    "price": 4.89,
@@ -21,7 +21,7 @@
   {
    "id": "11317837",
    "title": "Hertog Jan 0.0",
-   "brand": "Hertog",
+   "brand": "Hertog Jan",
    "unit": "6 x 330 ml",
    "category": "Food",
    "price": 3.89,

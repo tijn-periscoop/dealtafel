@@ -1,6 +1,6 @@
 {
  "store": "Jumbo",
- "fetched": "2026-12-11T12:44:42+00:00",
+ "fetched": "2026-12-11T12:47:00+00:00",
  "week": 50,
  "validUntil": "2026-12-13",
  "count": 261,
@@ -34,7 +34,7 @@
   {
    "id": "3023439",
    "title": "Alle Axe",
-   "brand": "",
+   "brand": "Axe",
    "unit": "M.u.v. Giftsets",
    "category": "Week",
    "price": null,
@@ -502,7 +502,7 @@
   {
    "id": "3022874",
    "title": "Alle Head & Shoulders, Taft of Got2B",
-   "brand": "",
+   "brand": "Head & Shoulders",
    "unit": "",
    "category": "Week",
    "price": null,
@@ -515,7 +515,7 @@
   {
    "id": "3022931",
    "title": "Alle Prodent of Zendium",
-   "brand": "",
+   "brand": "Prodent",
    "unit": "M.u.v. Multipacks",
    "category": "Week",
    "price": null,
@@ -944,7 +944,7 @@
   {
    "id": "3023538",
    "title": "Alle Gillette of Kneipp",
-   "brand": "",
+   "brand": "Gillette",
    "unit": "M.u.v. Giftsets en wegwerpmesjes",
    "category": "Seizoen",
    "price": null,
@@ -1646,7 +1646,7 @@
   {
    "id": "3023079",
    "title": "Leffe",
-   "brand": "",
+   "brand": "Leffe",
    "unit": "Krat of set à 4 of 6 flesjes of blikjes",
    "category": "Week",
    "price": null,
@@ -1750,7 +1750,7 @@
   {
    "id": "3023356",
    "title": "Leffe Blond Blik 4x6-pack",
-   "brand": "",
+   "brand": "Leffe",
    "unit": "",
    "category": "Week",
    "price": null,
@@ -2816,7 +2816,7 @@
   {
    "id": "3015143",
    "title": "Amstel",
-   "brand": "",
+   "brand": "Amstel",
    "unit": "Tray met 24 blikken à 33cl",
    "category": "Seizoen",
    "price": 18.99,
@@ -2842,7 +2842,7 @@
   {
    "id": "3013978",
    "title": "Hertog Jan",
-   "brand": "Hertog",
+   "brand": "Hertog Jan",
    "unit": "Tray met 24 blikken à 33cl",
    "category": "Seizoen",
    "price": 23.99,
