@@ -1,0 +1,23 @@
+{
+  "name": "Dealtafel – weekmenu uit de bonus",
+  "short_name": "Dealtafel",
+  "description": "Weekmenu, recepten en boodschappenlijst op basis van de supermarktaanbiedingen van deze week.",
+  "lang": "nl",
+  "id": "./",
+  "start_url": "./#menu",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#efe3cc",
+  "theme_color": "#efe3cc",
+  "categories": ["food", "lifestyle", "shopping"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Boodschappenlijst", "url": "./#lijst", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Mijn recepten", "url": "./#recepten", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

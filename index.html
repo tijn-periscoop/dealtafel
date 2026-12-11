@@ -4,7 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dealtafel weekmenu</title>
-<meta name="claude:search" content="Een weekmenu-webapp die gerechten samenstelt uit supermarktaanbiedingen. Je kiest een supermarkt, gezin, weekbudget en ontbijt, lunch of avondeten, swipet door de deals, krijgt een weekmenu binnen budget met besparing, wisselt gerechten, opent recepten met hoeveelheden, bewaart en schrijft eigen recepten, importeert recepten van een link en vinkt een boodschappenlijst af. Lijkt op een maaltijdplanner of recepten-app met aanbiedingen, in een retro verpakkingsstijl: kraftpapier, bordeauxrode inkt, gekleurde etiketten en geschulpte strepen.">
+<meta name="claude:search" content="Een installeerbare weekmenu-app die gerechten samenstelt uit supermarktaanbiedingen. Je kiest een supermarkt, gezin, weekbudget en ontbijt, lunch of avondeten, swipet door de deals, krijgt een weekmenu binnen budget met besparing, wisselt gerechten, opent recepten met hoeveelheden, bewaart en schrijft eigen recepten, importeert recepten van een link en vinkt een boodschappenlijst af. Lijkt op een maaltijdplanner of recepten-app met aanbiedingen, in een retro verpakkingsstijl: kraftpapier, bordeauxrode inkt, gekleurde etiketten en geschulpte strepen.">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#efe3cc" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#21130f" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Dealtafel">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Mono:wght@400;500&family=Rubik:wght@400;500;700;800&family=Yellowtail&display=swap" rel="stylesheet">
 <style>
@@ -54,7 +63,7 @@ button{cursor:pointer}
  <div class="stripes" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
  <div class="wrap bar">
   <div class="logo"><span class="ls">weekmenu uit de bonus</span><span class="lw">Dealtafel</span></div>
-  <label class="store">Supermarkt <select id="storeSel"></select></label>
+  <div class="row" style="align-items:center"><button class="btn pri" id="instBtn" hidden>Installeer app</button><label class="store">Supermarkt <select id="storeSel"></select></label></div>
  </div>
  <div class="wrap hero">
   <div><h1 id="heroT">Jouw weekmenu uit de deals van deze week</h1><p id="heroP"></p></div>
@@ -420,6 +429,7 @@ footer{border-top:0;padding-block:0 26px;font-family:'DM Mono',monospace;font-si
 .step button{flex:none;width:44px;height:44px;display:grid;place-items:center;padding:0}
 .sr>span{flex:1 1 auto;min-width:0}
 .deal .tag{position:static;align-self:flex-start;margin:0 0 6px;font-size:16px}
+@media (display-mode: standalone) and (max-width:700px){.tabs{position:fixed;left:0;right:0;bottom:0;z-index:6;max-width:none;background:var(--bg);border-top:2px solid var(--ink);padding:8px 10px calc(10px + env(safe-area-inset-bottom,0px))}.tabs a{font-size:11px;padding:9px 12px}body{padding-bottom:86px}.toast{bottom:96px}}
 @media(max-width:600px){.save{transform:rotate(-2deg);justify-self:start}.hero h1{max-width:none}.stripes i{height:16px;margin-top:-6px;background-size:16px 8px,100% 8px}}
 </style>
 <script>
@@ -797,6 +807,19 @@ const start=()=>{buildDeals();
  if(bad||(isReal()&&st.realWeek!==REAL.week)){if(REAL)st.realWeek=REAL.week;makeMenu()}else{const tt=total();over=tt>st.budgetWeek+.005?tt:0}
  render();route()};
 start();checkImport();
+// app: offline werken en installeren
+{const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+ const ios=/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+ const btn=$('#instBtn');let deferred=null;
+ try{if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')&&!/claude|claudeusercontent/.test(location.hostname)){
+  navigator.serviceWorker.register('sw.js').catch(()=>{});
+  }}catch(e){}
+ addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;if(!standalone)btn.hidden=false});
+ addEventListener('appinstalled',()=>{btn.hidden=true;deferred=null;toast('Dealtafel staat op je beginscherm')});
+ if(ios&&!standalone&&!/claude/.test(location.hostname)){btn.hidden=false;btn.textContent='Zet op beginscherm'}
+ btn.onclick=async()=>{if(deferred){deferred.prompt();const r=await deferred.userChoice.catch(()=>null);if(r&&r.outcome==='accepted')btn.hidden=true;deferred=null;return}
+  $('#mBody').innerHTML=`<h2 id="recT">Dealtafel als app</h2><ol><li>Open deze pagina in <b>Safari</b>.</li><li>Tik onderaan op de knop <b>Deel</b> (vierkantje met pijl omhoog).</li><li>Kies <b>Zet op beginscherm</b> en tik op <b>Voeg toe</b>.</li></ol><p class="note" style="font-size:14px;margin-top:12px">Op Android: open het menu (drie puntjes) en kies <b>App installeren</b>.</p>`;
+  $('#modal').hidden=false}}
 fetch('data/deals-ah.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&Array.isArray(j.deals)&&j.deals.length){REAL=j;start()}}).catch(()=>{});
 }
 </script>
