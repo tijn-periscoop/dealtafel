@@ -1,5 +1,5 @@
 // Bonuspot service worker: app werkt offline, aanbiedingen worden vers opgehaald zodra er internet is.
-const VERSION = 'bonuspot-v5';
+const VERSION = 'bonuspot-v6';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
