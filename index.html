@@ -709,7 +709,7 @@ const types=()=>MEALS.filter(m=>st.meals[m[0]]);
 const famText=()=>{const p=[];p.push(st.adults+(st.adults===1?' volwassene':' volwassenen'));if(st.kids)p.push(st.kids+(st.kids===1?' kind':' kinderen')+' (4–12)');if(st.toddlers)p.push(st.toddlers+(st.toddlers===1?' kleintje':' kleintjes')+' (1–3)');return p.join(', ')};
 
 let DEALS={};
-const catRank=c=>/drogist|huishoud|baby|huisdier|voordeelshop|kerst|non-food|overig|week|seizoen/i.test(c)?4:/snoep|koek|chocolade|chips|borrel|snack|ijs/i.test(c)?3:/drank|sap|koffie|thee|bier|wijn|water/i.test(c)?2:/groente|fruit|aardappel|F\+V/i.test(c)?0:1;
+const catRank=c=>/drogist|huishoud|baby|huisdier|voordeelshop|kerst|non-food|overig|week|seizoen/i.test(c)?4:/groente|fruit|aardappel|F\+V/i.test(c)?0:/snoep|koek|chocolade|chips|borrel|snack|\bijs\b/i.test(c)?3:/drank|sappen|koffie|thee|bier|wijn|water/i.test(c)?2:1;
 const catSort=(a,b)=>catRank(a)-catRank(b)||a.localeCompare(b,'nl');
 const pctOf=(d,k)=>{if(d.pct)return d.pct;if(d.price&&d.was&&d.was>d.price)return Math.round((1-d.price/d.was)*100);if(d.price&&k&&PROD[k]){const p=Math.round((1-d.price/PROD[k][2])*100);return p>=5?Math.min(p,60):0}return 0};
 const buildDeals=()=>{const R=RD();until=R?fmtUntil(R.validUntil):sampleUntil;DEALS={};
