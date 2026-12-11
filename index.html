@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dealtafel weekmenu</title>
-<meta name="claude:search" content="Een weekmenu-webapp die gerechten samenstelt uit supermarktaanbiedingen. Je kiest een supermarkt, gezin, weekbudget en ontbijt, lunch of avondeten, swipet door de deals, krijgt een weekmenu binnen budget met besparing, wisselt gerechten, opent recepten met hoeveelheden, bewaart en schrijft eigen recepten, importeert recepten van een link en vinkt een boodschappenlijst af. Lijkt op een maaltijdplanner of recepten-app met aanbiedingen, in rood, groen en mosterdgeel met getekende borden.">
+<meta name="claude:search" content="Een weekmenu-webapp die gerechten samenstelt uit supermarktaanbiedingen. Je kiest een supermarkt, gezin, weekbudget en ontbijt, lunch of avondeten, swipet door de deals, krijgt een weekmenu binnen budget met besparing, wisselt gerechten, opent recepten met hoeveelheden, bewaart en schrijft eigen recepten, importeert recepten van een link en vinkt een boodschappenlijst af. Lijkt op een maaltijdplanner of recepten-app met aanbiedingen, in een retro verpakkingsstijl: kraftpapier, bordeauxrode inkt, gekleurde etiketten en geschulpte strepen.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Mono:wght@400;500&family=Rubik:wght@400;500;700;800&family=Yellowtail&display=swap" rel="stylesheet">
 <style>
 /* VOICE everyday, warm en vlot: een keukenhulp, geen folder
    IDEA een supermarktbonnetje en een gedekte tafel: deals worden borden
@@ -51,8 +51,9 @@ button{cursor:pointer}
 @media(max-width:600px){.hero{grid-template-columns:1fr}.save{text-align:left}}
 </style>
 <header class="top">
+ <div class="stripes" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
  <div class="wrap bar">
-  <div class="logo"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="21" r="17" fill="#fff"/><circle cx="20" cy="21" r="11.5" fill="none" stroke="#f0d9d4" stroke-width="2"/><circle cx="16" cy="19" r="4.5" fill="#ffc72c"/><circle cx="24" cy="23" r="4" fill="#22784a"/><path d="M28 6l6 0-3 6z" fill="#ffc72c"/></svg>Dealtafel</div>
+  <div class="logo"><span class="ls">weekmenu uit de bonus</span><span class="lw">Dealtafel</span></div>
   <label class="store">Supermarkt <select id="storeSel"></select></label>
  </div>
  <div class="wrap hero">
@@ -296,10 +297,131 @@ footer{border-top:1px solid var(--line);padding-block:22px;font-size:14px;color:
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:12px;opacity:0;transition:opacity .2s;pointer-events:none}
 .toast.on{opacity:1}
 </style>
-<footer><div class="wrap">Dealtafel is een prototype. Prijzen zijn een indicatie; controleer de actuele prijs in de winkel. Je menu, keuzes en eigen recepten worden alleen in deze browser bewaard.</div></footer>
+<footer><div class="stripes flip" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="wrap">Dealtafel is een prototype. Prijzen zijn een indicatie; controleer de actuele prijs in de winkel. Je menu, keuzes en eigen recepten worden alleen in deze browser bewaard.</div></footer>
 <div class="toast" id="toast" role="status"></div>
 <div class="modal" id="modal" hidden><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="recT"><button class="x" id="mClose" aria-label="Sluiten">×</button><div id="mBody"></div></div></div>
 
+<style id="retro">
+/* VOICE everyday, vrolijk retro: een plank vol gekleurde verpakkingen
+   IDEA etiketten en stickers op kraftpapier: elk blok is een verpakkingslabel
+   PICTURE de week als rij etiketten met getekende borden; geschulpte strepen als merkteken
+   COLOUR kraft #efe3cc, bordeaux inkt #4a0f1c, blokken oranje, roze, geel, groen, hemelsblauw
+   TYPE Anton voor koppen en cijfers, Yellowtail als handschrift, DM Mono voor kleine tekst, Rubik voor leestekst
+   LAYOUT strepen, merk en besparingssticker, pillentabs; daaronder labels in rasters; telefoon: alles onder elkaar */
+:root{--bg:light-dark(#efe3cc,#21130f);--ink:light-dark(#4a0f1c,#f6e7cf);--soft:light-dark(#7a434b,#cfb7a3);--card:light-dark(#fbf3e3,#2e1b16);--line:light-dark(#4a0f1c40,#f6e7cf40);
+ --tom:#ff5a2a;--tomd:light-dark(#d3401a,#ff8a5c);--leaf:light-dark(#2f6a1d,#a5d872);--mus:#ffd23f;--pink:#ff93c4;--sky:#a9cfff;--lime:#b9e07a;--lilac:#d6b3f0;--lab:#4a0f1c;
+ --c-ont:#ffd23f;--t-ont:#ffe596;--c-lun:#6fa8f5;--t-lun:#bcdcff;--c-din:#ff5a2a;--t-din:#ffb197}
+body{background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .2 0 0 0 0 .1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");color:var(--ink)}
+h1,h2,.vh h2,.sub,.pb h3,.pf h3,.bt h3{font-family:Anton,Impact,'Arial Narrow',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:.98}
+.note,.meta,.c,.mt,.btn,.chip,.tabs a,.store,.bm,.sr small,legend,.fl small,.it small,.bon,.dt button,.kid{font-family:'DM Mono',ui-monospace,monospace}
+:focus-visible{outline:3px solid var(--tom)}
+/* strepen */
+.stripes{display:grid}
+.stripes i{display:block;height:20px;margin-top:-8px;background:radial-gradient(circle at 50% 0,var(--sc) 10px,transparent 10.5px) 0 100%/20px 10px repeat-x,linear-gradient(var(--sc),var(--sc)) 0 0/100% 10px no-repeat;position:relative}
+.stripes i:first-child{margin-top:0}
+.stripes i:nth-child(1){--sc:#3e7a1e;z-index:4}.stripes i:nth-child(2){--sc:#ff5a2a;z-index:3}.stripes i:nth-child(3){--sc:#ff6fae;z-index:2}.stripes i:nth-child(4){--sc:#ffc93a;z-index:1}
+.stripes.flip{transform:scaleY(-1);margin-bottom:18px}
+/* kop */
+.top{background:transparent;color:var(--ink)}
+.bar{padding-block:18px 6px}
+.logo{display:flex;flex-direction:column;gap:0;line-height:1}
+.logo .ls{font-family:Yellowtail,cursive;font-size:24px;color:var(--tomd);margin-bottom:-2px;margin-left:4px}
+.logo .lw{font-family:Anton,Impact,sans-serif;font-size:clamp(40px,6vw,64px);text-transform:uppercase;letter-spacing:.01em;color:var(--ink)}
+.store{color:var(--ink);font-size:13px;text-transform:uppercase}
+.store select{background:var(--card);color:var(--ink);border:2px solid var(--ink);border-radius:99px;font-family:'DM Mono',monospace;padding:8px 14px}
+.hero{padding-block:10px 22px;align-items:center}
+.hero h1{font-size:clamp(36px,5.4vw,68px);color:var(--ink);max-width:16ch}
+.hero p{font-family:'DM Mono',monospace;font-size:14px;opacity:1;color:var(--soft);max-width:62ch}
+.save{background:var(--pink);color:var(--lab);border:2px solid var(--lab);border-radius:22px;box-shadow:5px 5px 0 var(--lab);transform:rotate(-3deg);padding:14px 22px}
+.save span{color:var(--lab);font-family:'DM Mono',monospace;font-size:13px}
+.save b{font-family:Anton,Impact,sans-serif;font-weight:400;color:var(--lab);font-size:clamp(40px,5vw,60px);letter-spacing:0}
+.tabs{gap:8px;padding-bottom:6px;flex-wrap:nowrap}
+.tabs a{border:2px solid var(--ink);border-radius:99px;color:var(--ink);background:var(--card);font-size:13px;text-transform:uppercase;letter-spacing:.03em;padding:11px 16px;font-weight:500}
+.tabs a[aria-current=page]{background:var(--ink);color:var(--bg)}
+.tabs a:not([aria-current=page]):hover{background:var(--mus);color:var(--lab)}
+main{padding-block:22px 56px}
+/* knoppen en chips */
+.btn{border:2px solid var(--ink);border-radius:99px;background:var(--card);color:var(--ink);font-size:13px;text-transform:uppercase;letter-spacing:.03em;transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--ink);border-color:var(--ink)}
+.btn.pri{background:var(--tom);color:var(--lab);border-color:var(--ink)}
+.btn.pri:hover{background:var(--tom)}
+.chip{border:2px solid var(--ink);background:var(--card);color:var(--ink);font-size:12px;text-transform:uppercase;letter-spacing:.03em}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip.ontbijt[aria-pressed=true],.chip.lunch[aria-pressed=true],.chip.diner[aria-pressed=true]{color:var(--lab);border-color:var(--ink)}
+/* panelen */
+.pb,.pf,.bon,.day,.empty,.sheet,.card{border:2px solid var(--ink);border-radius:18px}
+.pb,.bon,.day,.sheet{box-shadow:5px 5px 0 var(--ink)}
+.empty{border-style:dashed;background:transparent}
+.plan .pb{--ink:#4a0f1c;--soft:#6b2d36;--bg:#fff7e6;--card:#fff7e6;--line:#4a0f1c40;color:#4a0f1c;border-color:#4a0f1c;box-shadow:5px 5px 0 #4a0f1c}
+.plan .pb:nth-child(1){background:var(--t-din)}.plan .pb:nth-child(2){background:#ffc0dc}.plan .pb:nth-child(3){background:var(--lime)}
+.bt b{font-family:Anton,Impact,sans-serif;font-weight:400}
+.meter{height:16px;border:2px solid #4a0f1c;background:#fff7e6}.meter i{background:#3e7a1e;border-radius:0}.meter.over i{background:#d3401a}
+.bm.over{color:#a3121f}
+.step button{border:2px solid var(--ink);border-radius:99px;background:var(--card);color:var(--ink)}
+.step b{font-family:Anton,Impact,sans-serif;font-weight:400}
+.vh h2{font-size:clamp(30px,3.8vw,46px)}
+/* dagen en maaltijden */
+.day{background:var(--card)}
+.day .dn{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:22px;text-transform:uppercase;color:var(--ink);letter-spacing:.01em}
+.dt button{border:2px solid var(--lab);color:var(--lab);font-size:12px;text-transform:uppercase}
+.dt button[aria-pressed=false]{border-color:var(--ink);color:var(--soft);background:transparent}
+.meal{--ink:#4a0f1c;--soft:#6b2d36;--bg:#fff7e6;--card:#fff7e6;--line:#4a0f1c40;color:#4a0f1c;border:2px solid #4a0f1c;border-radius:16px}
+.meal h3{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;font-size:22px;line-height:1.02}
+.meal.sm h3{font-size:18px}
+.mt{border:2px solid #4a0f1c;color:#4a0f1c!important;text-transform:uppercase;font-size:11px;letter-spacing:.06em;padding:2px 10px;transform:rotate(-3deg)}
+.meta span{border:1.5px solid #4a0f1c55;background:#fff7e6;font-size:12px}
+.pp{border-top:2px dashed #4a0f1c55}
+.pp b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:24px}
+.pp i{color:#2f6a1d;font-family:'DM Mono',monospace}
+.fav[aria-pressed=true]{background:#4a0f1c;color:#fff7e6;border-color:#4a0f1c}
+.meal.big svg,.meal.sm svg{filter:drop-shadow(2px 2px 0 #4a0f1c33)}
+/* swipe */
+.card{background:var(--mus);color:var(--lab);--ink:#4a0f1c;--soft:#6b2d36}
+.card.back{background:var(--pink)}
+.card h3,.card .pr b{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase}
+.tag{background:var(--lab);color:#fff7e6;font-family:Anton,Impact,sans-serif;font-weight:400;border-radius:99px;padding:4px 12px;transform:rotate(-4deg)}
+.stamp{font-family:Anton,Impact,sans-serif;font-weight:400;background:#fff7e6;transform:rotate(8deg)}
+/* deals als etiketten */
+.deal{border:2px solid #4a0f1c;color:#4a0f1c;--ink:#4a0f1c;--soft:#6b2d36;border-radius:16px;box-shadow:4px 4px 0 #4a0f1c}
+.deal:nth-child(6n+1){background:#ffb197}.deal:nth-child(6n+2){background:#ffe596}.deal:nth-child(6n+3){background:#b9e07a}.deal:nth-child(6n+4){background:#ffc0dc}.deal:nth-child(6n+5){background:#bcdcff}.deal:nth-child(6n){background:#e2c8f5}
+.deal strong{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:20px;line-height:1.02}
+.deal b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:26px}
+.deal .c{color:#6b2d36}.deal s{color:#6b2d36}
+.deal img{background:#fff7e6;border-radius:10px;border:2px solid #4a0f1c}
+/* boodschappenlijst als bonnetje */
+.grp h3{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:22px}
+.it{border-bottom:2px dashed var(--line)}
+.it .p{font-family:'DM Mono',monospace}
+.it input,.tg input,.pan input{accent-color:var(--tom)}
+.bon{background:#fffaf0;color:#2a1a14;--ink:#2a1a14;border-color:#2a1a14;box-shadow:5px 5px 0 #4a0f1c;border-radius:6px;padding-bottom:28px;
+ -webkit-mask:linear-gradient(#000,#000) 0 0/100% calc(100% - 10px) no-repeat,conic-gradient(from 135deg at top,#000 90deg,#0000 0) 0 100%/20px 10px repeat-x;mask:linear-gradient(#000,#000) 0 0/100% calc(100% - 10px) no-repeat,conic-gradient(from 135deg at top,#000 90deg,#0000 0) 0 100%/20px 10px repeat-x}
+.bon .t{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:26px;border-top:2px dashed #2a1a1466}
+.bon .g{color:#2f6a1d}
+.pan label{border:2px solid var(--ink);border-radius:99px;font-family:'DM Mono',monospace;font-size:13px}
+/* formulieren */
+.fl input,.fl select,.fl textarea,.irow input,.irow select,.dsel select,#impUrl,#impText{border:2px solid var(--ink)!important;background:var(--card)!important;border-radius:12px!important}
+.irow [data-irm]{border:2px solid var(--ink);border-radius:99px}
+.imp{background:var(--sky);--ink:#4a0f1c;--soft:#6b2d36;--card:#fff7e6;--bg:#fff7e6;color:#4a0f1c}
+#rform{background:var(--card)}
+.rgrid .sub{font-size:28px}
+.pf{background:var(--card)}
+.pf:nth-child(1){background:#ffc0dc;--ink:#4a0f1c;--soft:#6b2d36;color:#4a0f1c}
+.pf:nth-child(2){background:#ffe596;--ink:#4a0f1c;--soft:#6b2d36;color:#4a0f1c}
+.pf:nth-child(3){background:#bcdcff;--ink:#4a0f1c;--soft:#6b2d36;color:#4a0f1c}
+/* recept */
+.sheet{background:var(--card)}
+.sheet h2{font-size:clamp(30px,5vw,44px)}
+.sheet h3{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:20px}
+.sheet .x{border:2px solid var(--ink);border-radius:99px}
+.modal{background:rgba(42,13,18,.6)}
+/* voet en melding */
+footer{border-top:0;padding-block:0 26px;font-family:'DM Mono',monospace;font-size:13px}
+.toast{background:var(--ink);color:var(--bg);border-radius:99px;font-family:'DM Mono',monospace;font-size:14px}
+.step button{flex:none;width:44px;height:44px;display:grid;place-items:center;padding:0}
+.sr>span{flex:1 1 auto;min-width:0}
+.deal .tag{position:static;align-self:flex-start;margin:0 0 6px;font-size:16px}
+@media(max-width:600px){.save{transform:rotate(-2deg);justify-self:start}.hero h1{max-width:none}.stripes i{height:16px;margin-top:-6px;background-size:16px 8px,100% 8px}}
+</style>
 <script>
 {
 const $=s=>document.querySelector(s);
