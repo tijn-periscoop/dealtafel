@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dealtafel weekmenu</title>
-<meta name="claude:search" content="Een installeerbare weekmenu-app die gerechten samenstelt uit supermarktaanbiedingen. Je kiest een supermarkt, gezin, weekbudget en ontbijt, lunch of avondeten, swipet door de deals, krijgt een weekmenu binnen budget met besparing, wisselt gerechten, opent recepten met hoeveelheden, bewaart en schrijft eigen recepten, importeert recepten van een link en vinkt een boodschappenlijst af. Lijkt op een maaltijdplanner of recepten-app met aanbiedingen, in een retro verpakkingsstijl: kraftpapier, bordeauxrode inkt, gekleurde etiketten en geschulpte strepen.">
+<title>Bonuspot</title>
+<meta name="claude:search" content="Bonuspot is een installeerbare weekmenu-app die gerechten samenstelt uit supermarktaanbiedingen. Je kiest een supermarkt, gezin, weekbudget en ontbijt, lunch of avondeten, swipet door de deals, krijgt een weekmenu binnen budget met besparing, wisselt gerechten, opent recepten met hoeveelheden, bewaart en schrijft eigen recepten, importeert recepten van een link en vinkt een boodschappenlijst af. Lijkt op een maaltijdplanner of recepten-app met aanbiedingen, in een retro verpakkingsstijl: kraftpapier, bordeauxrode inkt, gekleurde etiketten en geschulpte strepen.">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#efe3cc" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#21130f" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Dealtafel">
+<meta name="apple-mobile-web-app-title" content="Bonuspot">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
@@ -62,7 +62,22 @@ button{cursor:pointer}
 <header class="top">
  <div class="stripes" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
  <div class="wrap bar">
-  <div class="logo"><span class="ls">weekmenu uit de bonus</span><span class="lw">Dealtafel</span></div>
+  <a class="logo" href="#menu" aria-label="Bonuspot, naar het weekmenu"><svg class="lm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 124 124" aria-hidden="true"><g transform="translate(0 0) scale(1)" stroke-linejoin="round" stroke-linecap="round">
+ <defs><clipPath id="bodyLogo"><path d="M20 58H100V92Q100 106 86 106H34Q20 106 20 92Z"/></clipPath></defs>
+ <g fill="#4a0f1c" transform="translate(4 4)"><path d="M20 58H100V92Q100 106 86 106H34Q20 106 20 92Z"/><rect x="6" y="64" width="18" height="11" rx="5.5"/><rect x="96" y="64" width="18" height="11" rx="5.5"/><rect x="18" y="47" width="84" height="10" rx="5"/><path d="M26 48Q60 22 94 48Z"/></g>
+ <rect x="6" y="64" width="18" height="11" rx="5.5" fill="#ff5a2a" stroke="#4a0f1c" stroke-width="4"/>
+ <rect x="96" y="64" width="18" height="11" rx="5.5" fill="#ff5a2a" stroke="#4a0f1c" stroke-width="4"/>
+ <path d="M20 58H100V92Q100 106 86 106H34Q20 106 20 92Z" fill="#ff5a2a"/>
+ <g clip-path="url(#bodyLogo)" fill="#ffd23f"><rect x="15" y="68" width="90" height="12"/><circle cx="25" cy="80" r="5"/><circle cx="35" cy="80" r="5"/><circle cx="45" cy="80" r="5"/><circle cx="55" cy="80" r="5"/><circle cx="65" cy="80" r="5"/><circle cx="75" cy="80" r="5"/><circle cx="85" cy="80" r="5"/><circle cx="95" cy="80" r="5"/></g>
+ <path d="M30 88V96" stroke="#fff7e6" stroke-width="4" opacity=".7"/>
+ <path d="M20 58H100V92Q100 106 86 106H34Q20 106 20 92Z" fill="none" stroke="#4a0f1c" stroke-width="4"/>
+ <path d="M26 48Q60 22 94 48Z" fill="#ff93c4" stroke="#4a0f1c" stroke-width="4"/>
+ <rect x="18" y="47" width="84" height="10" rx="5" fill="#ff93c4" stroke="#4a0f1c" stroke-width="4"/>
+ <rect x="49" y="36" width="22" height="6" rx="3" fill="#4a0f1c"/>
+ <circle cx="60" cy="15" r="11" fill="#ffd23f" stroke="#4a0f1c" stroke-width="3.5"/>
+ <path d="M64.5 10.2A6.2 6.2 0 1 0 64.5 19.8M53 13.6H61M53 17H60.2" fill="none" stroke="#4a0f1c" stroke-width="2.6"/>
+ <path d="M45 13l-6-2M75 13l6-2M47 22l-5 1M73 22l5 1" stroke="#4a0f1c" stroke-width="3"/>
+</g></svg><span class="lt"><span class="ls">weekmenu uit de bonus</span><span class="lw">Bonuspot</span></span></a>
   <div class="row" style="align-items:center"><button class="btn pri" id="instBtn" hidden>Installeer app</button><label class="store">Supermarkt <select id="storeSel"></select></label></div>
  </div>
  <div class="wrap hero">
@@ -255,7 +270,7 @@ fieldset{border:0;padding:0;margin:0 0 12px}legend{font-weight:500;margin-bottom
   <div class="rform">
   <div class="pb imp">
    <h3 style="font-size:22px;margin-bottom:6px">Recept van internet</h3>
-   <p class="note" style="margin:0 0 10px">Plak een link naar een recept. Dealtafel haalt het op via een openbare doorgeefdienst, koppelt de ingrediënten aan producten en vult het formulier hieronder in.</p>
+   <p class="note" style="margin:0 0 10px">Plak een link naar een recept. Bonuspot haalt het op via een openbare doorgeefdienst, koppelt de ingrediënten aan producten en vult het formulier hieronder in.</p>
    <form class="dsel" id="impForm"><input id="impUrl" type="url" inputmode="url" placeholder="https://..." aria-label="Link naar recept" style="font-size:16px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:9px 10px;min-height:44px"><button class="btn pri" id="impGo">Ophalen</button></form>
    <p class="bm" id="impMsg" hidden></p>
    <details class="ing" style="margin-top:10px"><summary>Lukt ophalen niet? Plak de tekst</summary>
@@ -264,7 +279,7 @@ fieldset{border:0;padding:0;margin:0 0 12px}legend{font-weight:500;margin-bottom
     <button class="btn" id="impParse" type="button" style="margin-top:6px">Tekst verwerken</button></details>
    <details class="ing" style="margin-top:6px"><summary>Bladwijzerknop voor op de computer</summary>
     <p class="note" style="margin:6px 0">Sleep deze knop naar je bladwijzerbalk. Klik erop als je een recept open hebt, dan opent het meteen hier.</p>
-    <a class="btn" id="bmk" href="#" style="display:inline-block;text-decoration:none">Naar Dealtafel</a></details>
+    <a class="btn" id="bmk" href="#" style="display:inline-block;text-decoration:none">Naar Bonuspot</a></details>
   </div>
   <form class="pb" id="rform" novalidate style="margin-top:16px">
    <h3 id="rfT" style="font-size:22px;margin-bottom:12px">Nieuw recept</h3>
@@ -306,7 +321,7 @@ footer{border-top:1px solid var(--line);padding-block:22px;font-size:14px;color:
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:12px;opacity:0;transition:opacity .2s;pointer-events:none}
 .toast.on{opacity:1}
 </style>
-<footer><div class="stripes flip" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="wrap">Dealtafel is een prototype. Prijzen zijn een indicatie; controleer de actuele prijs in de winkel. Je menu, keuzes en eigen recepten worden alleen in deze browser bewaard.</div></footer>
+<footer><div class="stripes flip" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="wrap">Bonuspot is een prototype. Prijzen zijn een indicatie; controleer de actuele prijs in de winkel. Je menu, keuzes en eigen recepten worden alleen in deze browser bewaard.</div></footer>
 <div class="toast" id="toast" role="status"></div>
 <div class="modal" id="modal" hidden><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="recT"><button class="x" id="mClose" aria-label="Sluiten">×</button><div id="mBody"></div></div></div>
 
@@ -333,7 +348,7 @@ h1,h2,.vh h2,.sub,.pb h3,.pf h3,.bt h3{font-family:Anton,Impact,'Arial Narrow',s
 /* kop */
 .top{background:transparent;color:var(--ink)}
 .bar{padding-block:18px 6px}
-.logo{display:flex;flex-direction:column;gap:0;line-height:1}
+.logo{display:flex;align-items:center;gap:12px;line-height:1;text-decoration:none;color:var(--ink)}.logo .lm{width:clamp(66px,9vw,96px);height:auto;flex:none;padding:5px;border-radius:20px;background-color:light-dark(transparent,#efe3cc)}.lt{display:flex;flex-direction:column}
 .logo .ls{font-family:Yellowtail,cursive;font-size:24px;color:var(--tomd);margin-bottom:-2px;margin-left:4px}
 .logo .lw{font-family:Anton,Impact,sans-serif;font-size:clamp(40px,6vw,64px);text-transform:uppercase;letter-spacing:.01em;color:var(--ink)}
 .store{color:var(--ink);font-size:13px;text-transform:uppercase}
@@ -815,10 +830,10 @@ start();checkImport();
   navigator.serviceWorker.register('sw.js').catch(()=>{});
   }}catch(e){}
  addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;if(!standalone)btn.hidden=false});
- addEventListener('appinstalled',()=>{btn.hidden=true;deferred=null;toast('Dealtafel staat op je beginscherm')});
+ addEventListener('appinstalled',()=>{btn.hidden=true;deferred=null;toast('Bonuspot staat op je beginscherm')});
  if(ios&&!standalone&&!/claude/.test(location.hostname)){btn.hidden=false;btn.textContent='Zet op beginscherm'}
  btn.onclick=async()=>{if(deferred){deferred.prompt();const r=await deferred.userChoice.catch(()=>null);if(r&&r.outcome==='accepted')btn.hidden=true;deferred=null;return}
-  $('#mBody').innerHTML=`<h2 id="recT">Dealtafel als app</h2><ol><li>Open deze pagina in <b>Safari</b>.</li><li>Tik onderaan op de knop <b>Deel</b> (vierkantje met pijl omhoog).</li><li>Kies <b>Zet op beginscherm</b> en tik op <b>Voeg toe</b>.</li></ol><p class="note" style="font-size:14px;margin-top:12px">Op Android: open het menu (drie puntjes) en kies <b>App installeren</b>.</p>`;
+  $('#mBody').innerHTML=`<h2 id="recT">Bonuspot als app</h2><ol><li>Open deze pagina in <b>Safari</b>.</li><li>Tik onderaan op de knop <b>Deel</b> (vierkantje met pijl omhoog).</li><li>Kies <b>Zet op beginscherm</b> en tik op <b>Voeg toe</b>.</li></ol><p class="note" style="font-size:14px;margin-top:12px">Op Android: open het menu (drie puntjes) en kies <b>App installeren</b>.</p>`;
   $('#modal').hidden=false}}
 fetch('data/deals-ah.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&Array.isArray(j.deals)&&j.deals.length){REAL=j;start()}}).catch(()=>{});
 }

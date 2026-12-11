@@ -1,4 +1,4 @@
-# Dealtafel
+# Bonuspot
 
 Weekmenu-website die gerechten maakt van de supermarktaanbiedingen van deze week.
 
