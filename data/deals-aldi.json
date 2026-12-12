@@ -1,6 +1,6 @@
 {
  "store": "Aldi",
- "fetched": "2026-12-11T12:47:02+00:00",
+ "fetched": "2026-12-12T05:43:24+00:00",
  "week": 50,
  "validUntil": "2026-12-13",
  "count": 40,
@@ -16,7 +16,7 @@
    "pct": 55,
    "mechanism": "TOT -54%",
    "until": "2026-12-13",
-   "image": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1216616/nl/product_1216616_main_cms_10_nl_nl_deodorant_original_cw01_2024.png"
+   "image": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1216616/nl/variant_1216616_1_main_cms_5_nl_nl_deodorant_original_cw01_2024.png"
   },
   {
    "id": "91216190",
@@ -29,7 +29,7 @@
    "pct": 50,
    "mechanism": "TOT -50%",
    "until": "2026-12-13",
-   "image": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1224283/nl/product_1224283_main_cms_1_nl_nl_ice_tea_green_cw01_2024.png"
+   "image": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91216190/nl/variant_1216190_1_main_cms_1_nl_nl_ice_tea_green_zero_cw01_2024.png"
   },
   {
    "id": "1210301",
@@ -42,7 +42,7 @@
    "pct": 40,
    "mechanism": "3 VOOR",
    "until": "2026-12-13",
-   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/planet-proof/Planetproof.png"
+   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/country-of-manufacturer/Van_NL_bodem.png"
   },
   {
    "id": "91215851",
@@ -55,7 +55,7 @@
    "pct": 39,
    "mechanism": "TOT -39%",
    "until": "2026-12-13",
-   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK50/Variant_1227463_1_Main_CMS_1_nl_nl_romige_mosterdsoep_CW01_2024.png"
+   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK50/Product_91215851_Main_CMS_1_nl_nl_soep_in_zak_CW01_2024.png"
   },
   {
    "id": "1212079",
@@ -81,7 +81,7 @@
    "pct": 38,
    "mechanism": "-37%",
    "until": "2026-12-13",
-   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/country-of-manufacturer/Van_NL_bodem.png"
+   "image": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1219453/nl/product_1219453_main_cms_5_nl_nl_extra_grote_kruimige_aardappelen_cw01_2024.png"
   },
   {
    "id": "91235549",
@@ -94,7 +94,7 @@
    "pct": 33,
    "mechanism": "OP=OP",
    "until": "2026-12-13",
-   "image": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91235549/nl/variant_1236341_1_main_cms_1_nl_nl_koffiecups_macchiato_cw01_2024.png"
+   "image": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91235549/nl/variant_1236344_1_main_cms_1_nl_nl_koffiecups_cafe_au_lait_cw01_2024.png"
   },
   {
    "id": "91217770",
@@ -120,7 +120,7 @@
    "pct": 30,
    "mechanism": "-30%",
    "until": "2026-12-13",
-   "image": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1207429/nl/product_1207429_main_cms_2_nl_nl_goudse_kaas_jong_belegen_48_stuk_cw01_2024.png"
+   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/piktogram-(aldi-internal)/07-freezer/Koeling.png"
   },
   {
    "id": "1218477",
@@ -146,7 +146,7 @@
    "pct": 27,
    "mechanism": "",
    "until": "2026-12-13",
-   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/country-of-manufacturer/Van_NL_bodem.png"
+   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/planet-proof/Planetproof.png"
   },
   {
    "id": "1202605",
@@ -159,7 +159,7 @@
    "pct": 25,
    "mechanism": "-25%",
    "until": "2026-12-13",
-   "image": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1202605/nl/product_1202605_main_cms_3_nl_nl_appel_kaneelvla_cw01_2024.png"
+   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/planet-proof/Planetproof.png"
   },
   {
    "id": "1212537",
@@ -185,7 +185,7 @@
    "pct": 25,
    "mechanism": "OP=OP",
    "until": "2026-12-13",
-   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/pefc/PEFC.png"
+   "image": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1217937/nl/product_1217937_main_cms_15_nl_nl_premium_2_laags_keukenpapier_cw01_2024.png"
   },
   {
    "id": "1218663",
@@ -211,7 +211,7 @@
    "pct": 25,
    "mechanism": "-24%",
    "until": "2026-12-13",
-   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/country-of-manufacturer/Van_NL_bodem.png"
+   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/piktogram-(aldi-internal)/07-freezer/Koeling.png"
   },
   {
    "id": "91207372",
@@ -237,7 +237,7 @@
    "pct": 25,
    "mechanism": "2 VOOR",
    "until": "2026-12-13",
-   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/piktogram-(aldi-internal)/age/NIX18.png"
+   "image": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1220330/nl/product_1220330_main_cms_12_nl_nl_el_arbol_reserva_viognier_cw01_2024.png"
   },
   {
    "id": "1219634",
@@ -263,7 +263,7 @@
    "pct": 21,
    "mechanism": "-21%",
    "until": "2026-12-13",
-   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/animal-welfare/1_BLK.png"
+   "image": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1243405/nl/product_1243405_main_cms_1_nl_nl_gemarineerde_slavinken_cw01_2024.png"
   },
   {
    "id": "1219606",
@@ -302,7 +302,7 @@
    "pct": 20,
    "mechanism": "-20%",
    "until": "2026-12-13",
-   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/piktogram-(aldi-internal)/bread/old/3_Aren.png"
+   "image": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1221187/nl/product_1221187_main_cms_1_nl_nl_boeren_volkoren_meergranen_cw01_2024.png"
   },
   {
    "id": "1224120",
@@ -315,7 +315,7 @@
    "pct": 19,
    "mechanism": "-19%",
    "until": "2026-12-13",
-   "image": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1224120/nl/product_1224120_main_cms_6_nl_nl_schouderkarbonade_cw01_2024.png"
+   "image": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1224120/nl/variant_1224120_1_main_cms_1_nl_nl_schouderkarbonade_cw01_2024.png"
   },
   {
    "id": "1205151",
@@ -328,7 +328,7 @@
    "pct": 18,
    "mechanism": "-18%",
    "until": "2026-12-13",
-   "image": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1205151/nl/product_1205151_main_cms_3_nl_nl_chorizo_cw01_2024.png"
+   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/piktogram-(aldi-internal)/07-freezer/Koeling.png"
   },
   {
    "id": "1216351",
@@ -341,7 +341,7 @@
    "pct": 18,
    "mechanism": "-18%",
    "until": "2026-12-13",
-   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/piktogram-(aldi-internal)/07-freezer/Koeling.png"
+   "image": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1216351/nl/product_1216351_main_cms_6_nl_nl_oude_kaas_salade_cw01_2024.png"
   },
   {
    "id": "91200454",
@@ -354,7 +354,7 @@
    "pct": 18,
    "mechanism": "TOT -17%",
    "until": "2026-12-13",
-   "image": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91200454/nl/91200454_week50.png"
+   "image": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1200420/nl/variant_1200420_1_main_cms_4_nl_nl_hutspot_of_boerenkool_cw01_2024.png"
   },
   {
    "id": "1203369",
@@ -367,7 +367,7 @@
    "pct": 17,
    "mechanism": "-16%",
    "until": "2026-12-13",
-   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/piktogram-(aldi-internal)/07-freezer/Koeling.png"
+   "image": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1203369/nl/product_1203369_main_cms_11_nl_nl_kogelbiefstuk_cw01_2024.png"
   },
   {
    "id": "1222323",
@@ -380,7 +380,7 @@
    "pct": 17,
    "mechanism": "-17%",
    "until": "2026-12-13",
-   "image": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1222323/nl/product_1222323_main_cms_4_nl_nl_katenspek_cw01_2024.png"
+   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/piktogram-(aldi-internal)/07-freezer/Koeling.png"
   },
   {
    "id": "91200219",
@@ -406,7 +406,7 @@
    "pct": 16,
    "mechanism": "-16%",
    "until": "2026-12-13",
-   "image": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91201517/nl/variant_1224235_1_main_cms_3_nl_nl_6_pack_water_met_smaak_citroen_cw01_2024.png"
+   "image": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1224223/nl/variant_1224223_1_main_cms_3_nl_nl_6_pack_water_met_smaak_zwarte_bes_cw01_2024.png"
   },
   {
    "id": "1219324",
@@ -432,7 +432,7 @@
    "pct": 14,
    "mechanism": "-14%",
    "until": "2026-12-13",
-   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/piktogram-(aldi-internal)/07-freezer/Koeling.png"
+   "image": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1211661/nl/product_1211661_main_cms_4_nl_nl_ossenworst_cw01_2024.png"
   },
   {
    "id": "91229347",
@@ -510,7 +510,7 @@
    "pct": 9,
    "mechanism": "-40 cent",
    "until": "2026-12-13",
-   "image": "https://prd.an-pcm.com/dam/products/pds-asset-migration/91224829/nl/91224829_week50.png"
+   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/awards/Silver_beer_awards.png"
   },
   {
    "id": "1217890",

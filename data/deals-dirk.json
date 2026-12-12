@@ -1,9 +1,9 @@
 {
  "store": "Dirk",
- "fetched": "2026-12-11T12:47:03+00:00",
+ "fetched": "2026-12-12T05:43:26+00:00",
  "week": 50,
  "validUntil": "2026-12-15",
- "count": 93,
+ "count": 92,
  "deals": [
   {
    "id": "01a23646-7225-7353-b9a4-096afeebb4e6",
@@ -1200,19 +1200,6 @@
    "mechanism": "STUNTPRIJS",
    "until": "2026-12-15",
    "image": "https://web-fileserver.dirk.nl/offers/c3a81576-5526-4899-aed0-77927489d270.png"
-  },
-  {
-   "id": "01a23646-7227-7553-b13d-8246b9ca254f",
-   "title": "Verspakket van de maand - Tagliatella pomodoro",
-   "brand": "",
-   "unit": "Per pakket",
-   "category": "Maaltijden, salades & tapas",
-   "price": 4.69,
-   "was": 4.99,
-   "pct": 6,
-   "mechanism": "PER PAKKET",
-   "until": "2026-12-15",
-   "image": null
   }
  ]
 }
