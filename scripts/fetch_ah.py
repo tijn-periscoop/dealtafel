@@ -32,6 +32,24 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "data", "deals-ah.json")
 DUMP = "--dump" in sys.argv
 
+# Alleen producten die je gewoon in de winkel kunt kopen. De webshop-bonus
+# ("x% volume voordeel", "pakketkorting", voordeelpakketten, AH Voordeelshop)
+# bestaat alleen online en wordt overgeslagen.
+ONLINE_ONLY = re.compile(r"volume\s*voordeel|pakketkorting|alleen\s+online|online\s*(?:only|bonus|aanbieding)|webshop|bezorg", re.I)
+ONLINE_CATS = {"ah voordeelshop"}
+
+
+def in_store(p, group=None):
+    g = group or {}
+    for obj in (p, g):
+        for k in ("isOnlineOnly", "onlineOnly", "webshopOnly", "isWebshopOnly"):
+            if obj.get(k) is True:
+                return False
+        pt = str(obj.get("promotionType") or obj.get("segmentType") or "").upper()
+        if pt == "ONLINE":
+            return False
+    return True
+
 
 def request(path, token=None, body=None, params=None):
     url = API + path + ("?" + urllib.parse.urlencode(params) if params else "")
@@ -99,6 +117,8 @@ def normalise(p, group=None):
         now = unit_price(mech, before) or now
     if not before or not now or now >= before:
         return None
+    if not in_store(p, group) or ONLINE_ONLY.search(mech or ""):
+        return None
     images = p.get("images") or (group or {}).get("images") or []
     img = images[0].get("url") if images and isinstance(images[0], dict) else None
     return {
@@ -156,7 +176,7 @@ def main():
         dump("metadata", meta)
     except Exception as e:
         print("Metadata niet beschikbaar:", e)
-    for ptype in ("NATIONAL", "ONLINE"):
+    for ptype in ("NATIONAL",):  # ONLINE = alleen webshop, bewust overgeslagen
         try:
             res = request("/mobile-services/bonuspage/v2/section", token,
                           params={"application": "AHWEBSHOP", "promotionType": ptype, "date": today.isoformat()})
@@ -182,7 +202,8 @@ def main():
     for d in found:
         if d["id"] not in unique or d["pct"] > unique[d["id"]]["pct"]:
             unique[d["id"]] = d
-    deals = sorted(unique.values(), key=lambda d: -d["pct"])
+    deals = sorted((d for d in unique.values() if (d["category"] or "").lower() not in ONLINE_CATS),
+                   key=lambda d: -d["pct"])
     if not deals:
         print("Geen aanbiedingen gevonden; bestaand bestand blijft staan.")
         sys.exit(1)
@@ -194,6 +215,7 @@ def main():
         "week": today.isocalendar()[1],
         "validUntil": valid_until(deals, today) or sunday.isoformat(),
         "count": len(deals),
+        "scope": "winkel",
         "deals": deals,
     }
     os.makedirs(os.path.dirname(OUT), exist_ok=True)

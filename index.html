@@ -15,7 +15,7 @@
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Mono:wght@400;500&family=Rubik:wght@400;500;700;800&family=Yellowtail&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:opsz,wght,SOFT@9..144,500..900,100&family=DM+Mono:wght@400;500&family=Rubik:wght@400;500;700;800&family=Yellowtail&display=swap" rel="stylesheet">
 <style>
 /* VOICE everyday, warm en vlot: een keukenhulp, geen folder
    IDEA een supermarktbonnetje en een gedekte tafel: deals worden borden
@@ -108,14 +108,14 @@ button{cursor:pointer}
 <ellipse cx="80" cy="212" rx="4.5" ry="7" fill="currentColor" stroke="none"/><ellipse cx="96" cy="234" rx="4.5" ry="7" fill="currentColor" stroke="none"/>
 <path d="M134 186Q146 174 158 186M124 262Q140 276 158 266" fill="none" stroke-width="7"/>
 </g></svg><span class="lw">Bonuspot</span></a>
-  <div class="row" style="align-items:center"><button class="btn pri" id="instBtn" hidden>Installeer app</button><label class="store">Supermarkt <select id="storeSel"></select></label></div>
+  <div class="row" style="align-items:center"><a class="gear" href="#instellingen" aria-label="Voorkeuren"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg></a><button class="btn pri" id="instBtn" hidden>Installeer app</button><label class="store">Supermarkt <select id="storeSel"></select></label></div>
  </div>
  <div class="wrap hero">
   <div><h1 id="heroT">Jouw weekmenu uit de deals van deze week</h1><p id="heroP"></p></div>
   <div class="save"><span id="saveL">Je bespaart deze week</span><b id="saveV" class="nw">€0,00</b><span id="saveS"></span></div>
  </div>
  <nav class="wrap tabs" id="tabs">
-  <a href="#menu">Weekmenu</a><a href="#swipe">Swipe deals</a><a href="#deals">Aanbiedingen</a><a href="#lijst">Boodschappen</a><a href="#recepten">Mijn recepten</a><a href="#instellingen">Voorkeuren</a>
+  <a href="#menu" class="t-menu"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="7"/><path d="M12 9v4l2.5 1.5M9 3h6"/></svg><span class="tl">Weekmenu</span><span class="ts">Menu</span></a><a href="#swipe" class="t-swipe"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="11" height="15" rx="3" transform="rotate(-8 10 11)"/><path d="M15 7l3.5 1.2-3 11"/></svg><span class="tl">Swipe deals</span><span class="ts">Swipe</span></a><a href="#deals" class="t-deals"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8L3 12z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg><span class="tl">Aanbiedingen</span><span class="ts">Deals</span></a><a href="#lijst" class="t-lijst"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h2M9 5h11M4 12h2M9 12h11M4 19h2M9 19h11"/></svg><span class="tl">Boodschappen</span><span class="ts">Lijst</span></a><a href="#recepten" class="t-recepten"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h11a2 2 0 0 1 2 2v16l-4-2.5L11 21l-4-2.5L4 20V5a2 2 0 0 1 2-2z"/><path d="M8 8h7M8 12h5"/></svg><span class="tl">Mijn recepten</span><span class="ts">Recepten</span></a><a href="#instellingen" class="t-instellingen"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg><span class="tl">Voorkeuren</span><span class="ts">Voorkeuren</span></a>
  </nav>
 </header>
 
@@ -215,6 +215,7 @@ details.ing ul{margin:6px 0 0;padding-left:18px}
 </style>
 <main class="wrap">
 <section class="view" id="v-menu">
+ <details class="planbox" id="planbox"><summary><span class="pk">Jouw week</span><span class="psum" id="planSum">…</span><span class="pedit">Aanpassen</span></summary>
  <div class="plan">
   <div class="pb budget"><div class="bt"><h3>Weekbudget</h3><b id="budV">€120</b></div><input type="range" id="bud" min="25" max="250" step="5" aria-label="Weekbudget"><div class="meter" id="meter"><i id="budBar"></i></div><p class="bm" id="budMsg"></p></div>
   <div class="pb"><h3>Gezin</h3>
@@ -229,6 +230,7 @@ details.ing ul{margin:6px 0 0;padding-left:18px}
    <div class="sr"><span>Dagen<small>per week</small></span><div class="step"><button data-step="days:-1" aria-label="Minder dagen">−</button><b id="s-days"></b><button data-step="days:1" aria-label="Meer dagen">+</button></div></div>
   </div>
  </div>
+ </details>
  <div class="vh"><h2 id="menuT">Deze week op tafel</h2><div class="row"><button class="btn" id="newMenu">Nieuw menu</button><a class="btn pri" href="#lijst" style="text-decoration:none">Naar boodschappenlijst</a></div></div>
  <div class="days" id="days"></div>
  <p class="note" style="margin-top:16px" id="srcNote">Voorbeeldaanbiedingen en -prijzen ter illustratie; controleer altijd de actuele prijs in de winkel.</p>
@@ -376,7 +378,7 @@ footer{border-top:1px solid var(--line);padding-block:22px;font-size:14px;color:
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:12px;opacity:0;transition:opacity .2s;pointer-events:none}
 .toast.on{opacity:1}
 </style>
-<footer><div class="stripes flip" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="wrap">Bonuspot is een prototype. Prijzen zijn een indicatie; controleer de actuele prijs in de winkel. Je menu, keuzes en eigen recepten worden alleen in deze browser bewaard. <span class="nw">Versie 2026.12.11-7</span></div></footer>
+<footer><div class="stripes flip" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="wrap">Bonuspot is een prototype. Prijzen zijn een indicatie; controleer de actuele prijs in de winkel. Je menu, keuzes en eigen recepten worden alleen in deze browser bewaard. <span class="nw">Versie 2026.12.12-1</span></div></footer>
 <div class="toast" id="toast" role="status"></div>
 <div class="modal" id="modal" hidden><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="recT"><button class="x" id="mClose" aria-label="Sluiten">×</button><div id="mBody"></div></div></div>
 
@@ -527,6 +529,206 @@ footer{border-top:0;padding-block:0 26px;font-family:'DM Mono',monospace;font-si
 body{padding-bottom:calc(110px + env(safe-area-inset-bottom,0px))}.toast{bottom:calc(120px + env(safe-area-inset-bottom,0px))}}
 body{padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px);padding-top:env(safe-area-inset-top,0px)}
 @media(max-width:600px){.save{transform:rotate(-2deg);justify-self:start}.hero h1{max-width:none}.stripes i{height:16px;margin-top:-6px;background-size:16px 8px,100% 8px}}
+</style>
+<style id="markt">
+/* ==========================================================
+   MARKT — eigen laag over "retro"
+   Warm crème, chocoladebruine inkt, kleuren uit eten.
+   Koppen: Fraunces (zachte schreef, zinsletters). UI: Rubik. Labels: DM Mono.
+   Vlak en rond: geen harde schaduwen. Deals als rijen (tegel + naam + "+").
+   Telefoon: vaste tabbalk onderin, instellingen ingeklapt.
+   ========================================================== */
+:root{
+ --bg:light-dark(#fbf3e4,#1a1411);--ink:light-dark(#3a1a0e,#f6ecdc);--soft:light-dark(#80604f,#c8b6a4);
+ --card:light-dark(#fffaf1,#251d18);--line:light-dark(#3a1a0e1f,#f6ecdc24);
+ --brown:#3a1a0e;--cream:#fffaf1;
+ --avo:#b8ef6c;--carrot:#ff9b45;--tomato:#ff5b3a;--pinky:#f8b7e4;--sky:#83d5ff;--mustard:#ffcc40;--forest:#123f25;--lilac:#cdbcff;
+ --tom:#ff5b3a;--tomd:light-dark(#d9401f,#ff8a6e);--leaf:light-dark(#2f7a2a,#b8ef6c);--mus:#ffcc40;--lab:#3a1a0e;
+ --c-ont:#ffcc40;--t-ont:#ffe9a6;--c-lun:#83d5ff;--t-lun:#d6f0ff;--c-din:#ff9b45;--t-din:#ffd9b8;
+ --serif:'Fraunces',Georgia,serif;
+}
+body{background:var(--bg);background-image:none;font-family:Rubik,system-ui,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.ontbijt{--on:#3a1a0e}.lunch{--on:#3a1a0e}.diner{--on:#3a1a0e}
+
+/* koppen in Fraunces, zinsletters */
+h1,h2,.vh h2,.sub,.pb h3,.pf h3,.bt h3,.day .dn,.meal h3,.card h3,.dcat,.grp h3,.sheet h3,.deal strong,.prow .pt b,.rgrid .sub{
+ font-family:var(--serif)!important;font-weight:750;text-transform:none!important;letter-spacing:-.02em;font-variation-settings:"SOFT" 100,"opsz" 96;line-height:1}
+.bt b,.step b,.pp b,.card .pr b,.deal b,.prow .pp2 b,.bon .t,.save b,.tag,.stamp,.sheet .steps li::before,.sheet .tip b{
+ font-family:var(--serif)!important;font-weight:800;font-variation-settings:"SOFT" 100,"opsz" 96;letter-spacing:-.02em}
+
+/* kop */
+.stripes i{height:14px;margin-top:-6px;background-size:14px 7px,100% 7px}
+.bar{padding-block:16px 6px}
+.logo .lw{font-size:clamp(30px,4.6vw,46px)}
+.store{font-family:Rubik,sans-serif;text-transform:none;font-size:14px}.store select{font-family:Rubik,sans-serif;border-radius:99px}
+.gear{display:none;width:44px;height:44px;border-radius:99px;border:2px solid var(--ink);color:var(--ink);place-items:center}
+.gear svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.hero{padding-block:22px 26px;gap:22px}
+.hero h1{font-size:clamp(42px,7.4vw,92px);line-height:.92;letter-spacing:-.035em;max-width:13ch;font-weight:800}
+.hero p{font-family:Rubik,sans-serif;font-size:16px;line-height:1.45;color:var(--soft);max-width:48ch;margin-top:14px}
+.save{background:var(--avo);color:var(--brown);border:0;border-radius:999px;box-shadow:none;transform:rotate(-5deg);padding:16px 30px;justify-self:end;text-align:center}
+.save span{color:var(--brown);font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+.save b{color:var(--brown);font-size:clamp(40px,5vw,58px);display:block;line-height:1;margin:2px 0}
+
+/* tabs */
+.tabs{gap:6px;padding-block:6px 4px}
+.tabs a{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--ink);background:transparent;color:var(--ink);font-family:Rubik,sans-serif;font-weight:500;text-transform:none;letter-spacing:0;font-size:15px;padding:10px 16px;border-radius:99px}
+.tabs a svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tabs a .ts{display:none}
+.tabs a[aria-current=page]{background:var(--ink);color:var(--bg)}
+.tabs a:not([aria-current=page]):hover{background:var(--mustard);color:var(--brown);border-color:var(--ink)}
+
+/* knoppen, chips */
+.btn{border:2px solid var(--ink);border-radius:99px;background:transparent;color:var(--ink);font-family:Rubik,sans-serif;font-weight:500;text-transform:none;letter-spacing:0;font-size:15px;box-shadow:none!important;transform:none!important}
+.btn:hover{background:var(--mustard);color:var(--brown);border-color:var(--ink)}
+.btn.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.pri:hover{background:var(--tomato);color:var(--brown);border-color:var(--tomato)}
+.chip{border:2px solid var(--ink);border-radius:99px;background:transparent;color:var(--ink);font-family:Rubik,sans-serif;font-weight:500;text-transform:none;letter-spacing:0;font-size:14px;padding:7px 14px}
+/* kleurige pill-wolk voor categorieën */
+#cats{gap:8px}
+#cats .chip{border-width:2px}
+#cats .chip:nth-child(6n+1){border-color:#e0532f;color:light-dark(#c2401f,#ff9b7e)}
+#cats .chip:nth-child(6n+2){border-color:#2c7d3a;color:light-dark(#2c7d3a,#b8ef6c)}
+#cats .chip:nth-child(6n+3){border-color:#c47ab0;color:light-dark(#a0478d,#f8b7e4)}
+#cats .chip:nth-child(6n+4){border-color:#d9a400;color:light-dark(#8a6400,#ffcc40)}
+#cats .chip:nth-child(6n+5){border-color:#3a8fc0;color:light-dark(#22719e,#83d5ff)}
+#cats .chip:nth-child(6n){border-color:var(--ink);color:var(--ink)}
+#cats .chip[aria-pressed=true]{color:var(--brown)!important;border-color:transparent!important}
+#cats .chip[aria-pressed=true]:nth-child(6n+1){background:var(--tomato)}
+#cats .chip[aria-pressed=true]:nth-child(6n+2){background:var(--avo)}
+#cats .chip[aria-pressed=true]:nth-child(6n+3){background:var(--pinky)}
+#cats .chip[aria-pressed=true]:nth-child(6n+4){background:var(--mustard)}
+#cats .chip[aria-pressed=true]:nth-child(6n+5){background:var(--sky)}
+#cats .chip[aria-pressed=true]:nth-child(6n){background:var(--ink);color:var(--bg)!important}
+.chip.ontbijt[aria-pressed=true],.chip.lunch[aria-pressed=true],.chip.diner[aria-pressed=true]{color:var(--brown);border-color:transparent}
+
+/* panelen: vlak en rond */
+.pb,.pf,.bon,.day,.empty,.sheet,.card,.deal,.meal,.prow{box-shadow:none!important}
+.pb,.pf,.day,.sheet,.card{border-radius:28px;border:0}
+.empty{border:2px dashed var(--line);border-radius:28px}
+
+/* "Jouw week": ingeklapte instellingen */
+.planbox{margin:0 0 26px;border-radius:28px;background:var(--card);border:2px solid var(--line)}
+.planbox>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 16px 14px 20px}
+.planbox>summary::-webkit-details-marker{display:none}
+.planbox .pk{font-family:var(--serif);font-weight:800;font-size:22px;letter-spacing:-.02em}
+.planbox .psum{flex:1 1 220px;display:flex;flex-wrap:wrap;gap:6px}
+.planbox .psum i{font-style:normal;font-size:13px;padding:5px 11px;border-radius:99px;background:var(--bg);border:1.5px solid var(--line);white-space:nowrap}
+.planbox .psum i.b{background:var(--mustard);color:var(--brown);border-color:transparent;font-weight:500}
+.planbox .pedit{margin-left:auto;font-size:14px;font-weight:500;border-radius:99px;padding:9px 16px;background:var(--ink);color:var(--bg)}
+.planbox[open] .pedit::after{content:" ✕"}
+.planbox[open]>summary{border-bottom:2px solid var(--line)}
+.planbox .plan{margin:0;padding:16px}
+.plan .pb{--ink:#3a1a0e;--soft:#6e4f40;--bg:#fffaf1;--card:#fffaf1;--line:#3a1a0e26;color:#3a1a0e;border:0!important;box-shadow:none!important;border-radius:24px}
+.plan .pb:nth-child(1){background:var(--mustard)}.plan .pb:nth-child(2){background:var(--pinky)}.plan .pb:nth-child(3){background:var(--sky)}.plan .pb:nth-child(4){background:var(--avo)}
+.meter{border:0;background:#fffaf1;height:12px;border-radius:99px}.meter i{background:var(--forest);border-radius:99px}.meter.over i{background:#d3401a}
+input[type=range]{accent-color:#3a1a0e}
+.step button{border:2px solid currentColor;background:transparent}
+.step button:hover{background:#fffaf1}
+
+/* dagen en maaltijden */
+.vh h2{font-size:clamp(34px,4.6vw,56px);letter-spacing:-.03em}
+.day{background:var(--card);padding:16px;gap:12px}
+.day .dn{font-size:26px}
+.isdone{box-shadow:none!important}
+.dt button{border:0;background:var(--c);color:var(--brown);font-family:Rubik,sans-serif;font-weight:500;text-transform:none;font-size:13px;letter-spacing:0}
+.dt button[aria-pressed=false]{background:transparent;border:1.5px dashed var(--line);color:var(--soft)}
+.zin select{border:2px solid var(--line);background:var(--bg);font-family:Rubik,sans-serif;font-size:14px}
+.meal{--ink:#3a1a0e;--soft:#6e4f40;--bg:#fffaf1;--card:#fffaf1;--line:#3a1a0e26;border:0;border-radius:24px;background:var(--t);padding:14px}
+.meal h3{font-size:24px;line-height:1.02}
+.meal.sm h3{font-size:19px}
+.meal.big svg,.meal.sm svg{filter:none;background:#fffaf1b3;border-radius:20px;padding:6px}
+.mt{border:0;background:var(--c);color:var(--brown)!important;font-family:Rubik,sans-serif;font-weight:500;font-size:12px;letter-spacing:0;text-transform:none;padding:4px 12px;transform:rotate(-4deg)}
+.meta span{border:0;background:#fffaf1;font-family:Rubik,sans-serif;font-size:12px;padding:3px 10px}
+.pp{border-top:1.5px dashed #3a1a0e33}
+.pp b{font-size:26px}
+.pp i{color:#2f6a1d;font-family:Rubik,sans-serif;font-weight:500}
+.acts .btn{font-size:14px}
+.fav[aria-pressed=true]{background:var(--tomato);color:var(--brown);border-color:var(--tomato)}
+
+/* swipe */
+.card{border-radius:32px;background:var(--mustard);color:var(--brown);--ink:#3a1a0e;--soft:#6e4f40}
+.card.back{background:var(--pinky)}
+.card h3{font-size:30px}
+.tag{background:var(--brown);color:var(--cream);border-radius:99px;transform:rotate(-5deg);padding:4px 13px}
+.stamp{border-radius:99px}
+.rcard{--ink:#3a1a0e;color:#3a1a0e}
+.prow{border:2px solid var(--line);border-radius:22px;background:var(--card)}
+.prow:hover{background:var(--mustard);color:var(--brown)}
+
+/* deals: kaarten met gekleurde tegel */
+.dcat{font-size:30px;border-bottom:0;margin:26px 0 4px}
+.dcat small{font-family:'DM Mono',monospace;font-size:13px;color:var(--soft);font-weight:400;margin-left:6px;vertical-align:middle}
+.dgrid{gap:12px}
+.deal{--tile:var(--sky);background:var(--card);color:var(--ink);--soft:var(--soft);border:2px solid var(--line);border-radius:24px;padding:10px 10px 12px;gap:5px}
+.deal:nth-child(6n+1){--tile:var(--avo)}.deal:nth-child(6n+2){--tile:var(--carrot)}.deal:nth-child(6n+3){--tile:var(--pinky)}.deal:nth-child(6n+4){--tile:var(--sky)}.deal:nth-child(6n+5){--tile:var(--mustard)}.deal:nth-child(6n){--tile:var(--lilac)}
+.deal:nth-child(n){background:var(--card)}
+.deal img{background:var(--tile)!important;border:0!important;border-radius:18px!important;padding:10px;height:132px!important;object-fit:contain;mix-blend-mode:normal}
+.deal>svg{background:var(--tile);border-radius:18px;padding:6px;height:132px!important}
+.deal .tag{position:static;align-self:flex-start;font-size:15px;margin:2px 0 4px}
+.deal .brand{background:transparent;color:var(--soft);padding:0;font-size:11px}
+.deal strong{font-size:19px;line-height:1.08}
+.deal b{font-size:26px}
+.deal .c,.deal s{color:var(--soft)}
+.dadd{margin-top:auto;border-radius:14px!important;background:var(--brown)!important;color:var(--cream)!important;border:0!important;font-weight:500}
+.dadd.on{background:var(--avo)!important;color:var(--brown)!important}
+
+/* boodschappenlijst */
+.grp h3{font-size:26px}
+.it{border-bottom:1.5px dashed var(--line)}
+.bon{border:0;border-radius:6px;background:light-dark(#fffaf1,#2a221d);color:var(--ink);--ink:light-dark(#3a1a0e,#f6ecdc)}
+.find{border:2px solid var(--line);font-family:Rubik,sans-serif}
+.find:hover{background:var(--mustard);color:var(--brown);border-color:transparent}
+
+/* recepten, voorkeuren, formulieren */
+.imp{background:var(--sky)}
+.pf:nth-child(1){background:var(--pinky)}.pf:nth-child(2){background:var(--mustard)}.pf:nth-child(3){background:var(--sky)}
+.fl input,.fl select,.fl textarea,.irow input,.irow select,.dsel select,#impUrl,#impText,#haveT{border:2px solid var(--line)!important;background:var(--bg)!important;border-radius:16px!important;color:var(--ink)!important}
+.plan #haveT{background:#fffaf1!important;border-color:#3a1a0e26!important;color:#3a1a0e!important}
+.sheet{background:var(--bg)}
+.sheet h2{font-family:var(--serif);font-weight:800;letter-spacing:-.03em;text-transform:none}
+.sheet .tip{border:0;background:var(--mustard);border-radius:20px}
+.sheet .steps li::before{background:var(--avo);border:0;color:var(--brown)}
+.toast{background:var(--ink);color:var(--bg)}
+
+/* telefoon */
+@media(max-width:760px){
+ .gear{display:grid}
+ .hero{grid-template-columns:1fr}
+ .save{justify-self:start;transform:rotate(-4deg);padding:12px 24px}
+ .save b{font-size:42px}
+ .tabs{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:8;max-width:none;display:grid!important;grid-template-columns:repeat(5,1fr);gap:2px;padding:6px;background:var(--ink);border-radius:26px;border:0;box-shadow:0 10px 30px #0000003a!important;overflow:visible}
+ .tabs a{flex-direction:column;justify-content:center;gap:3px;border:0;border-radius:20px;color:light-dark(#fbf3e4cc,#3a1a0ecc);background:transparent;padding:8px 2px;min-height:56px;font-size:11px}
+ .tabs a .tl{display:none}.tabs a .ts{display:block}
+ .tabs a svg{width:22px;height:22px}
+ .tabs a[aria-current=page]{background:var(--avo);color:var(--brown)}
+ .tabs a:not([aria-current=page]):hover{background:transparent;color:var(--bg)}
+ .tabs .t-instellingen{display:none}
+ body{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
+ .toast{bottom:calc(100px + env(safe-area-inset-bottom,0px))}
+ footer{padding-bottom:20px}
+ .vh{align-items:flex-start}
+ .vh h2{font-size:38px}
+ .planbox>summary{padding:12px 12px 12px 16px}
+ .planbox .psum{order:3;flex-basis:100%}
+ .planbox .plan{padding:10px;gap:10px}
+ /* deals als rijen (NAKO) */
+ .dgrid{grid-template-columns:1fr!important;gap:8px}
+ .deal{display:grid;grid-template-columns:74px minmax(0,1fr) 52px;grid-auto-rows:auto;column-gap:12px;row-gap:1px;align-items:center;padding:8px;border-radius:22px}
+ .deal>img,.deal>svg{grid-column:1;grid-row:1/span 6;width:74px!important;height:74px!important;padding:6px;border-radius:16px!important;align-self:center}
+ .deal>.tag{grid-column:2;justify-self:start;font-size:12px;padding:2px 9px;margin:0;transform:rotate(-3deg)}
+ .deal>.brand,.deal>strong,.deal>.c,.deal>div{grid-column:2}
+ .deal>strong{font-size:16px}
+ .deal>div b{font-size:19px}
+ .deal .c{font-size:11px}
+ .deal>.dadd{grid-column:3;grid-row:1/span 6;width:52px;height:52px;min-height:0;padding:0;font-size:0!important;border-radius:16px!important;align-self:center}
+ .deal>.dadd::before{content:"+";font-size:28px;line-height:1;font-weight:400}
+ .deal>.dadd.on::before{content:"✓";font-size:22px}
+}
+@media (display-mode: standalone) and (max-width:700px){
+ .tabs{bottom:calc(10px + env(safe-area-inset-bottom,0px));padding:6px;border-top:0}
+ .tabs a{padding:8px 2px;min-height:56px;font-size:11px}
+}
 </style>
 <script>
 {
@@ -1178,9 +1380,26 @@ start();checkImport();
   $('#mBody').innerHTML=`<h2 id="recT">Bonuspot als app</h2><ol><li>Open deze pagina in <b>Safari</b>.</li><li>Tik onderaan op de knop <b>Deel</b> (vierkantje met pijl omhoog).</li><li>Kies <b>Zet op beginscherm</b> en tik op <b>Voeg toe</b>.</li></ol><p class="note" style="font-size:14px;margin-top:12px">Op Android: open het menu (drie puntjes) en kies <b>App installeren</b>.</p>`;
   $('#modal').hidden=false}}
 {const t0=performance.now(),sp=document.getElementById('splash');const hide=()=>{if(!sp||sp.classList.contains('done'))return;setTimeout(()=>{sp.classList.add('done');setTimeout(()=>sp.remove(),600)},Math.max(0,2050-(performance.now()-t0)))};window.__hideSplash=hide;setTimeout(hide,4000)}
-Promise.all(SLUG.map(sl=>fetch(`data/deals-${sl}.json`,{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&Array.isArray(j.deals)&&j.deals.length)REALS[sl]=j}).catch(()=>{}))).then(()=>{
+Promise.all(SLUG.map(sl=>fetch(`data/deals-${sl}.json`,{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&Array.isArray(j.deals)){const off=/volume\s*voordeel|pakketkorting|alleen\s+online|online\s*(?:only|bonus|aanbieding)|webshop|bezorg/i;j.deals=j.deals.filter(d=>!off.test(d.mechanism||'')&&!/voordeelshop/i.test(d.category||''));j.count=j.deals.length}if(j&&Array.isArray(j.deals)&&j.deals.length)REALS[sl]=j}).catch(()=>{}))).then(()=>{
  $('#storeSel').innerHTML=STORES.map((s,i)=>`<option value="${i}">${s}${REALS[SLUG[i]]?'':' (voorbeeld)'}</option>`).join('');$('#storeSel').value=st.store;start();window.__hideSplash&&window.__hideSplash()});
 }
+</script>
+<script>
+// Samenvatting van de ingeklapte instellingen ("Jouw week")
+(function(){
+ const q=s=>document.querySelector(s),sum=q('#planSum');if(!sum)return;
+ const n=id=>+((q(id)||{}).textContent||0);
+ function upd(){
+  const a=n('#s-adults'),k=n('#s-kids'),t=n('#s-toddlers'),d=n('#s-days');
+  const meals=[...document.querySelectorAll('#mealChips [aria-pressed=true]')].map(b=>b.textContent.trim().toLowerCase());
+  const have=document.querySelectorAll('#haveChips .chip').length;
+  const parts=[`${a} volw.`];if(k)parts.push(`${k} kind${k>1?'eren':''}`);if(t)parts.push(`${t} kleintje${t>1?'s':''}`);
+  parts.push(`${d} dagen`);if(meals.length)parts.push(meals.join(' · '));if(have)parts.push(`${have} in huis`);
+  const bud=(q('#budV')||{}).textContent||'';
+  sum.innerHTML=parts.map(x=>`<i>${x}</i>`).join('')+(bud?`<i class="b">budget ${bud}</i>`:'');
+ }
+ upd();new MutationObserver(upd).observe(q('#v-menu .plan'),{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['aria-pressed']});
+})();
 </script>
 </body>
 </html>
