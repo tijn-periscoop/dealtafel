@@ -1,9 +1,9 @@
 {
  "store": "Dirk",
- "fetched": "2026-12-13T06:15:24+00:00",
- "week": 50,
+ "fetched": "2026-12-14T06:00:43+00:00",
+ "week": 51,
  "validUntil": "2026-12-15",
- "count": 92,
+ "count": 101,
  "deals": [
   {
    "id": "01a23646-7225-7353-b9a4-096afeebb4e6",
@@ -136,6 +136,19 @@
    "image": "https://web-fileserver.dirk.nl/offers/832b2c54-c6ff-4b90-a471-fa3569b96be8.png"
   },
   {
+   "id": "01a23646-7221-73d6-b605-c1f847c0b8be",
+   "title": "Optimel drinkyoghurt",
+   "brand": "Optimel",
+   "unit": "Pak 1 liter.",
+   "category": "Zuivel & kaas",
+   "price": 0.89,
+   "was": 2.09,
+   "pct": 57,
+   "mechanism": "EXTREEM GOEDKOOP",
+   "until": "2026-12-15",
+   "image": "https://web-fileserver.dirk.nl/offers/e2c08f92-4958-460b-9569-3fd6179bed53.png"
+  },
+  {
    "id": "01a23646-7224-7204-bd91-89135a41b199",
    "title": "Ben & Jerry's of Hertog ijs",
    "brand": "Ben & Jerry's",
@@ -188,19 +201,6 @@
    "image": "https://web-fileserver.dirk.nl/offers/7ee2a095-7ff2-4401-aa0c-3e5c76d80c4d.png"
   },
   {
-   "id": "01a23646-7221-73d6-b605-c1f847c0b8be",
-   "title": "Optimel drinkyoghurt",
-   "brand": "Optimel",
-   "unit": "Pak 1 liter.",
-   "category": "Zuivel & kaas",
-   "price": 0.89,
-   "was": 1.95,
-   "pct": 54,
-   "mechanism": "EXTREEM GOEDKOOP",
-   "until": "2026-12-15",
-   "image": "https://web-fileserver.dirk.nl/offers/e2c08f92-4958-460b-9569-3fd6179bed53.png"
-  },
-  {
    "id": "01a23646-7224-7bc9-bc1a-87dac2fbe02e",
    "title": "Mora Classics",
    "brand": "Mora",
@@ -212,6 +212,19 @@
    "mechanism": "STUNTPRIJS",
    "until": "2026-12-15",
    "image": "https://web-fileserver.dirk.nl/offers/819f7310-ac58-46e3-b4ce-17e420f18847.png"
+  },
+  {
+   "id": "01a23646-7225-728e-af99-3192a5d7d0d8",
+   "title": "Taksi",
+   "brand": "Taksi",
+   "unit": "Pak 1.5 liter.",
+   "category": "Dranken, sap, koffie & thee",
+   "price": 0.99,
+   "was": 2.09,
+   "pct": 53,
+   "mechanism": "STUNTPRIJS",
+   "until": "2026-12-15",
+   "image": "https://web-fileserver.dirk.nl/offers/615b5174-169e-4429-86a4-9a2311b96a6a.png"
   },
   {
    "id": "01a23646-7224-751b-a608-ebfd58d3d969",
@@ -290,19 +303,6 @@
    "mechanism": "STUNTPRIJS",
    "until": "2026-12-15",
    "image": "https://web-fileserver.dirk.nl/offers/64730939-7afb-46de-8512-12be3dfe4f1f.png"
-  },
-  {
-   "id": "01a23646-7225-728e-af99-3192a5d7d0d8",
-   "title": "Taksi",
-   "brand": "Taksi",
-   "unit": "Pak 1.5 liter.",
-   "category": "Dranken, sap, koffie & thee",
-   "price": 0.99,
-   "was": 1.89,
-   "pct": 48,
-   "mechanism": "STUNTPRIJS",
-   "until": "2026-12-15",
-   "image": "https://web-fileserver.dirk.nl/offers/615b5174-169e-4429-86a4-9a2311b96a6a.png"
   },
   {
    "id": "01a23646-7224-701d-ab1b-7bfc1197c8be",
@@ -487,6 +487,19 @@
    "image": "https://web-fileserver.dirk.nl/offers/301e0655-cdef-4b98-ac51-4db0939fbbf1.png"
   },
   {
+   "id": "01a23646-7225-748a-9e63-dfafd03262ee",
+   "title": "Gedroogde vijgen",
+   "brand": "",
+   "unit": "Schaal 250 gram.",
+   "category": "Aardappelen, groente & fruit",
+   "price": 0.99,
+   "was": 1.69,
+   "pct": 41,
+   "mechanism": "",
+   "until": "2026-12-15",
+   "image": "https://web-fileserver.dirk.nl/offers/bed88052-90e3-4c80-a889-a939a351b819.png"
+  },
+  {
    "id": "01a23646-7225-7915-9bfc-bf136f19d0fa",
    "title": "1 de Beste Flinterdunne vleeswaren",
    "brand": "1 de Beste",
@@ -498,19 +511,6 @@
    "mechanism": "",
    "until": "2026-12-15",
    "image": "https://web-fileserver.dirk.nl/offers/64aa3712-e14a-4833-a46c-73187f46ecba.png"
-  },
-  {
-   "id": "01a23646-7227-74b6-8153-90d99e3e9ed3",
-   "title": "Bits & Bites Tapas",
-   "brand": "Bits & Bites",
-   "unit": "Kuip 110 - 150 gram.",
-   "category": "Maaltijden, salades & tapas",
-   "price": 0.99,
-   "was": 1.69,
-   "pct": 41,
-   "mechanism": "",
-   "until": "2026-12-13",
-   "image": "https://web-fileserver.dirk.nl/offers/693ee40f-8b32-45f6-889b-99dcf74117ce.png"
   },
   {
    "id": "01a23646-7224-751b-bcbd-cea113e8ba3c",
@@ -656,6 +656,19 @@
    "image": "https://web-fileserver.dirk.nl/offers/49549891-8a46-46cd-8b36-3ae08f979706.png"
   },
   {
+   "id": "01a23646-7225-78fa-9c11-081f6cd0bf85",
+   "title": "1 de Beste Hollandse vatverse zuurkool",
+   "brand": "1 de Beste",
+   "unit": "Per schaal.",
+   "category": "Aardappelen, groente & fruit",
+   "price": 0.99,
+   "was": 1.49,
+   "pct": 34,
+   "mechanism": "500 GRAM",
+   "until": "2026-12-15",
+   "image": "https://web-fileserver.dirk.nl/offers/626a1d54-de57-4970-8a1d-dedd13b20b22.png"
+  },
+  {
    "id": "01a23646-7225-7411-b8f2-8ee4cc3062b6",
    "title": "Savio aioli",
    "brand": "",
@@ -682,19 +695,6 @@
    "image": "https://web-fileserver.dirk.nl/offers/c7861dcb-fb24-477b-a58c-3e01fc66ca25.png"
   },
   {
-   "id": "01a23646-7224-75a9-ab1a-dc66ed27e428",
-   "title": "Daily Chef bapao",
-   "brand": "Daily Chef",
-   "unit": "Per stuk 115 gram.",
-   "category": "Maaltijden, salades & tapas",
-   "price": 0.69,
-   "was": 1.05,
-   "pct": 34,
-   "mechanism": "",
-   "until": "2026-12-15",
-   "image": "https://web-fileserver.dirk.nl/offers/19145237-426d-41c3-8b13-23d866034343.png"
-  },
-  {
    "id": "01a23646-7224-7c57-ac6f-b30774fc30df",
    "title": "Katja snoep",
    "brand": "Katja",
@@ -706,6 +706,19 @@
    "mechanism": "",
    "until": "2026-12-15",
    "image": "https://web-fileserver.dirk.nl/offers/4cadf3c0-d64b-41a4-9fd3-c32b1cc0e793.png"
+  },
+  {
+   "id": "01a23646-7226-73af-9f03-4ef1979b6f5a",
+   "title": "Eetrijpe avocado's of  mango's",
+   "brand": "Eat Me",
+   "unit": "Schaal 2 stuks.",
+   "category": "Aardappelen, groente & fruit",
+   "price": 1.99,
+   "was": 2.99,
+   "pct": 33,
+   "mechanism": "",
+   "until": "2026-12-15",
+   "image": "https://web-fileserver.dirk.nl/offers/1bdb92cd-30c9-4c8d-b10e-ed5f57e6c540.png"
   },
   {
    "id": "01a23646-7226-7a97-bc93-371432c9462e",
@@ -734,17 +747,17 @@
    "image": "https://web-fileserver.dirk.nl/offers/21956d05-5120-4d4b-a0ec-22ae098ea666.png"
   },
   {
-   "id": "01a23646-7227-7c58-ba50-0049d2f27223",
-   "title": "Bits & Bites Kaasblokjes",
-   "brand": "Bits & Bites",
-   "unit": "Kuip 100 - 130 gram.",
-   "category": "Maaltijden, salades & tapas",
-   "price": 1.59,
-   "was": 2.35,
-   "pct": 32,
-   "mechanism": "",
-   "until": "2026-12-13",
-   "image": "https://web-fileserver.dirk.nl/offers/596e33de-c8e2-47c3-bae6-9eb5494b8469.png"
+   "id": "01a23646-7226-702c-975b-027a44cee85a",
+   "title": "Zoete puntpaprika's",
+   "brand": "",
+   "unit": "Per zak.",
+   "category": "Aardappelen, groente & fruit",
+   "price": 1.99,
+   "was": 2.89,
+   "pct": 31,
+   "mechanism": "500 GRAM",
+   "until": "2026-12-15",
+   "image": "https://web-fileserver.dirk.nl/offers/afbc0b25-0175-4cb9-812c-5980da88dc53.png"
   },
   {
    "id": "01a23646-7224-7c52-ad98-7e8835755046",
@@ -784,6 +797,19 @@
    "mechanism": "",
    "until": "2026-12-15",
    "image": "https://web-fileserver.dirk.nl/offers/4249c9e7-d049-4826-918b-280f5288789b.png"
+  },
+  {
+   "id": "01a23646-7224-75a9-ab1a-dc66ed27e428",
+   "title": "Daily Chef bapao",
+   "brand": "Daily Chef",
+   "unit": "Per stuk 115 gram.",
+   "category": "Maaltijden, salades & tapas",
+   "price": 0.69,
+   "was": 0.99,
+   "pct": 30,
+   "mechanism": "",
+   "until": "2026-12-15",
+   "image": "https://web-fileserver.dirk.nl/offers/19145237-426d-41c3-8b13-23d866034343.png"
   },
   {
    "id": "01a23646-7226-7341-bb79-21274180e92a",
@@ -836,19 +862,6 @@
    "mechanism": "STUNTPRIJS",
    "until": "2026-12-15",
    "image": "https://web-fileserver.dirk.nl/offers/2b55818a-ad74-433f-87ca-d9472f59392c.png"
-  },
-  {
-   "id": "01a23646-7227-7683-8334-3bb9836fb371",
-   "title": "Hele dorade of zeebaars",
-   "brand": "",
-   "unit": "Per stuk.",
-   "category": "Vlees & vis",
-   "price": 4.99,
-   "was": 6.95,
-   "pct": 28,
-   "mechanism": "STUNTPRIJS",
-   "until": "2026-12-13",
-   "image": "https://web-fileserver.dirk.nl/offers/48de96a4-c7f6-41c3-b2e9-1ecf3c096967.png"
   },
   {
    "id": "01a23646-7226-7c8b-a715-0c08128b2403",
@@ -927,6 +940,19 @@
    "mechanism": "STUNTPRIJS",
    "until": "2026-12-15",
    "image": "https://web-fileserver.dirk.nl/offers/75afcc83-1130-4643-9ef1-4e0ad2ba3ea4.png"
+  },
+  {
+   "id": "01a23646-7227-7fcd-819a-0e6609d84bc9",
+   "title": "Sukkari dadels",
+   "brand": "Sukkari",
+   "unit": "Per schaal.",
+   "category": "Aardappelen, groente & fruit",
+   "price": 2.99,
+   "was": 3.99,
+   "pct": 25,
+   "mechanism": "500 GRAM",
+   "until": "2026-12-15",
+   "image": null
   },
   {
    "id": "01a23646-7225-76c6-93a1-755c6233f826",
@@ -1059,6 +1085,19 @@
    "image": "https://web-fileserver.dirk.nl/offers/46a1a1eb-e67d-40f5-9790-07e748e6629b.png"
   },
   {
+   "id": "01a23646-7225-7ee6-a4e2-1c35642df97b",
+   "title": "Komkommer",
+   "brand": "",
+   "unit": "Per stuk.",
+   "category": "Aardappelen, groente & fruit",
+   "price": 0.59,
+   "was": 0.75,
+   "pct": 21,
+   "mechanism": "STUNTPRIJS",
+   "until": "2026-12-15",
+   "image": "https://web-fileserver.dirk.nl/offers/87564113-4c53-422c-be6a-ece97e0a9aa3.png"
+  },
+  {
    "id": "01a23646-7227-7230-93a7-b5790e2b925e",
    "title": "1 de Beste Watermeloen part",
    "brand": "1 de Beste",
@@ -1085,6 +1124,19 @@
    "image": "https://web-fileserver.dirk.nl/offers/9d937b93-54a9-4820-aea5-b75fd0af4f5e.png"
   },
   {
+   "id": "01a23646-7227-7358-8dd4-b6aca12fb7e7",
+   "title": "Gele meloen",
+   "brand": "",
+   "unit": "Per stuk",
+   "category": "Aardappelen, groente & fruit",
+   "price": 2.49,
+   "was": 2.99,
+   "pct": 17,
+   "mechanism": "PER STUK",
+   "until": "2026-12-15",
+   "image": null
+  },
+  {
    "id": "01a23646-7226-75d5-b34a-c604bbb83814",
    "title": "Queens zalmfilet met huid",
    "brand": "Queens",
@@ -1098,17 +1150,17 @@
    "image": "https://web-fileserver.dirk.nl/offers/27b80577-4d3f-494b-afad-7f214fce61a9.png"
   },
   {
-   "id": "01a23646-7227-7eca-8894-0d3398ef961d",
-   "title": "1 de Beste Polderkiprollade",
-   "brand": "1 de Beste",
-   "unit": "Pak 100 gram.",
-   "category": "Vlees & vis",
-   "price": 1.99,
-   "was": 2.29,
+   "id": "01a23646-7225-7234-bb46-c90ababf0780",
+   "title": "Aubergine",
+   "brand": "",
+   "unit": "Per stuk",
+   "category": "Aardappelen, groente & fruit",
+   "price": 0.69,
+   "was": 0.79,
    "pct": 13,
    "mechanism": "",
-   "until": "2026-12-13",
-   "image": "https://web-fileserver.dirk.nl/offers/5e9f43e7-aa9f-4740-8f4c-91977638c068.png"
+   "until": "2026-12-15",
+   "image": "https://web-fileserver.dirk.nl/offers/9c103c6c-380a-4eb8-87f2-4100148bf778.png"
   },
   {
    "id": "01a23646-7226-746b-a701-366aa9308db7",
@@ -1137,6 +1189,19 @@
    "image": "https://web-fileserver.dirk.nl/offers/8abb5ccb-db1d-408f-b8fa-cb46bf3fa9d1.png"
   },
   {
+   "id": "01a23646-7227-7fc1-9226-f8a543633aab",
+   "title": "Hollandse spitskool",
+   "brand": "1 de Beste",
+   "unit": "Per stuk",
+   "category": "Aardappelen, groente & fruit",
+   "price": 1.49,
+   "was": 1.69,
+   "pct": 12,
+   "mechanism": "PER STUK",
+   "until": "2026-12-15",
+   "image": null
+  },
+  {
    "id": "01a23646-7226-7daf-beae-7ee709e54404",
    "title": "Aviko Supercrunch",
    "brand": "Aviko",
@@ -1161,6 +1226,45 @@
    "mechanism": "",
    "until": "2026-12-15",
    "image": "https://web-fileserver.dirk.nl/offers/d98edda4-7953-40fb-8ddb-ad79e3856014.png"
+  },
+  {
+   "id": "01a23646-7227-7946-8fa3-001b99395e10",
+   "title": "Biologische taugé",
+   "brand": "",
+   "unit": "Zak 100 gram.",
+   "category": "Aardappelen, groente & fruit",
+   "price": 0.89,
+   "was": 0.99,
+   "pct": 10,
+   "mechanism": "",
+   "until": "2026-12-15",
+   "image": null
+  },
+  {
+   "id": "01a23646-7225-7e1d-914d-55ffd2fbbb3b",
+   "title": "1 de Beste Hollandse aardappelen",
+   "brand": "1 de Beste",
+   "unit": "Zak 1 kilo.",
+   "category": "Aardappelen, groente & fruit",
+   "price": 0.99,
+   "was": 1.09,
+   "pct": 9,
+   "mechanism": "",
+   "until": "2026-12-15",
+   "image": "https://web-fileserver.dirk.nl/offers/2ccecfc7-ad20-4dd6-8fed-94ec98ad2c42.png"
+  },
+  {
+   "id": "01a23646-7226-7072-8f07-1387a38afb4f",
+   "title": "Zespri Sungold kiwi's",
+   "brand": "Zespri",
+   "unit": "Per bak.",
+   "category": "Aardappelen, groente & fruit",
+   "price": 4.99,
+   "was": 5.49,
+   "pct": 9,
+   "mechanism": "750 GRAM",
+   "until": "2026-12-15",
+   "image": "https://web-fileserver.dirk.nl/offers/57164374-a450-4bce-89eb-948aa2d41c28.png"
   },
   {
    "id": "01a23646-7227-7695-b7e1-798d02f5bbcc",
@@ -1200,6 +1304,19 @@
    "mechanism": "STUNTPRIJS",
    "until": "2026-12-15",
    "image": "https://web-fileserver.dirk.nl/offers/c3a81576-5526-4899-aed0-77927489d270.png"
+  },
+  {
+   "id": "01a23646-7227-7a4f-a27a-863e2cda2eed",
+   "title": "Snijbonen",
+   "brand": "",
+   "unit": "Zak 400 gram.",
+   "category": "Aardappelen, groente & fruit",
+   "price": 1.89,
+   "was": 1.99,
+   "pct": 5,
+   "mechanism": "",
+   "until": "2026-12-15",
+   "image": null
   }
  ]
 }
