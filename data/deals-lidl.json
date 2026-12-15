@@ -1,6 +1,6 @@
 {
  "store": "Lidl",
- "fetched": "2026-12-14T06:00:41+00:00",
+ "fetched": "2026-12-15T05:55:52+00:00",
  "week": 51,
  "validUntil": "2026-12-20",
  "count": 25,
@@ -85,8 +85,8 @@
   },
   {
    "id": "11214278",
-   "title": "Primadonna Olijfolie classico",
-   "brand": "Primadonna",
+   "title": "PRIMADONNA Olijfolie classico",
+   "brand": "PRIMADONNA",
    "unit": "1 l",
    "category": "Food",
    "price": 5.49,
@@ -111,8 +111,8 @@
   },
   {
    "id": "11121337",
-   "title": "Allini IT Prosecco DOC Frizzante",
-   "brand": "Allini",
+   "title": "ALINI IT Prosecco DOC Frizzante",
+   "brand": "ALINI",
    "unit": "750 ml",
    "category": "Food",
    "price": 3.37,
@@ -124,7 +124,7 @@
   },
   {
    "id": "11372028",
-   "title": "- AT Grüner Veltliner niederösterreic",
+   "title": "AT Grüner Veltliner niederösterreic",
    "brand": "",
    "unit": "750 ml",
    "category": "Food",
@@ -137,7 +137,7 @@
   },
   {
    "id": "11353749",
-   "title": "- Scharrelkipfiletblokjes",
+   "title": "Scharrelkipfiletblokjes",
    "brand": "",
    "unit": "700 g",
    "category": "Food",
@@ -150,8 +150,8 @@
   },
   {
    "id": "11560003",
-   "title": "Vemondo Plantaardige krokante kipburger",
-   "brand": "Vemondo",
+   "title": "VEMONDO Plantaardige krokante kipburger",
+   "brand": "VEMONDO",
    "unit": "200 g",
    "category": "Food",
    "price": 1.49,
@@ -163,8 +163,8 @@
   },
   {
    "id": "11214121",
-   "title": "chef select & you Roomboterbladerdeeg",
-   "brand": "chef select & you",
+   "title": "BELBAKE Roomboterbladerdeeg",
+   "brand": "BELBAKE",
    "unit": "450 g",
    "category": "Food",
    "price": 2.19,
@@ -177,7 +177,7 @@
   {
    "id": "11317739",
    "title": "Fijngesneden andijvie",
-   "brand": "chef select & you",
+   "brand": "CHEF SELECT & YOU",
    "unit": "250 g",
    "category": "Food",
    "price": 0.97,
@@ -215,8 +215,8 @@
   },
   {
    "id": "11562268",
-   "title": "Zwagerman Kipfilet naturel",
-   "brand": "Zwagerman",
+   "title": "ZWAGERMAN Kipfilet naturel",
+   "brand": "ZWAGERMAN",
    "unit": "150 g",
    "category": "Food",
    "price": 1.99,
@@ -228,7 +228,7 @@
   },
   {
    "id": "11309676",
-   "title": "- Kabeljauwfilet",
+   "title": "Kabeljauwfilet",
    "brand": "",
    "unit": "250 g",
    "category": "Food",
@@ -280,7 +280,7 @@
   },
   {
    "id": "11322235",
-   "title": "- Kogelbiefstuk",
+   "title": "Kogelbiefstuk",
    "brand": "",
    "unit": "350 g",
    "category": "Food",
@@ -293,8 +293,8 @@
   },
   {
    "id": "11360114",
-   "title": "Milbona Goudse stuk jong",
-   "brand": "Milbona",
+   "title": "MILBONA Goudse stuk jong",
+   "brand": "MILBONA",
    "unit": "450 g",
    "category": "Food",
    "price": 3.29,
@@ -306,7 +306,7 @@
   },
   {
    "id": "11309707",
-   "title": "- Witte minipuntjes",
+   "title": "Witte minipuntjes",
    "brand": "",
    "unit": "400 g",
    "category": "Food",
@@ -319,8 +319,8 @@
   },
   {
    "id": "11004220",
-   "title": "Belbake Rozijnen",
-   "brand": "Belbake",
+   "title": "BELBAKE Rozijnen",
+   "brand": "BELBAKE",
    "unit": "500 g",
    "category": "Food",
    "price": 1.99,

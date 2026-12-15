@@ -1,9 +1,9 @@
 {
  "store": "Albert Heijn",
- "fetched": "2026-12-14T06:00:40+00:00",
+ "fetched": "2026-12-15T05:55:50+00:00",
  "week": 51,
  "validUntil": "2026-12-20",
- "count": 119,
+ "count": 115,
  "scope": "winkel",
  "deals": [
   {
@@ -397,6 +397,19 @@
    "image": "https://static.ah.nl/dam/product/AHI_45624570774339785262714976566f47484947324577?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
+   "id": "446406",
+   "title": "AH Les pains boulogne heel",
+   "brand": "AH",
+   "unit": "per stuk",
+   "category": "Bakkerij",
+   "price": 1.75,
+   "was": 2.49,
+   "pct": 30,
+   "mechanism": "2 voor 3.49",
+   "until": "2026-12-20",
+   "image": "https://static.ah.nl/dam/product/AHI_6d766b784330594b5341694661706f474677696c3041?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
    "id": "446408",
    "title": "AH Les pains triomphe heel",
    "brand": "AH",
@@ -514,19 +527,6 @@
    "image": "https://static.ah.nl/dam/product/AHI_43545239393430323031?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "446406",
-   "title": "AH Les pains boulogne heel",
-   "brand": "AH",
-   "unit": "per stuk",
-   "category": "Bakkerij",
-   "price": 1.75,
-   "was": 2.39,
-   "pct": 27,
-   "mechanism": "2 voor 3.49",
-   "until": "2026-12-20",
-   "image": "https://static.ah.nl/dam/product/AHI_6d766b784330594b5341694661706f474677696c3041?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
    "id": "502289",
    "title": "AH Snoepgroente paprikamix",
    "brand": "AH",
@@ -587,7 +587,7 @@
    "price": 3.69,
    "was": 4.99,
    "pct": 26,
-   "mechanism": "VOOR 3.69",
+   "mechanism": "voor 3.69",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_43545239383832393636?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -683,19 +683,6 @@
    "image": "https://static.ah.nl/dam/product/AHI_53376a58394b6c41515a4b303038434b474950634e41?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "474625",
-   "title": "Almhof Choco met echte slagroom original",
-   "brand": "Almhof",
-   "unit": "180 g",
-   "category": "Zuivel, eieren",
-   "price": 1.19,
-   "was": 1.59,
-   "pct": 25,
-   "mechanism": "25% korting",
-   "until": "2026-12-20",
-   "image": "https://static.ah.nl/dam/product/AHI_776a516c356c6f4951744b6c4b64465677536d443851?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
    "id": "600996",
    "title": "AH Biologisch Zoete kleine appeltjes",
    "brand": "AH Biologisch",
@@ -707,6 +694,19 @@
    "mechanism": "25% korting",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_4354523130323130353931?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "474625",
+   "title": "Almhof Choco met echte slagroom original",
+   "brand": "Almhof",
+   "unit": "180 g",
+   "category": "Zuivel, eieren",
+   "price": 1.19,
+   "was": 1.59,
+   "pct": 25,
+   "mechanism": "25% korting",
+   "until": "2026-12-20",
+   "image": "https://static.ah.nl/dam/product/AHI_776a516c356c6f4951744b6c4b64465677536d443851?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "397800",
@@ -839,19 +839,6 @@
    "image": "https://static.ah.nl/dam/product/AHI_4354523130303430323636?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "384052",
-   "title": "Almhof Hoekje choco balls naturel yoghurt",
-   "brand": "Almhof",
-   "unit": "150 g",
-   "category": "Zuivel, eieren",
-   "price": 1.12,
-   "was": 1.49,
-   "pct": 25,
-   "mechanism": "25% korting",
-   "until": "2026-12-20",
-   "image": "https://static.ah.nl/dam/product/AHI_4354523130303239383833?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
    "id": "613279",
    "title": "Cheetos Nibbit sticks",
    "brand": "Cheetos",
@@ -865,19 +852,6 @@
    "image": "https://static.ah.nl/dam/product/AHI_794d7669465a62685468716849427a486e396c6f5577?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "419867",
-   "title": "Almhof Volle kwark aardbei",
-   "brand": "Almhof",
-   "unit": "500 g",
-   "category": "Zuivel, eieren",
-   "price": 2.24,
-   "was": 2.99,
-   "pct": 25,
-   "mechanism": "25% korting",
-   "until": "2026-12-20",
-   "image": "https://static.ah.nl/dam/product/AHI_2d63444f747030385365474175656158685179517741?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
    "id": "563343",
    "title": "AH Pancetta blokjes",
    "brand": "AH",
@@ -889,6 +863,32 @@
    "mechanism": "2e Halve Prijs",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_4354523130313834393134?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "384052",
+   "title": "Almhof Hoekje choco balls naturel yoghurt",
+   "brand": "Almhof",
+   "unit": "150 g",
+   "category": "Zuivel, eieren",
+   "price": 1.12,
+   "was": 1.49,
+   "pct": 25,
+   "mechanism": "25% korting",
+   "until": "2026-12-20",
+   "image": "https://static.ah.nl/dam/product/AHI_4354523130303239383833?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "419867",
+   "title": "Almhof Volle kwark aardbei",
+   "brand": "Almhof",
+   "unit": "500 g",
+   "category": "Zuivel, eieren",
+   "price": 2.24,
+   "was": 2.99,
+   "pct": 25,
+   "mechanism": "25% korting",
+   "until": "2026-12-20",
+   "image": "https://static.ah.nl/dam/product/AHI_2d63444f747030385365474175656158685179517741?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "33721",
@@ -943,19 +943,6 @@
    "image": "https://static.ah.nl/dam/product/AHI_4354523130313837303236?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "474626",
-   "title": "Almhof Choco met echte slagroom wit-vanille",
-   "brand": "Almhof",
-   "unit": "180 g",
-   "category": "Zuivel, eieren",
-   "price": 1.19,
-   "was": 1.59,
-   "pct": 25,
-   "mechanism": "25% korting",
-   "until": "2026-12-20",
-   "image": "https://static.ah.nl/dam/product/AHI_30345a73422d685854727533772d6944366435775767?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
    "id": "519526",
    "title": "AH Terra Plantaardige spekjes",
    "brand": "AH Terra",
@@ -967,19 +954,6 @@
    "mechanism": "2e Halve Prijs",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_675f56345650757a525047436f6166414c744b666677?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
-   "id": "493085",
-   "title": "Almhof Choco met echte slagroom karamel",
-   "brand": "Almhof",
-   "unit": "180 g",
-   "category": "Zuivel, eieren",
-   "price": 1.19,
-   "was": 1.59,
-   "pct": 25,
-   "mechanism": "25% korting",
-   "until": "2026-12-20",
-   "image": "https://static.ah.nl/dam/product/AHI_643856375178574c542d367a5532785642487a6c6741?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "490796",
@@ -1372,32 +1346,6 @@
    "image": "https://static.ah.nl/dam/product/AHI_304145397136755a51534f364875663168596a413841?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "458411",
-   "title": "AH Biologisch Robuust volkoren stokbrood",
-   "brand": "AH Biologisch",
-   "unit": "per stuk",
-   "category": "Bakkerij",
-   "price": 1.75,
-   "was": 1.99,
-   "pct": 12,
-   "mechanism": "2 voor 3.50",
-   "until": "2026-12-20",
-   "image": "https://static.ah.nl/dam/product/AHI_4354523130313136373131?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
-   "id": "523366",
-   "title": "AH Biologisch Robuust wit stokbrood",
-   "brand": "AH Biologisch",
-   "unit": "250 g",
-   "category": "Bakkerij",
-   "price": 1.75,
-   "was": 1.99,
-   "pct": 12,
-   "mechanism": "2 voor 3.50",
-   "until": "2026-12-20",
-   "image": "https://static.ah.nl/dam/product/AHI_4354523130313136373734?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
    "id": "232017",
    "title": "AH Mozzarella geraspt",
    "brand": "AH",
@@ -1489,19 +1437,6 @@
    "image": "https://static.ah.nl/dam/product/AHI_4354523130313833333435?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "165537",
-   "title": "AH Scharrel kippenpoten 2 stuks",
-   "brand": "AH",
-   "unit": "ca. 660 g",
-   "category": "Vlees",
-   "price": 4.22,
-   "was": 4.69,
-   "pct": 10,
-   "mechanism": "10% korting",
-   "until": "2026-12-20",
-   "image": "https://static.ah.nl/dam/product/AHI_443649784e5968355330696b4a5f717177716b615077?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
    "id": "579585",
    "title": "AH Saksische smeerleverworst",
    "brand": "AH",
@@ -1513,6 +1448,19 @@
    "mechanism": "10% korting",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_4d4f5855706a6b45544e4b304f4b596e3778486b5967?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "165537",
+   "title": "AH Scharrel kippenpoten 2 stuks",
+   "brand": "AH",
+   "unit": "ca. 660 g",
+   "category": "Vlees",
+   "price": 4.22,
+   "was": 4.69,
+   "pct": 10,
+   "mechanism": "10% korting",
+   "until": "2026-12-20",
+   "image": "https://static.ah.nl/dam/product/AHI_443649784e5968355330696b4a5f717177716b615077?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "435571",

@@ -1,9 +1,9 @@
 {
  "store": "Dirk",
- "fetched": "2026-12-14T06:00:43+00:00",
+ "fetched": "2026-12-15T05:55:55+00:00",
  "week": 51,
  "validUntil": "2026-12-15",
- "count": 101,
+ "count": 100,
  "deals": [
   {
    "id": "01a23646-7225-7353-b9a4-096afeebb4e6",
@@ -1124,6 +1124,19 @@
    "image": "https://web-fileserver.dirk.nl/offers/9d937b93-54a9-4820-aea5-b75fd0af4f5e.png"
   },
   {
+   "id": "01a23646-7225-7e1d-914d-55ffd2fbbb3b",
+   "title": "1 de Beste Hollandse aardappelen",
+   "brand": "1 de Beste",
+   "unit": "Zak 1 kilo.",
+   "category": "Aardappelen, groente & fruit",
+   "price": 0.99,
+   "was": 1.19,
+   "pct": 17,
+   "mechanism": "",
+   "until": "2026-12-15",
+   "image": "https://web-fileserver.dirk.nl/offers/2ccecfc7-ad20-4dd6-8fed-94ec98ad2c42.png"
+  },
+  {
    "id": "01a23646-7227-7358-8dd4-b6aca12fb7e7",
    "title": "Gele meloen",
    "brand": "",
@@ -1241,19 +1254,6 @@
    "image": null
   },
   {
-   "id": "01a23646-7225-7e1d-914d-55ffd2fbbb3b",
-   "title": "1 de Beste Hollandse aardappelen",
-   "brand": "1 de Beste",
-   "unit": "Zak 1 kilo.",
-   "category": "Aardappelen, groente & fruit",
-   "price": 0.99,
-   "was": 1.09,
-   "pct": 9,
-   "mechanism": "",
-   "until": "2026-12-15",
-   "image": "https://web-fileserver.dirk.nl/offers/2ccecfc7-ad20-4dd6-8fed-94ec98ad2c42.png"
-  },
-  {
    "id": "01a23646-7226-7072-8f07-1387a38afb4f",
    "title": "Zespri Sungold kiwi's",
    "brand": "Zespri",
@@ -1265,19 +1265,6 @@
    "mechanism": "750 GRAM",
    "until": "2026-12-15",
    "image": "https://web-fileserver.dirk.nl/offers/57164374-a450-4bce-89eb-948aa2d41c28.png"
-  },
-  {
-   "id": "01a23646-7227-7695-b7e1-798d02f5bbcc",
-   "title": "1 de Beste Citroenen",
-   "brand": "1 de Beste",
-   "unit": "Per net.",
-   "category": "Aardappelen, groente & fruit",
-   "price": 1.39,
-   "was": 1.49,
-   "pct": 7,
-   "mechanism": "500 GRAM",
-   "until": "2026-12-15",
-   "image": null
   },
   {
    "id": "01a23646-7227-7f0b-a17c-6cd4e0ddbb2d",

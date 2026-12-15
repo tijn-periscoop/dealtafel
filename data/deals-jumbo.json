@@ -1,9 +1,9 @@
 {
  "store": "Jumbo",
- "fetched": "2026-12-14T06:00:40+00:00",
+ "fetched": "2026-12-15T05:55:51+00:00",
  "week": 51,
  "validUntil": "2026-12-20",
- "count": 131,
+ "count": 134,
  "deals": [
   {
    "id": "3023605",
@@ -72,7 +72,7 @@
   },
   {
    "id": "3023511",
-   "title": "Alle Dreft 3-in-1 spray of Max Power",
+   "title": "Alle Dreft vaatwastabletten",
    "brand": "Dreft",
    "unit": "",
    "category": "Week",
@@ -692,7 +692,7 @@
    "pct": 25,
    "mechanism": "25% korting",
    "until": "2026-12-20",
-   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_45.png"
+   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen-Week-51_45.png"
   },
   {
    "id": "3023489",
@@ -1215,6 +1215,19 @@
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/V2/Weekaanbiedingen-Week-51_109.png"
   },
   {
+   "id": "3025364",
+   "title": "Alle babygroenten",
+   "brand": "",
+   "unit": "",
+   "category": "Week",
+   "price": 2.25,
+   "was": null,
+   "pct": null,
+   "mechanism": "2 voor 4,49",
+   "until": "2026-12-27",
+   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_15.png"
+  },
+  {
    "id": "3023597",
    "title": "Verspakket Griekse gehaktschotel, lasagne, lemon chicken of fusilli salsa rossa",
    "brand": "",
@@ -1319,6 +1332,19 @@
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_65.png"
   },
   {
+   "id": "3023447",
+   "title": "Mini stolletjes",
+   "brand": "",
+   "unit": "Amandelspijs, chocolade of appel kaneel",
+   "category": "Week",
+   "price": 0.66,
+   "was": null,
+   "pct": null,
+   "mechanism": "3 voor 1,99",
+   "until": "2027-01-01",
+   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/KMstolletje.png"
+  },
+  {
    "id": "3023396",
    "title": "Jumbo magere kwark 0% vet",
    "brand": "Jumbo",
@@ -1356,6 +1382,19 @@
    "mechanism": "voor 0,99",
    "until": "2026-12-20",
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_90.png"
+  },
+  {
+   "id": "3025736",
+   "title": "Arla Protein",
+   "brand": "Arla",
+   "unit": "Alle verpakkingen à 200-250 ml",
+   "category": "Week",
+   "price": 1.25,
+   "was": null,
+   "pct": null,
+   "mechanism": "2 voor 2,49",
+   "until": "2026-12-20",
+   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2050/Weekaanbiedingen-Week-50_28.png"
   },
   {
    "id": "3023419",
@@ -1600,7 +1639,7 @@
    "price": 9.99,
    "was": null,
    "pct": null,
-   "mechanism": "voor 9,99 · Alleen in de winkel",
+   "mechanism": "voor 9,99",
    "until": "2027-01-03",
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_95.png"
   },
