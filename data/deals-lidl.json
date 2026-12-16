@@ -1,6 +1,6 @@
 {
  "store": "Lidl",
- "fetched": "2026-12-15T05:55:52+00:00",
+ "fetched": "2026-12-16T04:53:50+00:00",
  "week": 51,
  "validUntil": "2026-12-20",
  "count": 25,
@@ -176,8 +176,8 @@
   },
   {
    "id": "11317739",
-   "title": "Fijngesneden andijvie",
-   "brand": "CHEF SELECT & YOU",
+   "title": "CHEF SELECT Fijngesneden andijvie",
+   "brand": "CHEF SELECT",
    "unit": "250 g",
    "category": "Food",
    "price": 0.97,

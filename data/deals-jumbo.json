@@ -1,9 +1,9 @@
 {
  "store": "Jumbo",
- "fetched": "2026-12-15T05:55:51+00:00",
+ "fetched": "2026-12-16T04:53:49+00:00",
  "week": 51,
  "validUntil": "2026-12-20",
- "count": 134,
+ "count": 129,
  "deals": [
   {
    "id": "3023605",
@@ -925,7 +925,7 @@
    "was": null,
    "pct": null,
    "mechanism": "5 voor 10,00",
-   "until": "2027-01-05",
+   "until": "2027-01-12",
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Kies%20en%20Mix/km_gourmet.png"
   },
   {
@@ -1098,45 +1098,6 @@
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_14.png"
   },
   {
-   "id": "3025233",
-   "title": "Pitahaya",
-   "brand": "",
-   "unit": "Los, per stuk",
-   "category": "Week",
-   "price": 4.99,
-   "was": null,
-   "pct": null,
-   "mechanism": "voor 4,99 · Alleen in de winkel",
-   "until": "2026-12-27",
-   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/V2/Weekaanbiedingen-Week-51_101.png"
-  },
-  {
-   "id": "3025235",
-   "title": "Lychees",
-   "brand": "",
-   "unit": "Net 500 gram",
-   "category": "Week",
-   "price": 2.99,
-   "was": null,
-   "pct": null,
-   "mechanism": "voor 2,99 · Alleen in de winkel",
-   "until": "2026-12-27",
-   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/V2/Weekaanbiedingen-Week-51_102.png"
-  },
-  {
-   "id": "3025236",
-   "title": "Nashipeer",
-   "brand": "",
-   "unit": "Schaal 2 stuks",
-   "category": "Week",
-   "price": 2.49,
-   "was": null,
-   "pct": null,
-   "mechanism": "voor 2,49 · Alleen in de winkel",
-   "until": "2026-12-27",
-   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/V2/Weekaanbiedingen-Week-51_103.png"
-  },
-  {
    "id": "3025238",
    "title": "Granaatappel",
    "brand": "",
@@ -1187,32 +1148,6 @@
    "mechanism": "voor 2,79",
    "until": "2026-12-27",
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/V2/Weekaanbiedingen-Week-51_107.png"
-  },
-  {
-   "id": "3025361",
-   "title": "Physalis",
-   "brand": "",
-   "unit": "Bak 100 gram",
-   "category": "Week",
-   "price": 2.49,
-   "was": null,
-   "pct": null,
-   "mechanism": "voor 2,49 · Alleen in de winkel",
-   "until": "2026-12-27",
-   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/V2/Weekaanbiedingen-Week-51_108.png"
-  },
-  {
-   "id": "3025362",
-   "title": "Vijgen",
-   "brand": "",
-   "unit": "Bak 4 stuks",
-   "category": "Week",
-   "price": 1.99,
-   "was": null,
-   "pct": null,
-   "mechanism": "voor 1,99 · Alleen in de winkel",
-   "until": "2026-12-27",
-   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/V2/Weekaanbiedingen-Week-51_109.png"
   },
   {
    "id": "3025364",
