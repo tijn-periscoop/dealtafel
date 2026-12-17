@@ -1,6 +1,6 @@
 {
  "store": "Lidl",
- "fetched": "2026-12-16T04:53:50+00:00",
+ "fetched": "2026-12-17T04:56:01+00:00",
  "week": 51,
  "validUntil": "2026-12-20",
  "count": 25,
@@ -163,8 +163,8 @@
   },
   {
    "id": "11214121",
-   "title": "BELBAKE Roomboterbladerdeeg",
-   "brand": "BELBAKE",
+   "title": "CHEF SELECT & YOU Roomboterbladerdeeg",
+   "brand": "CHEF SELECT & YOU",
    "unit": "450 g",
    "category": "Food",
    "price": 2.19,
@@ -176,7 +176,7 @@
   },
   {
    "id": "11317739",
-   "title": "CHEF SELECT Fijngesneden andijvie",
+   "title": "Fijngesneden andijvie",
    "brand": "CHEF SELECT",
    "unit": "250 g",
    "category": "Food",
@@ -189,8 +189,8 @@
   },
   {
    "id": "11323440",
-   "title": "Zwagerman Ontbijtspek gerookt",
-   "brand": "Zwagerman",
+   "title": "ZWAGERMAN Ontbijtspek gerookt",
+   "brand": "ZWAGERMAN",
    "unit": "150 g",
    "category": "Food",
    "price": 1.99,
