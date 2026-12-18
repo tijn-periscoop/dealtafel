@@ -1,9 +1,9 @@
 {
  "store": "Jumbo",
- "fetched": "2026-12-17T04:55:59+00:00",
+ "fetched": "2026-12-18T04:55:47+00:00",
  "week": 51,
  "validUntil": "2026-12-27",
- "count": 193,
+ "count": 195,
  "deals": [
   {
    "id": "3023605",
@@ -82,19 +82,6 @@
    "mechanism": "2+3 gratis",
    "until": "2026-12-20",
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_25.png"
-  },
-  {
-   "id": "wa45_spellen",
-   "title": "Samen spellen spelen",
-   "brand": "",
-   "unit": "Kies bij aankoop vanaf 50 euro bij je online boodschappen één spel naar keuze met 50% korting",
-   "category": "Week",
-   "price": null,
-   "was": null,
-   "pct": 50,
-   "mechanism": "50% korting · Online spellen spelen",
-   "until": "2027-01-05",
-   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Marketing/Spellen/Spellen-1.png"
   },
   {
    "id": "3023549",
@@ -526,6 +513,19 @@
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_29.png"
   },
   {
+   "id": "wa45_spellen",
+   "title": "Samen spellen spelen",
+   "brand": "",
+   "unit": "Kies bij aankoop vanaf 50 euro bij je online boodschappen één spel naar keuze met 50% korting",
+   "category": "Week",
+   "price": null,
+   "was": null,
+   "pct": 50,
+   "mechanism": "50% korting · Online spellen spelen",
+   "until": "2027-01-05",
+   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Marketing/Spellen/Spellen-1.png"
+  },
+  {
    "id": "3023693",
    "title": "Jumbo gerookte zalm",
    "brand": "Jumbo",
@@ -615,19 +615,6 @@
    "mechanism": "1+1 gratis",
    "until": "2026-12-27",
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2052/Weekaanbiedingen-Week-52_43.png"
-  },
-  {
-   "id": "3023855",
-   "title": "Jumbo's cheesecake naturel of met stoofperen",
-   "brand": "Jumbo",
-   "unit": "Per stuk",
-   "category": "Week",
-   "price": null,
-   "was": null,
-   "pct": 50,
-   "mechanism": "50% korting",
-   "until": "2026-12-27",
-   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2052/Weekaanbiedingen-Week-52_50.png"
   },
   {
    "id": "3023774",
@@ -1306,19 +1293,6 @@
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Omdozen/DE-Lor.png"
   },
   {
-   "id": "3022726",
-   "title": "Alle gourmet of pizzarette",
-   "brand": "Gourmet",
-   "unit": "",
-   "category": "Seizoen",
-   "price": 2.0,
-   "was": null,
-   "pct": null,
-   "mechanism": "5 voor 10,00",
-   "until": "2027-01-12",
-   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Kies%20en%20Mix/km_gourmet.png"
-  },
-  {
    "id": "3023474",
    "title": "Jumbo luxe feeststol",
    "brand": "Jumbo",
@@ -1330,6 +1304,19 @@
    "mechanism": "voor 2,49",
    "until": "2026-12-20",
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_65.png"
+  },
+  {
+   "id": "3022726",
+   "title": "Alle gourmet of pizzarette",
+   "brand": "Gourmet",
+   "unit": "",
+   "category": "Seizoen",
+   "price": 2.0,
+   "was": null,
+   "pct": null,
+   "mechanism": "5 voor 10,00",
+   "until": "2027-01-12",
+   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Kies%20en%20Mix/km_gourmet.png"
   },
   {
    "id": "3023572",
@@ -2073,15 +2060,41 @@
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Omdozen/Pampers.png"
   },
   {
+   "id": "3025896",
+   "title": "Jumbo Gingerbread Knuffel Vriendje",
+   "brand": "Jumbo",
+   "unit": "",
+   "category": "Week",
+   "price": 3.49,
+   "was": null,
+   "pct": null,
+   "mechanism": "voor 3,49",
+   "until": "2026-12-26",
+   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Knuffel.png"
+  },
+  {
+   "id": "3025837",
+   "title": "Kaars in glas met LED",
+   "brand": "",
+   "unit": "",
+   "category": "Week",
+   "price": 5.99,
+   "was": null,
+   "pct": null,
+   "mechanism": "voor 5,99",
+   "until": "2026-12-26",
+   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/LED%20kaars.png"
+  },
+  {
    "id": "3023727",
    "title": "Johma salades",
    "brand": "",
    "unit": "Alle bakjes à 175 gram",
    "category": "Week",
-   "price": 2.25,
+   "price": 2.0,
    "was": null,
    "pct": null,
-   "mechanism": "2 voor 4,49",
+   "mechanism": "3 voor 5,99",
    "until": "2026-12-27",
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2052/Weekaanbiedingen-Week-52_44.png"
   },
@@ -2279,6 +2292,19 @@
    "mechanism": "voor 6,49",
    "until": "2026-12-27",
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2052/Weekaanbiedingen-Week-52_68.png"
+  },
+  {
+   "id": "3023855",
+   "title": "Jumbo's cheesecake",
+   "brand": "Jumbo",
+   "unit": "Naturel of stoofpeer<br>Per stuk",
+   "category": "Week",
+   "price": 5.99,
+   "was": null,
+   "pct": null,
+   "mechanism": "voor 5,99",
+   "until": "2026-12-27",
+   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2052/Weekaanbiedingen-Week-52_50.png"
   },
   {
    "id": "3023885",

@@ -1,11 +1,193 @@
 {
  "store": "Albert Heijn",
- "fetched": "2026-12-17T04:55:59+00:00",
+ "fetched": "2026-12-18T04:55:46+00:00",
  "week": 51,
  "validUntil": "2026-12-20",
- "count": 121,
+ "count": 186,
  "scope": "winkel",
  "deals": [
+  {
+   "id": "490856",
+   "title": "AH Liefde & Passie Spelt gesneden",
+   "brand": "AH Liefde & Passie",
+   "unit": "per stuk",
+   "category": "Bakkerij",
+   "price": 1.65,
+   "was": 3.29,
+   "pct": 50,
+   "mechanism": "1 + 1 gratis",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_716e34483842493551434b6c73716c55797256343551?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "526382",
+   "title": "Lay's Paprika",
+   "brand": "Lay's",
+   "unit": "200 g",
+   "category": "Borrel, chips, snacks",
+   "price": 1.09,
+   "was": 2.19,
+   "pct": 50,
+   "mechanism": "1 + 1 gratis",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_65706f3446445565513569655f566a32734e53466351?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "526381",
+   "title": "Lay's Naturel",
+   "brand": "Lay's",
+   "unit": "200 g",
+   "category": "Borrel, chips, snacks",
+   "price": 1.09,
+   "was": 2.19,
+   "pct": 50,
+   "mechanism": "1 + 1 gratis",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_596d7058634e4a3353716972545550576163734b4e67?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "194759",
+   "title": "Remia Friteslijn",
+   "brand": "Remia",
+   "unit": "350 ml",
+   "category": "Soepen, sauzen, kruiden, olie",
+   "price": 1.2,
+   "was": 2.39,
+   "pct": 50,
+   "mechanism": "1 + 1 gratis",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_39413271534176355261615a764f45683664516b4c77?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "490859",
+   "title": "AH Liefde & Passie Spelt volkoren gesneden",
+   "brand": "AH Liefde & Passie",
+   "unit": "per stuk",
+   "category": "Bakkerij",
+   "price": 1.65,
+   "was": 3.29,
+   "pct": 50,
+   "mechanism": "1 + 1 gratis",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_726f70715556432d5273794972345865583239616e77?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "457644",
+   "title": "Lay's Oven baked roasted paprika",
+   "brand": "Lay's",
+   "unit": "150 g",
+   "category": "Borrel, chips, snacks",
+   "price": 1.15,
+   "was": 2.29,
+   "pct": 50,
+   "mechanism": "1 + 1 gratis",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_5f537966696b6f6a5137575a56496158686b5f436e51?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "47354",
+   "title": "AH Vers geperst sap sinaasappel",
+   "brand": "AH",
+   "unit": "500 ml",
+   "category": "Fruit, verse sappen",
+   "price": 1.29,
+   "was": 2.59,
+   "pct": 50,
+   "mechanism": "1 + 1 gratis",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_43545239383731393635?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "171022",
+   "title": "Taksi Tropisch fruit geen suiker toegevoegd",
+   "brand": "Taksi",
+   "unit": "1,5 l",
+   "category": "Frisdrank, sappen, water",
+   "price": 1.09,
+   "was": 2.19,
+   "pct": 50,
+   "mechanism": "1 + 1 gratis",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_6b4e4a436858465352364f57453445416558336d7977?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "553430",
+   "title": "Prodent Cool mint tandpasta",
+   "brand": "Prodent",
+   "unit": "75 ml",
+   "category": "Drogisterij",
+   "price": 0.93,
+   "was": 1.85,
+   "pct": 50,
+   "mechanism": "1 + 1 gratis",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_53686c746f717070536b754b455a335f5370756d7077?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "485577",
+   "title": "DubbelFrisss 1Kcal Appel & perzik",
+   "brand": "DubbelFrisss",
+   "unit": "1,5 l",
+   "category": "Frisdrank, sappen, water",
+   "price": 1.45,
+   "was": 2.89,
+   "pct": 50,
+   "mechanism": "1 + 1 gratis",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_576f59356f2d68625334715845554f2d616e5a365941?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "457645",
+   "title": "Lay's Oven baked naturel",
+   "brand": "Lay's",
+   "unit": "150 g",
+   "category": "Borrel, chips, snacks",
+   "price": 1.15,
+   "was": 2.29,
+   "pct": 50,
+   "mechanism": "1 + 1 gratis",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_4a5a71464356424254454f6f63314b72384255764951?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "124420",
+   "title": "Taksi Tropisch fruit",
+   "brand": "Taksi",
+   "unit": "1,5 l",
+   "category": "Frisdrank, sappen, water",
+   "price": 1.09,
+   "was": 2.19,
+   "pct": 50,
+   "mechanism": "1 + 1 gratis",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_6a574c30364d797954466966436e4f745a4f41493767?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "48585",
+   "title": "Nalys Xtra power keukenpapier",
+   "brand": "Nalys",
+   "unit": "2 rollen",
+   "category": "Huishouden",
+   "price": 1.84,
+   "was": 3.69,
+   "pct": 50,
+   "mechanism": "1 + 1 gratis",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_4354523130313430353132?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "485578",
+   "title": "DubbelFrisss 1kcal Framboos & cranberry",
+   "brand": "DubbelFrisss",
+   "unit": "1,5 l",
+   "category": "Frisdrank, sappen, water",
+   "price": 1.45,
+   "was": 2.89,
+   "pct": 50,
+   "mechanism": "1 + 1 gratis",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_69766950536e546b514a754d5167424d5434564c3651?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
   {
    "id": "137749",
    "title": "Pepsi Zero sugar cola 4-pack",
@@ -20,6 +202,84 @@
    "image": "https://static.ah.nl/dam/product/AHI_4354523130303534323034?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
+   "id": "124423",
+   "title": "Perla Huisblends Classic koffiepads",
+   "brand": "Perla Huisblends",
+   "unit": "36 stuks",
+   "category": "Koffie, thee",
+   "price": 2.9,
+   "was": 5.79,
+   "pct": 50,
+   "mechanism": "1 + 1 gratis",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_32424c594f72642d546643666b746c41374951504c41?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "171156",
+   "title": "Perla Huisblends Aroma snelfiltermaling 2-pack voordeel",
+   "brand": "Perla Huisblends",
+   "unit": "2 x 500 g",
+   "category": "Koffie, thee",
+   "price": 7.75,
+   "was": 15.49,
+   "pct": 50,
+   "mechanism": "1 + 1 gratis",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_43545239363339353235?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "166519",
+   "title": "Remia Mayonaise extra romig",
+   "brand": "Remia",
+   "unit": "0,5 l",
+   "category": "Soepen, sauzen, kruiden, olie",
+   "price": 1.27,
+   "was": 2.55,
+   "pct": 50,
+   "mechanism": "1 + 1 gratis",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_4354523130313437373330?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "590306",
+   "title": "AH Liefde & Passie Biologisch OerDesem blond gesneden",
+   "brand": "AH Liefde & Passie",
+   "unit": "per stuk",
+   "category": "Bakkerij",
+   "price": 1.65,
+   "was": 3.29,
+   "pct": 50,
+   "mechanism": "1 + 1 gratis",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_2d5f4b5756464c395368754e775263796564716b6341?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "526379",
+   "title": "Lay's Cheese onion",
+   "brand": "Lay's",
+   "unit": "200 g",
+   "category": "Borrel, chips, snacks",
+   "price": 1.09,
+   "was": 2.19,
+   "pct": 50,
+   "mechanism": "1 + 1 gratis",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_7979314267564475527536676a333872303731764f51?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "197177",
+   "title": "AH Flinterdunne gegrilde beenham",
+   "brand": "AH",
+   "unit": "ca. 110 g",
+   "category": "Vleeswaren",
+   "price": 1.99,
+   "was": 3.59,
+   "pct": 45,
+   "mechanism": "100 GRAM VOOR 1.99",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_43545239393331333336?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
    "id": "188709",
    "title": "AH Yorkham",
    "brand": "AH",
@@ -31,6 +291,19 @@
    "mechanism": "100 GRAM VOOR 1.99",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_43545239393233353331?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "440333",
+   "title": "AH Gegrilde beenham",
+   "brand": "AH",
+   "unit": "ca. 110 g",
+   "category": "Vleeswaren",
+   "price": 1.99,
+   "was": 3.49,
+   "pct": 43,
+   "mechanism": "100 GRAM VOOR 1.99",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_424a792d5456706351316552373148476161614a6341?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "197145",
@@ -70,6 +343,58 @@
    "mechanism": "3 VOOR 5.99",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_335256665f7a675252595746635252394f6667585641?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "137739",
+   "title": "Coca-Cola Zero sugar",
+   "brand": "Coca-Cola",
+   "unit": "1,5 l",
+   "category": "Frisdrank, sappen, water",
+   "price": 1.5,
+   "was": 2.49,
+   "pct": 40,
+   "mechanism": "4 voor 5.99",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_564957563545656f5337366f49766a4e777561514c41?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "2800",
+   "title": "Coca-Cola Original taste",
+   "brand": "Coca-Cola",
+   "unit": "1,5 l",
+   "category": "Frisdrank, sappen, water",
+   "price": 1.5,
+   "was": 2.49,
+   "pct": 40,
+   "mechanism": "4 voor 5.99",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_4647566232797230547457306561764b4e4555433751?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "171607",
+   "title": "Coca-Cola Zero sugar zero caffeïne",
+   "brand": "Coca-Cola",
+   "unit": "1,5 l",
+   "category": "Frisdrank, sappen, water",
+   "price": 1.5,
+   "was": 2.49,
+   "pct": 40,
+   "mechanism": "4 voor 5.99",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_4472724d6c766178544a5370506e487452617a786e67?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "2799",
+   "title": "Coca-Cola Light",
+   "brand": "Coca-Cola",
+   "unit": "1,5 l",
+   "category": "Frisdrank, sappen, water",
+   "price": 1.5,
+   "was": 2.49,
+   "pct": 40,
+   "mechanism": "4 voor 5.99",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_64584a554e585a33514a533878665f6149385f5a4151?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "604006",
@@ -176,6 +501,19 @@
    "image": "https://static.ah.nl/dam/product/AHI_43545239393435343839?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
+   "id": "238834",
+   "title": "AH Witlof",
+   "brand": "AH",
+   "unit": "4 stuks",
+   "category": "Groente, aardappelen",
+   "price": 1.49,
+   "was": 2.29,
+   "pct": 35,
+   "mechanism": "VOOR 1.49",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_43545239383833303131?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
    "id": "417523",
    "title": "Santa Maria Tortilla wraps original 8x medium",
    "brand": "Santa Maria",
@@ -228,6 +566,32 @@
    "image": "https://static.ah.nl/dam/product/AHI_374a634978637679515a5776624a5a73423433704167?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
+   "id": "128264",
+   "title": "Croky Bolognese",
+   "brand": "Croky",
+   "unit": "200 g",
+   "category": "Borrel, chips, snacks",
+   "price": 1.49,
+   "was": 2.29,
+   "pct": 35,
+   "mechanism": "VOOR 1.49",
+   "until": "2026-12-20",
+   "image": "https://static.ah.nl/dam/product/AHI_4354523130313133323435?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "4095",
+   "title": "AH Spruitjes",
+   "brand": "AH",
+   "unit": "500 g",
+   "category": "Groente, aardappelen",
+   "price": 0.99,
+   "was": 1.49,
+   "pct": 34,
+   "mechanism": "VOOR 0.99",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_4354523130313835353032?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
    "id": "496999",
    "title": "Lipton Ice tea green 4-pack",
    "brand": "Lipton",
@@ -264,7 +628,7 @@
    "pct": 33,
    "mechanism": "2 + 1 gratis",
    "until": "2026-12-20",
-   "image": "https://static.ah.nl/dam/product/AHI_77584475484c4530524d367745594268706c77746867?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+   "image": "https://static.ah.nl/dam/product/AHI_7736377963554e355159434c4b6d536849314a465667?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "2466",
@@ -277,7 +641,7 @@
    "pct": 33,
    "mechanism": "2 + 1 gratis",
    "until": "2026-12-20",
-   "image": "https://static.ah.nl/dam/product/AHI_445930726535354153342d5a504e516f4e734b444477?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+   "image": "https://static.ah.nl/dam/product/AHI_4c5a544349317863545475665f565963436556533577?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "67828",
@@ -290,7 +654,7 @@
    "pct": 33,
    "mechanism": "2 + 1 gratis",
    "until": "2026-12-20",
-   "image": "https://static.ah.nl/dam/product/AHI_396b455242566d31516c4f6f5f5a76385644776e4551?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+   "image": "https://static.ah.nl/dam/product/AHI_2d4e456e6c6e555752496d755630414e435232485451?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "217297",
@@ -306,6 +670,19 @@
    "image": "https://static.ah.nl/dam/product/AHI_503742304a6a6c68524853506d506c49544d71452d41?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
+   "id": "202453",
+   "title": "Spa Intense rood bruisend mineraalwater",
+   "brand": "Spa",
+   "unit": "1 l",
+   "category": "Frisdrank, sappen, water",
+   "price": 0.79,
+   "was": 1.19,
+   "pct": 33,
+   "mechanism": "2 + 1 gratis",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_4354523130303036373637?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
    "id": "3017",
    "title": "Fristi Rood fruitsmaak",
    "brand": "Fristi",
@@ -317,6 +694,19 @@
    "mechanism": "2 + 1 gratis",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_43545239393430323333?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "436053",
+   "title": "Spa Touch of lemon",
+   "brand": "Spa",
+   "unit": "1 l",
+   "category": "Frisdrank, sappen, water",
+   "price": 1.26,
+   "was": 1.89,
+   "pct": 33,
+   "mechanism": "2 + 1 gratis",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_50614444535252665247756251666f6e373852792d51?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "477910",
@@ -332,19 +722,6 @@
    "image": "https://static.ah.nl/dam/product/AHI_77664453584d4a45516c69525f3254314d64304e6f77?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "520318",
-   "title": "AH Verse ananas",
-   "brand": "AH",
-   "unit": "150 g",
-   "category": "Fruit, verse sappen",
-   "price": 1.67,
-   "was": 2.49,
-   "pct": 33,
-   "mechanism": "3 voor 5.00",
-   "until": "2026-12-20",
-   "image": "https://static.ah.nl/dam/product/AHI_43545239393431383633?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
    "id": "209792",
    "title": "Chocomel Vol voordeelpak",
    "brand": "Chocomel",
@@ -356,6 +733,19 @@
    "mechanism": "2 + 1 gratis",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_4354523130323030313837?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "520318",
+   "title": "AH Verse ananas",
+   "brand": "AH",
+   "unit": "150 g",
+   "category": "Fruit, verse sappen",
+   "price": 1.67,
+   "was": 2.49,
+   "pct": 33,
+   "mechanism": "3 voor 5.00",
+   "until": "2026-12-20",
+   "image": "https://static.ah.nl/dam/product/AHI_43545239393431383633?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "66027",
@@ -553,6 +943,32 @@
    "image": "https://static.ah.nl/dam/product/AHI_43545239383630353530?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
+   "id": "502389",
+   "title": "AH Biologisch Snoepgroente tomaat",
+   "brand": "AH Biologisch",
+   "unit": "400 g",
+   "category": "Groente, aardappelen",
+   "price": 2.5,
+   "was": 3.49,
+   "pct": 29,
+   "mechanism": "2 voor 4.99",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_4354523130303433393539?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "470652",
+   "title": "AH Greenfields Carpaccio truffelmayo",
+   "brand": "AH Greenfields",
+   "unit": "123 g",
+   "category": "Vleeswaren",
+   "price": 2.99,
+   "was": 4.19,
+   "pct": 29,
+   "mechanism": "VOOR 2.99",
+   "until": "2026-12-20",
+   "image": "https://static.ah.nl/dam/product/AHI_4354523130303538363539?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
    "id": "531876",
    "title": "AH Scharrel krokante kipfiletburger 2 stuks",
    "brand": "AH",
@@ -631,6 +1047,19 @@
    "image": "https://static.ah.nl/dam/product/AHI_54706e5f63704a5954706d70586a53724d4e4c727551?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
+   "id": "585849",
+   "title": "Campina High protein Greek yoghurt 1,5% fat",
+   "brand": "Campina",
+   "unit": "1 kg",
+   "category": "Zuivel, eieren",
+   "price": 2.75,
+   "was": 3.79,
+   "pct": 27,
+   "mechanism": "VOOR 2.75",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_507959304d775135536e36335a386d72535a68394f41?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
    "id": "177754",
    "title": "AH Blauwe bessen",
    "brand": "AH",
@@ -681,6 +1110,32 @@
    "mechanism": "2 voor 2.50",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_34326576415f433352714b5352457656396c53473341?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "197314",
+   "title": "AH Kaki fruit",
+   "brand": "AH",
+   "unit": "per stuk",
+   "category": "Fruit, verse sappen",
+   "price": 0.67,
+   "was": 0.89,
+   "pct": 25,
+   "mechanism": "25% korting",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_434d50303230323533?revLabel=2&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "93224",
+   "title": "AH Mango",
+   "brand": "AH",
+   "unit": "per stuk",
+   "category": "Fruit, verse sappen",
+   "price": 1.49,
+   "was": 1.99,
+   "pct": 25,
+   "mechanism": "25% korting",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_75376b2d46425368526c4334344e58722d7a55445767?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "129993",
@@ -735,17 +1190,56 @@
    "image": "https://static.ah.nl/dam/product/AHI_53376a58394b6c41515a4b303038434b474950634e41?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "600996",
-   "title": "AH Biologisch Zoete kleine appeltjes",
-   "brand": "AH Biologisch",
-   "unit": "1 kg",
-   "category": "Fruit, verse sappen",
-   "price": 3.29,
-   "was": 4.39,
+   "id": "2708",
+   "title": "Hertog Jan Pilsener bier krat",
+   "brand": "Hertog Jan",
+   "unit": "24 x 30 cl",
+   "category": "Bier, wijn, aperitieven",
+   "price": 16.49,
+   "was": 21.99,
    "pct": 25,
    "mechanism": "25% korting",
-   "until": "2026-12-20",
-   "image": "https://static.ah.nl/dam/product/AHI_4354523130323130353931?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_4354523130303739303432?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "571711",
+   "title": "AH Ananas zonder kroon",
+   "brand": "AH",
+   "unit": "per stuk",
+   "category": "Fruit, verse sappen",
+   "price": 1.79,
+   "was": 2.39,
+   "pct": 25,
+   "mechanism": "25% KORTING",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_764144494a77423252764f514b676d654d7a6d746351?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "140130",
+   "title": "Rivella Original",
+   "brand": "Rivella",
+   "unit": "1 l",
+   "category": "Frisdrank, sappen, water",
+   "price": 2.02,
+   "was": 2.69,
+   "pct": 25,
+   "mechanism": "2e Halve Prijs",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_4354523130303034393635?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "2455",
+   "title": "Campina Echte slagroom",
+   "brand": "Campina",
+   "unit": "250 g",
+   "category": "Zuivel, eieren",
+   "price": 1.49,
+   "was": 1.99,
+   "pct": 25,
+   "mechanism": "VOOR 1.49",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_584c4e7a6d7167495433434d414f4c574c7632744667?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "447316",
@@ -761,6 +1255,32 @@
    "image": "https://static.ah.nl/dam/product/AHI_4354523130313835383033?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
+   "id": "600996",
+   "title": "AH Biologisch Zoete kleine appeltjes",
+   "brand": "AH Biologisch",
+   "unit": "1 kg",
+   "category": "Fruit, verse sappen",
+   "price": 3.29,
+   "was": 4.39,
+   "pct": 25,
+   "mechanism": "25% korting",
+   "until": "2026-12-20",
+   "image": "https://static.ah.nl/dam/product/AHI_4354523130323130353931?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "123142",
+   "title": "Galbani Mozzarella",
+   "brand": "Galbani",
+   "unit": "225 g",
+   "category": "Kaas",
+   "price": 1.34,
+   "was": 1.79,
+   "pct": 25,
+   "mechanism": "25% korting",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_4e4646646c4d577a524a43496f33444254474a357567?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
    "id": "397800",
    "title": "Aviko Supercrunch airfryer pommes frites",
    "brand": "Aviko",
@@ -772,6 +1292,19 @@
    "mechanism": "2e Halve Prijs",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_6d4a2d6337536b49516579365658624b7849796d3441?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "121453",
+   "title": "AH Zalmfilet",
+   "brand": "AH",
+   "unit": "ca. 170 g",
+   "category": "Vis",
+   "price": 4.19,
+   "was": 5.59,
+   "pct": 25,
+   "mechanism": "25% korting",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_7437626f3636503451426533376e445a67784a356367?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "417063",
@@ -787,17 +1320,17 @@
    "image": "https://static.ah.nl/dam/product/AHI_43545239393738363231?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "474625",
-   "title": "Almhof Choco met echte slagroom original",
-   "brand": "Almhof",
-   "unit": "180 g",
-   "category": "Zuivel, eieren",
-   "price": 1.19,
-   "was": 1.59,
+   "id": "140123",
+   "title": "Royal Club Tonic classic 0% suiker",
+   "brand": "Royal Club",
+   "unit": "1 l",
+   "category": "Frisdrank, sappen, water",
+   "price": 1.87,
+   "was": 2.49,
    "pct": 25,
-   "mechanism": "25% korting",
-   "until": "2026-12-20",
-   "image": "https://static.ah.nl/dam/product/AHI_776a516c356c6f4951744b6c4b64465677536d443851?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+   "mechanism": "2e Halve Prijs",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_7453747443496465543032434d753836715531473541?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "169184",
@@ -811,6 +1344,45 @@
    "mechanism": "2e Halve Prijs",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_79314d6b654f3969515443304231364c496e72513741?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "474625",
+   "title": "Almhof Choco met echte slagroom original",
+   "brand": "Almhof",
+   "unit": "180 g",
+   "category": "Zuivel, eieren",
+   "price": 1.19,
+   "was": 1.59,
+   "pct": 25,
+   "mechanism": "25% korting",
+   "until": "2026-12-20",
+   "image": "https://static.ah.nl/dam/product/AHI_776a516c356c6f4951744b6c4b64465677536d443851?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "457839",
+   "title": "Royal Club Ginger ale 0% suiker",
+   "brand": "Royal Club",
+   "unit": "1 l",
+   "category": "Frisdrank, sappen, water",
+   "price": 1.94,
+   "was": 2.59,
+   "pct": 25,
+   "mechanism": "2e Halve Prijs",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_4d3645725436564d5177474c30534d437446764e3441?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "163826",
+   "title": "Galbani Mozzarella mini",
+   "brand": "Galbani",
+   "unit": "260 g",
+   "category": "Kaas",
+   "price": 2.17,
+   "was": 2.89,
+   "pct": 25,
+   "mechanism": "25% korting",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_676f764a2d32706452492d7676726f5a68754d564c41?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "187533",
@@ -839,6 +1411,19 @@
    "image": "https://static.ah.nl/dam/product/AHI_505342504d765551515f53725147386b434e525a6767?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
+   "id": "413082",
+   "title": "AH Biologisch Medjoul dadels",
+   "brand": "AH Biologisch",
+   "unit": "225 g",
+   "category": "Fruit, verse sappen",
+   "price": 3.29,
+   "was": 4.39,
+   "pct": 25,
+   "mechanism": "25% korting",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_4354523130303731363038?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
    "id": "46529",
    "title": "Pickwick Spices winter glow zwarte thee",
    "brand": "Pickwick",
@@ -850,6 +1435,19 @@
    "mechanism": "25% korting",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_4354523130303430323636?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "51335",
+   "title": "AH Zalmfilet",
+   "brand": "AH",
+   "unit": "ca. 310 g",
+   "category": "Vis",
+   "price": 7.49,
+   "was": 9.99,
+   "pct": 25,
+   "mechanism": "25% korting",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_654d723536436373546f5735776b4b4154334e744567?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "486703",
@@ -878,6 +1476,19 @@
    "image": "https://static.ah.nl/dam/product/AHI_484b4750796d43435356616c444c2d5f345657526a51?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
+   "id": "607360",
+   "title": "Blue Band Vloeibaar voordeelpak",
+   "brand": "Blue Band",
+   "unit": "0,7 l",
+   "category": "Zuivel, eieren",
+   "price": 2.62,
+   "was": 3.49,
+   "pct": 25,
+   "mechanism": "25% korting",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_44676b374a6a4e6354653250414144556f3372486841?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
    "id": "63842",
    "title": "Almhof Roomyoghurt perzik maracuja",
    "brand": "Almhof",
@@ -904,17 +1515,17 @@
    "image": "https://static.ah.nl/dam/product/AHI_794d7669465a62685468716849427a486e396c6f5577?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "563343",
-   "title": "AH Pancetta blokjes",
-   "brand": "AH",
-   "unit": "100 g",
-   "category": "Vlees",
-   "price": 1.94,
-   "was": 2.59,
+   "id": "222828",
+   "title": "Tripel Karmeliet Bier",
+   "brand": "Tripel Karmeliet",
+   "unit": "0,75 l",
+   "category": "Bier, wijn, aperitieven",
+   "price": 4.99,
+   "was": 6.65,
    "pct": 25,
-   "mechanism": "2e Halve Prijs",
-   "until": "2026-12-20",
-   "image": "https://static.ah.nl/dam/product/AHI_4354523130313834393134?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+   "mechanism": "25% korting",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_6130424167794f6553695774586854385a5f786b5a41?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "449847",
@@ -930,6 +1541,32 @@
    "image": "https://static.ah.nl/dam/product/AHI_4354523130303832303336?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
+   "id": "563343",
+   "title": "AH Pancetta blokjes",
+   "brand": "AH",
+   "unit": "100 g",
+   "category": "Vlees",
+   "price": 1.94,
+   "was": 2.59,
+   "pct": 25,
+   "mechanism": "2e Halve Prijs",
+   "until": "2026-12-20",
+   "image": "https://static.ah.nl/dam/product/AHI_4354523130313834393134?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "214660",
+   "title": "Croma Bakken en braden voordeelfles",
+   "brand": "Croma",
+   "unit": "0,75 l",
+   "category": "Zuivel, eieren",
+   "price": 3.74,
+   "was": 4.99,
+   "pct": 25,
+   "mechanism": "25% korting",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_2d6a47692d503770534d4f704e75384b364a58635041?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
    "id": "482639",
    "title": "Grange de Malivet Chardonnay wooded",
    "brand": "Grange de Malivet",
@@ -941,45 +1578,6 @@
    "mechanism": "25% korting",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_4354523130313837303236?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
-   "id": "33721",
-   "title": "Almhof Volle kwark vanille",
-   "brand": "Almhof",
-   "unit": "500 g",
-   "category": "Zuivel, eieren",
-   "price": 2.24,
-   "was": 2.99,
-   "pct": 25,
-   "mechanism": "25% korting",
-   "until": "2026-12-20",
-   "image": "https://static.ah.nl/dam/product/AHI_546e56676376676b5330695475492d304b644d314b77?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
-   "id": "519526",
-   "title": "AH Terra Plantaardige spekjes",
-   "brand": "AH Terra",
-   "unit": "175 g",
-   "category": "Vlees",
-   "price": 1.42,
-   "was": 1.89,
-   "pct": 25,
-   "mechanism": "2e Halve Prijs",
-   "until": "2026-12-20",
-   "image": "https://static.ah.nl/dam/product/AHI_675f56345650757a525047436f6166414c744b666677?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
-   "id": "419867",
-   "title": "Almhof Volle kwark aardbei",
-   "brand": "Almhof",
-   "unit": "500 g",
-   "category": "Zuivel, eieren",
-   "price": 2.24,
-   "was": 2.99,
-   "pct": 25,
-   "mechanism": "25% korting",
-   "until": "2026-12-20",
-   "image": "https://static.ah.nl/dam/product/AHI_2d63444f747030385365474175656158685179517741?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "173815",
@@ -995,6 +1593,58 @@
    "image": "https://static.ah.nl/dam/product/AHI_46514c526d5339465259715637524866317837457041?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
+   "id": "519526",
+   "title": "AH Terra Plantaardige spekjes",
+   "brand": "AH Terra",
+   "unit": "175 g",
+   "category": "Vlees",
+   "price": 1.42,
+   "was": 1.89,
+   "pct": 25,
+   "mechanism": "2e Halve Prijs",
+   "until": "2026-12-20",
+   "image": "https://static.ah.nl/dam/product/AHI_675f56345650757a525047436f6166414c744b666677?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "168583",
+   "title": "Galbani Mozzarella maxi",
+   "brand": "Galbani",
+   "unit": "385 g",
+   "category": "Kaas",
+   "price": 2.24,
+   "was": 2.99,
+   "pct": 25,
+   "mechanism": "25% korting",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_37546e2d573746315363653769332d3366514a763751?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "214658",
+   "title": "Croma Bakken en braden",
+   "brand": "Croma",
+   "unit": "450 ml",
+   "category": "Zuivel, eieren",
+   "price": 2.96,
+   "was": 3.95,
+   "pct": 25,
+   "mechanism": "25% korting",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_696767774c5073795339793730645179743534727077?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "33721",
+   "title": "Almhof Volle kwark vanille",
+   "brand": "Almhof",
+   "unit": "500 g",
+   "category": "Zuivel, eieren",
+   "price": 2.24,
+   "was": 2.99,
+   "pct": 25,
+   "mechanism": "25% korting",
+   "until": "2026-12-20",
+   "image": "https://static.ah.nl/dam/product/AHI_546e56676376676b5330695475492d304b644d314b77?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
    "id": "384052",
    "title": "Almhof Hoekje choco balls naturel yoghurt",
    "brand": "Almhof",
@@ -1006,6 +1656,32 @@
    "mechanism": "25% korting",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_4354523130303239383833?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "419867",
+   "title": "Almhof Volle kwark aardbei",
+   "brand": "Almhof",
+   "unit": "500 g",
+   "category": "Zuivel, eieren",
+   "price": 2.24,
+   "was": 2.99,
+   "pct": 25,
+   "mechanism": "25% korting",
+   "until": "2026-12-20",
+   "image": "https://static.ah.nl/dam/product/AHI_2d63444f747030385365474175656158685179517741?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "67896",
+   "title": "AH Handsinaasappelen",
+   "brand": "AH",
+   "unit": "2 kg",
+   "category": "Fruit, verse sappen",
+   "price": 2.5,
+   "was": 3.29,
+   "pct": 24,
+   "mechanism": "2 voor 4.99",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_43545239393438313537?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "490796",
@@ -1060,6 +1736,32 @@
    "image": "https://static.ah.nl/dam/product/AHI_43495053427952655339754137373864664338704d51?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
+   "id": "429777",
+   "title": "Campina Magere milde kwark naturel voordeelpak",
+   "brand": "Campina",
+   "unit": "1 kg",
+   "category": "Zuivel, eieren",
+   "price": 2.75,
+   "was": 3.59,
+   "pct": 23,
+   "mechanism": "VOOR 2.75",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_625161764a584e7754797165433377614b3732396767?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "469187",
+   "title": "Campina Griekse stijl yoghurt",
+   "brand": "Campina",
+   "unit": "1 kg",
+   "category": "Zuivel, eieren",
+   "price": 2.75,
+   "was": 3.59,
+   "pct": 23,
+   "mechanism": "VOOR 2.75",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_7976634356517165545861654a4e6453753255397467?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
    "id": "531875",
    "title": "AH Scharrel krokante kipfiletschnitzel",
    "brand": "AH",
@@ -1071,6 +1773,19 @@
    "mechanism": "2 voor 5.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_4e4d714574326a3951552d56686c49694f535a626e67?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "370447",
+   "title": "AH Filet americain",
+   "brand": "AH",
+   "unit": "150 g",
+   "category": "Vleeswaren",
+   "price": 2.49,
+   "was": 3.19,
+   "pct": 22,
+   "mechanism": "VOOR 2.49",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_4354523130313433323539?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "613281",
@@ -1125,6 +1840,19 @@
    "image": "https://static.ah.nl/dam/product/AHI_516a467063493033516a6541375042386b5036796767?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
+   "id": "498204",
+   "title": "Campina Yoghurt Griekse stijl 2%",
+   "brand": "Campina",
+   "unit": "1 kg",
+   "category": "Zuivel, eieren",
+   "price": 2.75,
+   "was": 3.49,
+   "pct": 21,
+   "mechanism": "VOOR 2.75",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_6232584e37365333525a4b4976474d5f41566f655a41?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
    "id": "129242",
    "title": "AH Groene kiwi's",
    "brand": "AH",
@@ -1164,6 +1892,58 @@
    "image": "https://static.ah.nl/dam/product/AHI_38477749434a6c4953656d5a44384675503056477751?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
+   "id": "161329",
+   "title": "Fanta Orange zero sugar",
+   "brand": "Fanta",
+   "unit": "1,5 l",
+   "category": "Frisdrank, sappen, water",
+   "price": 2.25,
+   "was": 2.69,
+   "pct": 17,
+   "mechanism": "2 voor 4.49",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_354f4d68454d4e41527079717079764f473247373451?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "2803",
+   "title": "Fanta Orange",
+   "brand": "Fanta",
+   "unit": "1,5 l",
+   "category": "Frisdrank, sappen, water",
+   "price": 2.25,
+   "was": 2.69,
+   "pct": 17,
+   "mechanism": "2 voor 4.49",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_42774e6b554a656554424f3569453254384672467467?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "553873",
+   "title": "Sprite Zero sugar lemon-lime",
+   "brand": "Sprite",
+   "unit": "1,5 l",
+   "category": "Frisdrank, sappen, water",
+   "price": 2.25,
+   "was": 2.69,
+   "pct": 17,
+   "mechanism": "2 voor 4.49",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_4a452d5254753771524b4f5f4e3237376c6c44775967?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "67739",
+   "title": "AH Biologisch Cherrytomaten",
+   "brand": "AH Biologisch",
+   "unit": "250 g",
+   "category": "Groente, aardappelen",
+   "price": 2.5,
+   "was": 2.99,
+   "pct": 17,
+   "mechanism": "2 voor 4.99",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_43545239393331333339?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
    "id": "561719",
    "title": "AH Ginger power verse gember appel citroen",
    "brand": "AH",
@@ -1201,19 +1981,6 @@
    "mechanism": "2 voor 5.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_43545236393638333132?revLabel=3&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
-   "id": "571711",
-   "title": "AH Ananas zonder kroon",
-   "brand": "AH",
-   "unit": "per stuk",
-   "category": "Fruit, verse sappen",
-   "price": 2.0,
-   "was": 2.39,
-   "pct": 16,
-   "mechanism": "2 voor 4.00",
-   "until": "2026-12-20",
-   "image": "https://static.ah.nl/dam/product/AHI_764144494a77423252764f514b676d654d7a6d746351?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "601303",
@@ -1290,7 +2057,7 @@
    "was": 3.59,
    "pct": 16,
    "mechanism": "2 voor 6.00",
-   "until": "2026-12-20",
+   "until": "2026-12-27",
    "image": "https://static.ah.nl/dam/product/AHI_6670335236713763545f6d3268644b57486b456b5777?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
@@ -1331,6 +2098,19 @@
    "mechanism": "15% korting",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_76634d51614b777751792d35694a30695076614f7941?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "389076",
+   "title": "AH Biologisch Trostomaten",
+   "brand": "AH Biologisch",
+   "unit": "500 g",
+   "category": "Groente, aardappelen",
+   "price": 2.5,
+   "was": 2.89,
+   "pct": 14,
+   "mechanism": "2 voor 4.99",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_4354523130303433393630?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "2601",
@@ -1385,6 +2165,32 @@
    "image": "https://static.ah.nl/dam/product/AHI_66667448393941685341694c736a5342796f66317477?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
+   "id": "595094",
+   "title": "AH Toiletpapier zacht 4-laags 12=18 rollen",
+   "brand": "AH",
+   "unit": "12 stuks",
+   "category": "Huishouden",
+   "price": 6.99,
+   "was": 7.99,
+   "pct": 13,
+   "mechanism": "VOOR 6.99",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_4354523130313532323930?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "130191",
+   "title": "AH Gerookte zalm",
+   "brand": "AH",
+   "unit": "100 g",
+   "category": "Vis",
+   "price": 3.99,
+   "was": 4.59,
+   "pct": 13,
+   "mechanism": "VOOR 3.99",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_4166377766774b6751732d43305a544d5f596a415867?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
    "id": "595323",
    "title": "Chiquita Ready to eat bananen",
    "brand": "Chiquita",
@@ -1409,6 +2215,32 @@
    "mechanism": "2 voor 3.50",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_304145397136755a51534f364875663168596a413841?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "458411",
+   "title": "AH Biologisch Robuust volkoren stokbrood",
+   "brand": "AH Biologisch",
+   "unit": "per stuk",
+   "category": "Bakkerij",
+   "price": 1.75,
+   "was": 1.99,
+   "pct": 12,
+   "mechanism": "2 voor 3.50",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_4354523130313136373131?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "523366",
+   "title": "AH Biologisch Robuust wit stokbrood",
+   "brand": "AH Biologisch",
+   "unit": "250 g",
+   "category": "Bakkerij",
+   "price": 1.75,
+   "was": 1.99,
+   "pct": 12,
+   "mechanism": "2 voor 3.50",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_4354523130313136373734?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "232017",
@@ -1539,6 +2371,19 @@
    "mechanism": "10% Gall & Gall Kaartkorting",
    "until": null,
    "image": "https://static.ah.nl/dam/product/AHI_4354523130313832363536?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "96271",
+   "title": "AH Perssinaasappelen",
+   "brand": "AH",
+   "unit": "2 kg",
+   "category": "Fruit, verse sappen",
+   "price": 2.5,
+   "was": 2.75,
+   "pct": 9,
+   "mechanism": "2 voor 4.99",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_43545239393438313636?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "230456",

@@ -1,9 +1,9 @@
 {
  "store": "Aldi",
- "fetched": "2026-12-17T04:56:01+00:00",
+ "fetched": "2026-12-18T04:55:49+00:00",
  "week": 51,
  "validUntil": "2026-12-20",
- "count": 42,
+ "count": 48,
  "deals": [
   {
    "id": "1208216",
@@ -16,7 +16,7 @@
    "pct": 53,
    "mechanism": "-52%",
    "until": "2026-12-20",
-   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/ggn-certified-farming/GGN.png"
+   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/piktogram-(aldi-internal)/07-freezer/Koeling.png"
   },
   {
    "id": "1204491",
@@ -29,7 +29,7 @@
    "pct": 49,
    "mechanism": "-49%",
    "until": "2026-12-20",
-   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/planet-proof/Planetproof.png"
+   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1204491_Main_CMS_3_nl_nl_boerenkool_CW01_2024.png"
   },
   {
    "id": "1216090",
@@ -81,7 +81,7 @@
    "pct": 43,
    "mechanism": "TOT -43%",
    "until": "2026-12-20",
-   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Variant_1211365_1_Main_CMS_1_nl_nl_extra_magere_rookworst_CW01_2024.png"
+   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/animal-welfare/1_BLK.png"
   },
   {
    "id": "91223928",
@@ -107,7 +107,7 @@
    "pct": 42,
    "mechanism": "TOT -41%",
    "until": "2026-12-20",
-   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Variant_1240409_1_Main_CMS_4_nl_nl_roomijs_CW01_2024.png"
+   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Variant_1225324_1_Main_CMS_4_nl_nl_twee_smaken_chocolade_roomijs_CW01_2024.png"
   },
   {
    "id": "1219371",
@@ -133,7 +133,7 @@
    "pct": 37,
    "mechanism": "-37%",
    "until": "2026-12-20",
-   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Variant_1236799_1_Main_CMS_1_nl_nl_goudband_CW01_2024.png"
+   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91236194_Main_CMS_1_nl_nl_halvamel_of_goudband_CW01_2024.png"
   },
   {
    "id": "1220525",
@@ -159,7 +159,7 @@
    "pct": 33,
    "mechanism": "2 VOOR",
    "until": "2026-12-20",
-   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/piktogram-(aldi-internal)/07-freezer/Koeling.png"
+   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1218677_Main_CMS_6_nl_nl_rijstdessert_vanillesmaak_CW01_2024.png"
   },
   {
    "id": "1226177",
@@ -185,7 +185,7 @@
    "pct": 29,
    "mechanism": "OP=OP",
    "until": "2026-12-20",
-   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91216583_Main_CMS_5_nl_nl_koffiecapsules_CW01_2024.png"
+   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/rainforest/Rainforest_Alliance.png"
   },
   {
    "id": "91224513",
@@ -198,7 +198,7 @@
    "pct": 28,
    "mechanism": "TOT -27%",
    "until": "2026-12-20",
-   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Variant_1237400_1_Main_CMS_3_nl_nl_babi_pangang_CW01_2024.png"
+   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91224513_Main_CMS_1_nl_nl_aziatische_maaltijd_CW01_2024.png"
   },
   {
    "id": "91216368",
@@ -227,6 +227,19 @@
    "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1223987_Main_CMS_1_nl_nl_extra_strong_10_CW01_2024.png"
   },
   {
+   "id": "91206626",
+   "title": "Grillworst naturel of met kaas",
+   "brand": "",
+   "unit": "150 g",
+   "category": "Overig",
+   "price": 1.38,
+   "was": 1.85,
+   "pct": 25,
+   "mechanism": "TOT -25%",
+   "until": "2026-12-20",
+   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/piktogram-(aldi-internal)/07-freezer/Koeling.png"
+  },
+  {
    "id": "91215603",
    "title": "Mini-crackers",
    "brand": "Lu",
@@ -237,7 +250,7 @@
    "pct": 25,
    "mechanism": "-25%",
    "until": "2026-12-20",
-   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Variant_1213141_1_Main_CMS_5_nl_nl_mini_crackers_CW01_2024.png"
+   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91215603_Main_CMS_2_nl_nl_mini_crackers_CW01_2024.png"
   },
   {
    "id": "91225913",
@@ -250,7 +263,7 @@
    "pct": 25,
    "mechanism": "TOT -25%",
    "until": "2026-12-20",
-   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_91225913_Main_CMS_2_nl_nl_halvarine_of_goede_start_CW01_2024.png"
+   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Variant_1219828_1_Main_CMS_1_nl_nl_goede_start_CW01_2024.png"
   },
   {
    "id": "1226114",
@@ -263,7 +276,7 @@
    "pct": 24,
    "mechanism": "-24%",
    "until": "2026-12-20",
-   "image": "https://prd.an-pcm.com/dam/products/Nederland/Producten/2026/WK50/Product_1226114_Main_CMS_5_nl_nl_goudse_kaasplakken_48_jong_belegen_CW01_2024.png"
+   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/piktogram-(aldi-internal)/07-freezer/Koeling.png"
   },
   {
    "id": "91218003",
@@ -276,7 +289,7 @@
    "pct": 24,
    "mechanism": "3 VOOR",
    "until": "2026-12-20",
-   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Variant_1203192_1_Main_CMS_6_nl_nl_mario_collina_pinot_grigio_delle_venezie_CW01_2024.png"
+   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Variant_1220301_1_Main_CMS_7_nl_nl_castillo_mayor_gran_reserva_CW01_2024.png"
   },
   {
    "id": "91236689",
@@ -289,7 +302,7 @@
    "pct": 24,
    "mechanism": "-24%",
    "until": "2026-12-20",
-   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Variant_1236689_1_Main_CMS_2_nl_nl_salami_pralinen_CW01_2024.png"
+   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Variant_1219669_1_Main_CMS_8_nl_nl_salami_piccolini_CW01_2024.png"
   },
   {
    "id": "91244677",
@@ -302,7 +315,20 @@
    "pct": 24,
    "mechanism": "-24%",
    "until": "2026-12-31",
-   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Variant_1244677_1_Main_CMS_1_nl_nl_luxe_sap_appel_aardbei_CW01_2024.png"
+   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/piktogram-(aldi-internal)/07-freezer/Koeling.png"
+  },
+  {
+   "id": "1202944",
+   "title": "Verse friet",
+   "brand": "Daylicious",
+   "unit": "700 g",
+   "category": "Aardappels, groente en fruit",
+   "price": 1.29,
+   "was": 1.67,
+   "pct": 23,
+   "mechanism": "-22%",
+   "until": "2026-12-20",
+   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1202944_Main_CMS_2_nl_nl_verse_friet_CW01_2024.png"
   },
   {
    "id": "1205837",
@@ -315,7 +341,7 @@
    "pct": 23,
    "mechanism": "-22%",
    "until": "2026-12-20",
-   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1205837_Main_CMS_4_nl_nl_ontbijtspek_CW01_2024.png"
+   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/piktogram-(aldi-internal)/07-freezer/Koeling.png"
   },
   {
    "id": "1241057",
@@ -344,6 +370,19 @@
    "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1219722_Main_CMS_6_nl_nl_eetrijpe_mango_CW01_2024.png"
   },
   {
+   "id": "91229109",
+   "title": "Vers sap",
+   "brand": "Rio D'Oro",
+   "unit": "500 ml",
+   "category": "Overig",
+   "price": 1.79,
+   "was": 2.29,
+   "pct": 22,
+   "mechanism": "TOT -21%",
+   "until": "2026-12-20",
+   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Variant_91229109_1_Main_CMS_1_nl_nl_vers_sap_CW01_2024.png"
+  },
+  {
    "id": "1202802",
    "title": "Reuze rozijnenbollen",
    "brand": "",
@@ -354,7 +393,7 @@
    "pct": 21,
    "mechanism": "-21%",
    "until": "2026-12-20",
-   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Variant_1202802_1_Main_CMS_4_nl_nl_reuze_rozijnenbollen_CW01_2024.png"
+   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1202802_Main_CMS_3_nl_nl_reuze_rozijnenbollen_CW01_2024.png"
   },
   {
    "id": "1210945",
@@ -380,14 +419,27 @@
    "pct": 20,
    "mechanism": "-20%",
    "until": "2026-12-22",
-   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/planet-proof/Planetproof.png"
+   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1212610_Main_CMS_5_nl_nl_stoofperen_CW01_2024.png"
+  },
+  {
+   "id": "1237238",
+   "title": "Kabeljauwschnitzels",
+   "brand": "Golden Seafood",
+   "unit": "Inhoud: 2 stuks, 180 g",
+   "category": "Vlees, vis en vega",
+   "price": 1.59,
+   "was": 1.99,
+   "pct": 20,
+   "mechanism": "-20%",
+   "until": "2026-12-20",
+   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Variant_1237238_1_Main_CMS_2_nl_nl_kabeljauwschnitzels_CW01_2024.png"
   },
   {
    "id": "1237689",
    "title": "Vloeibare kattensnacks 12-pack",
    "brand": "Cachet",
    "unit": "12x16 g",
-   "category": "Huisdieren",
+   "category": "ALDI merken",
    "price": 2.59,
    "was": 3.25,
    "pct": 20,
@@ -406,7 +458,20 @@
    "pct": 20,
    "mechanism": "-20%",
    "until": "2026-12-20",
-   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1243977_Main_CMS_9_nl_nl_gran_reserva_of_jamon_serrano_CW01_2024.png"
+   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/piktogram-(aldi-internal)/07-freezer/Koeling.png"
+  },
+  {
+   "id": "1217946",
+   "title": "Rundersaucijzen",
+   "brand": "",
+   "unit": "Inhoud: 4 stuks, 400 g",
+   "category": "Vlees, vis en vega",
+   "price": 3.99,
+   "was": 4.94,
+   "pct": 19,
+   "mechanism": "-19%",
+   "until": "2026-12-20",
+   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1217946_Main_CMS_8_nl_nl_rundersaucijzen_CW01_2024.png"
   },
   {
    "id": "91230055",
@@ -432,7 +497,20 @@
    "pct": 18,
    "mechanism": "-18%",
    "until": "2026-12-20",
-   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1207993_Main_CMS_6_nl_nl_ijsdessert_CW01_2024.png"
+   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Variant_1207993_1_Main_CMS_1_nl_nl_ijsdessert_CW01_2024.png"
+  },
+  {
+   "id": "1219382",
+   "title": "Courgette",
+   "brand": "",
+   "unit": "Per stuk",
+   "category": "Aardappels, groente en fruit",
+   "price": 0.59,
+   "was": 0.72,
+   "pct": 18,
+   "mechanism": "-18%",
+   "until": "2026-12-20",
+   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1219382_Main_CMS_11_nl_nl_courgette_CW01_2024.png"
   },
   {
    "id": "1203862",
@@ -458,7 +536,7 @@
    "pct": 17,
    "mechanism": "-16%",
    "until": "2026-12-20",
-   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1204033_Main_CMS_17_nl_nl_appels_CW01_2024.png"
+   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Variant_1204033_1_Main_CMS_20_nl_nl_appels_CW01_2024.png"
   },
   {
    "id": "1219056",
@@ -484,7 +562,7 @@
    "pct": 16,
    "mechanism": "2 VOOR",
    "until": "2026-12-20",
-   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Variant_1200101_1_Main_CMS_3_nl_nl_melkchocolade_met_hazelnoten_CW01_2024.png"
+   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Variant_1200101_1_Main_CMS_3_nl_nl_pure_chocolade_met_hazelnoten_CW01_2024.png"
   },
   {
    "id": "1230303",
@@ -510,7 +588,7 @@
    "pct": 11,
    "mechanism": "",
    "until": "2026-12-20",
-   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Variant_1245045_1_Main_CMS_4_nl_nl_feestbrood_CW01_2024.png"
+   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK52/Product_1245045_Main_CMS_1_nl_nl_feestbrood_CW01_2024.png"
   },
   {
    "id": "1224122",
@@ -536,7 +614,7 @@
    "pct": 7,
    "mechanism": "-40 CENT",
    "until": "2026-12-20",
-   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/piktogram-(aldi-internal)/07-freezer/Koeling.png"
+   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Variant_1226445_1_Main_CMS_6_nl_nl_scharrelkippenbouten_CW01_2024.png"
   },
   {
    "id": "1234077",
@@ -549,7 +627,7 @@
    "pct": 4,
    "mechanism": "OP=OP",
    "until": "2026-12-20",
-   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/piktogram-(aldi-internal)/07-freezer/Koeling.png"
+   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2026/WK51/Product_1234077_Main_CMS_1_nl_nl_ravioloni_CW01_2024.png"
   }
  ]
 }
