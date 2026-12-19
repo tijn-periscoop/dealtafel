@@ -1,9 +1,9 @@
 {
  "store": "Dirk",
- "fetched": "2026-12-18T04:55:50+00:00",
+ "fetched": "2026-12-19T04:49:44+00:00",
  "week": 51,
  "validUntil": "2026-12-19",
- "count": 51,
+ "count": 52,
  "deals": [
   {
    "id": "01a2500e-c878-702a-9d4a-325f6d345681",
@@ -550,6 +550,19 @@
    "mechanism": "800 GRAM",
    "until": "2026-12-19",
    "image": "https://web-fileserver.dirk.nl/offers/c94d96bd-c9cd-4556-a73b-132784fd0989.png"
+  },
+  {
+   "id": "01a2500e-c878-7c23-8275-dda8b8221259",
+   "title": "De Vleeschmeesters Runderhamburgers",
+   "brand": "Vleeschmeesters",
+   "unit": "Pak 4 stuks.",
+   "category": "Vlees & vis",
+   "price": 3.99,
+   "was": 4.65,
+   "pct": 14,
+   "mechanism": "",
+   "until": "2026-12-19",
+   "image": "https://web-fileserver.dirk.nl/offers/69a48f97-be0d-4d36-9737-49a370999af2.png"
   },
   {
    "id": "01a2500e-c878-7399-810f-68a602ba358e",
