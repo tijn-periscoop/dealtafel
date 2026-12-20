@@ -1,9 +1,9 @@
 {
  "store": "Albert Heijn",
- "fetched": "2026-12-19T04:49:40+00:00",
+ "fetched": "2026-12-20T04:49:43+00:00",
  "week": 51,
  "validUntil": "2026-12-20",
- "count": 188,
+ "count": 189,
  "scope": "winkel",
  "deals": [
   {
@@ -18,6 +18,19 @@
    "mechanism": "100 GRAM VOOR 0.99",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_3456753975764b7352766d305968754b366f67537677?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "571447",
+   "title": "Dreft Platinum plus vaatwascapsules citroen",
+   "brand": "Dreft",
+   "unit": "19 stuks",
+   "category": "Huishouden",
+   "price": 6.0,
+   "was": 14.99,
+   "pct": 60,
+   "mechanism": "2e GRATIS",
+   "until": "2026-12-20",
+   "image": "https://static.ah.nl/dam/product/AHI_656150385933454b5234695248586b63785176645241?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "490856",
@@ -124,19 +137,6 @@
    "image": "https://static.ah.nl/dam/product/AHI_43545239383731393635?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "553430",
-   "title": "Prodent Cool mint tandpasta",
-   "brand": "Prodent",
-   "unit": "75 ml",
-   "category": "Drogisterij",
-   "price": 0.93,
-   "was": 1.85,
-   "pct": 50,
-   "mechanism": "1 + 1 gratis",
-   "until": "2026-12-27",
-   "image": "https://static.ah.nl/dam/product/AHI_53686c746f717070536b754b455a335f5370756d7077?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
    "id": "485577",
    "title": "DubbelFrisss 1Kcal Appel & perzik",
    "brand": "DubbelFrisss",
@@ -148,6 +148,19 @@
    "mechanism": "1 + 1 gratis",
    "until": "2026-12-27",
    "image": "https://static.ah.nl/dam/product/AHI_576f59356f2d68625334715845554f2d616e5a365941?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "553430",
+   "title": "Prodent Cool mint tandpasta",
+   "brand": "Prodent",
+   "unit": "75 ml",
+   "category": "Drogisterij",
+   "price": 0.93,
+   "was": 1.85,
+   "pct": 50,
+   "mechanism": "1 + 1 gratis",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_53686c746f717070536b754b455a335f5370756d7077?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "457645",
@@ -215,17 +228,17 @@
    "image": "https://static.ah.nl/dam/product/AHI_4354523130303534323034?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "124423",
-   "title": "Perla Huisblends Classic koffiepads",
-   "brand": "Perla Huisblends",
-   "unit": "36 stuks",
-   "category": "Koffie, thee",
-   "price": 2.9,
-   "was": 5.79,
+   "id": "628376",
+   "title": "AH Excellent Gerookte zalm gvp",
+   "brand": "AH Excellent",
+   "unit": "300 g",
+   "category": "Vis",
+   "price": 5.99,
+   "was": 11.99,
    "pct": 50,
-   "mechanism": "1 + 1 gratis",
-   "until": "2026-12-27",
-   "image": "https://static.ah.nl/dam/product/AHI_32424c594f72642d546643666b746c41374951504c41?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+   "mechanism": "50% korting",
+   "until": "2026-12-20",
+   "image": "https://static.ah.nl/dam/product/AHI_4d42474c3633582d5249327a51456b6771596b684e67?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "171156",
@@ -239,6 +252,19 @@
    "mechanism": "1 + 1 gratis",
    "until": "2026-12-27",
    "image": "https://static.ah.nl/dam/product/AHI_43545239363339353235?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "124423",
+   "title": "Perla Huisblends Classic koffiepads",
+   "brand": "Perla Huisblends",
+   "unit": "36 stuks",
+   "category": "Koffie, thee",
+   "price": 2.9,
+   "was": 5.79,
+   "pct": 50,
+   "mechanism": "1 + 1 gratis",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_32424c594f72642d546643666b746c41374951504c41?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "166519",
@@ -265,19 +291,6 @@
    "mechanism": "1 + 1 gratis",
    "until": "2026-12-27",
    "image": "https://static.ah.nl/dam/product/AHI_7979314267564475527536676a333872303731764f51?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
-   "id": "590306",
-   "title": "AH Liefde & Passie Biologisch OerDesem blond gesneden",
-   "brand": "AH Liefde & Passie",
-   "unit": "per stuk",
-   "category": "Bakkerij",
-   "price": 1.65,
-   "was": 3.29,
-   "pct": 50,
-   "mechanism": "1 + 1 gratis",
-   "until": "2026-12-27",
-   "image": "https://static.ah.nl/dam/product/AHI_2d5f4b5756464c395368754e775263796564716b6341?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "197177",
@@ -340,7 +353,7 @@
    "price": 2.0,
    "was": 3.45,
    "pct": 42,
-   "mechanism": "2 voor 3.99",
+   "mechanism": "2 VOOR 3.99",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_794b557959374d55515479776339343751714c377151?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -418,7 +431,7 @@
    "price": 1.5,
    "was": 2.49,
    "pct": 40,
-   "mechanism": "2 voor 3.00",
+   "mechanism": "2 VOOR 3.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_6a5475372d4d583151697554636d6f725046562d3477?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -431,7 +444,7 @@
    "price": 2.0,
    "was": 3.29,
    "pct": 39,
-   "mechanism": "2 voor 3.99",
+   "mechanism": "2 VOOR 3.99",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_43545239393033383533?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -470,7 +483,7 @@
    "price": 2.0,
    "was": 3.19,
    "pct": 37,
-   "mechanism": "2 voor 3.99",
+   "mechanism": "2 VOOR 3.99",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_4470466e4a325871542d4b79512d4f3945486b4a4e41?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -483,7 +496,7 @@
    "price": 2.0,
    "was": 3.19,
    "pct": 37,
-   "mechanism": "2 voor 3.99",
+   "mechanism": "2 VOOR 3.99",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_4d686a784a58446b5338714c3564556d6a6573774467?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -496,7 +509,7 @@
    "price": 1.67,
    "was": 2.59,
    "pct": 36,
-   "mechanism": "3 voor 5.00",
+   "mechanism": "3 VOOR 5.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_43545239393435353130?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -509,7 +522,7 @@
    "price": 1.67,
    "was": 2.59,
    "pct": 36,
-   "mechanism": "3 voor 5.00",
+   "mechanism": "3 VOOR 5.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_43545239393435343839?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -613,7 +626,7 @@
    "price": 2.5,
    "was": 3.79,
    "pct": 34,
-   "mechanism": "2 voor 4.99",
+   "mechanism": "2 VOOR 4.99",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_6a764646564839495443715f4b7a676d5f725f476367?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -626,7 +639,7 @@
    "price": 1.0,
    "was": 1.49,
    "pct": 33,
-   "mechanism": "3 voor 2.99",
+   "mechanism": "3 VOOR 2.99",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_65667643744f624252722d5a38426563756a53376a41?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -639,7 +652,7 @@
    "price": 1.66,
    "was": 2.49,
    "pct": 33,
-   "mechanism": "2 + 1 gratis",
+   "mechanism": "2 + 1 GRATIS",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_77584475484c4530524d367745594268706c77746867?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -652,7 +665,7 @@
    "price": 1.83,
    "was": 2.75,
    "pct": 33,
-   "mechanism": "2 + 1 gratis",
+   "mechanism": "2 + 1 GRATIS",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_4c5a544349317863545475665f565963436556533577?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -665,7 +678,7 @@
    "price": 1.79,
    "was": 2.69,
    "pct": 33,
-   "mechanism": "2 + 1 gratis",
+   "mechanism": "2 + 1 GRATIS",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_2d4e456e6c6e555752496d755630414e435232485451?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -704,9 +717,22 @@
    "price": 1.53,
    "was": 2.29,
    "pct": 33,
-   "mechanism": "2 + 1 gratis",
+   "mechanism": "2 + 1 GRATIS",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_43545239393430323333?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "477910",
+   "title": "AH Clemont rouge 60+",
+   "brand": "AH",
+   "unit": "150 g",
+   "category": "Kaas",
+   "price": 2.0,
+   "was": 2.99,
+   "pct": 33,
+   "mechanism": "3 VOOR 6.00",
+   "until": "2026-12-20",
+   "image": "https://static.ah.nl/dam/product/AHI_77664453584d4a45516c69525f3254314d64304e6f77?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "436053",
@@ -722,19 +748,6 @@
    "image": "https://static.ah.nl/dam/product/AHI_50614444535252665247756251666f6e373852792d51?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "477910",
-   "title": "AH Clemont rouge 60+",
-   "brand": "AH",
-   "unit": "150 g",
-   "category": "Kaas",
-   "price": 2.0,
-   "was": 2.99,
-   "pct": 33,
-   "mechanism": "3 voor 6.00",
-   "until": "2026-12-20",
-   "image": "https://static.ah.nl/dam/product/AHI_77664453584d4a45516c69525f3254314d64304e6f77?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
    "id": "209792",
    "title": "Chocomel Vol voordeelpak",
    "brand": "Chocomel",
@@ -743,7 +756,7 @@
    "price": 2.33,
    "was": 3.49,
    "pct": 33,
-   "mechanism": "2 + 1 gratis",
+   "mechanism": "2 + 1 GRATIS",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_624e7734706e4c71544e65766c4466654f5a59626441?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -756,7 +769,7 @@
    "price": 1.67,
    "was": 2.49,
    "pct": 33,
-   "mechanism": "3 voor 5.00",
+   "mechanism": "3 VOOR 5.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_43545239393431383633?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -769,7 +782,7 @@
    "price": 1.66,
    "was": 2.49,
    "pct": 33,
-   "mechanism": "2 + 1 gratis",
+   "mechanism": "2 + 1 GRATIS",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_43545239393430323334?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -782,7 +795,7 @@
    "price": 2.5,
    "was": 3.69,
    "pct": 32,
-   "mechanism": "2 voor 4.99",
+   "mechanism": "2 VOOR 4.99",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_7853717675676c5f525f6d7a684153474e7872374577?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -808,7 +821,7 @@
    "price": 2.5,
    "was": 3.69,
    "pct": 32,
-   "mechanism": "2 voor 4.99",
+   "mechanism": "2 VOOR 4.99",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_423545465936554453466d3466357337453967525351?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -821,7 +834,7 @@
    "price": 2.5,
    "was": 3.69,
    "pct": 32,
-   "mechanism": "2 voor 4.99",
+   "mechanism": "2 VOOR 4.99",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_4535665972754c76545a3241655a465a4a4a7a583151?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -834,7 +847,7 @@
    "price": 2.75,
    "was": 3.99,
    "pct": 31,
-   "mechanism": "2 voor 5.50",
+   "mechanism": "2 VOOR 5.50",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_45624570774339785262714976566f47484947324577?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -847,7 +860,7 @@
    "price": 1.75,
    "was": 2.49,
    "pct": 30,
-   "mechanism": "2 voor 3.49",
+   "mechanism": "2 VOOR 3.49",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_6d766b784330594b5341694661706f474677696c3041?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -860,7 +873,7 @@
    "price": 1.75,
    "was": 2.49,
    "pct": 30,
-   "mechanism": "2 voor 3.49",
+   "mechanism": "2 VOOR 3.49",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_686a7768546f756a52647537476e706d6d755f736a41?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -873,7 +886,7 @@
    "price": 1.75,
    "was": 2.49,
    "pct": 30,
-   "mechanism": "2 voor 3.49",
+   "mechanism": "2 VOOR 3.49",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_5a6a34556c4d4b39536f6157646d4152574630643951?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -938,7 +951,7 @@
    "price": 2.0,
    "was": 2.85,
    "pct": 30,
-   "mechanism": "2 voor 3.99",
+   "mechanism": "2 VOOR 3.99",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_4354523130313930393437?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -951,7 +964,7 @@
    "price": 1.75,
    "was": 2.49,
    "pct": 30,
-   "mechanism": "2 voor 3.50",
+   "mechanism": "2 VOOR 3.50",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_43545239383630353530?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -1003,7 +1016,7 @@
    "price": 2.5,
    "was": 3.49,
    "pct": 28,
-   "mechanism": "2 voor 5.00",
+   "mechanism": "2 VOOR 5.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_7562485351703436522d57674c637744583465446267?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -1016,7 +1029,7 @@
    "price": 1.67,
    "was": 2.29,
    "pct": 27,
-   "mechanism": "3 voor 5.00",
+   "mechanism": "3 VOOR 5.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_43545239393430323031?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -1029,7 +1042,7 @@
    "price": 1.67,
    "was": 2.29,
    "pct": 27,
-   "mechanism": "3 voor 5.00",
+   "mechanism": "3 VOOR 5.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_4354523130303433393637?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -1042,7 +1055,7 @@
    "price": 1.67,
    "was": 2.29,
    "pct": 27,
-   "mechanism": "3 voor 5.00",
+   "mechanism": "3 VOOR 5.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_43545239393430323036?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -1055,7 +1068,7 @@
    "price": 1.67,
    "was": 2.29,
    "pct": 27,
-   "mechanism": "3 voor 5.00",
+   "mechanism": "3 VOOR 5.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_396b6e664a536e6b54415358594e5632646b6c6b3951?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -1068,7 +1081,7 @@
    "price": 2.0,
    "was": 2.75,
    "pct": 27,
-   "mechanism": "3 voor 6.00",
+   "mechanism": "3 VOOR 6.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_54706e5f63704a5954706d70586a53724d4e4c727551?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -1094,7 +1107,7 @@
    "price": 3.69,
    "was": 4.99,
    "pct": 26,
-   "mechanism": "voor 3.69",
+   "mechanism": "VOOR 3.69",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_43545239383832393636?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -1107,7 +1120,7 @@
    "price": 2.5,
    "was": 3.39,
    "pct": 26,
-   "mechanism": "2 voor 5.00",
+   "mechanism": "2 VOOR 5.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_67624956494633555370755a66496f39424a2d547067?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -1120,7 +1133,7 @@
    "price": 2.5,
    "was": 3.39,
    "pct": 26,
-   "mechanism": "2 voor 5.00",
+   "mechanism": "2 VOOR 5.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_384a4d7071325a61534d472d76797449624f4c597051?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -1133,7 +1146,7 @@
    "price": 1.25,
    "was": 1.69,
    "pct": 26,
-   "mechanism": "2 voor 2.50",
+   "mechanism": "2 VOOR 2.50",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_34326576415f433352714b5352457656396c53473341?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -1229,17 +1242,17 @@
    "image": "https://static.ah.nl/dam/product/AHI_4354523130303739303432?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "571711",
-   "title": "AH Ananas zonder kroon",
-   "brand": "AH",
-   "unit": "per stuk",
-   "category": "Fruit, verse sappen",
-   "price": 1.79,
-   "was": 2.39,
+   "id": "447316",
+   "title": "AH Excellent Feest stolletje",
+   "brand": "AH Excellent",
+   "unit": "100 g",
+   "category": "Kerst",
+   "price": 0.59,
+   "was": 0.79,
    "pct": 25,
-   "mechanism": "25% KORTING",
-   "until": "2026-12-27",
-   "image": "https://static.ah.nl/dam/product/AHI_764144494a77423252764f514b676d654d7a6d746351?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+   "mechanism": "3 + 1 GRATIS",
+   "until": "2026-12-20",
+   "image": "https://static.ah.nl/dam/product/AHI_4354523130313835383033?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "140130",
@@ -1255,17 +1268,17 @@
    "image": "https://static.ah.nl/dam/product/AHI_4354523130303034393635?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "447316",
-   "title": "AH Excellent Feest stolletje",
-   "brand": "AH Excellent",
-   "unit": "100 g",
-   "category": "Kerst",
-   "price": 0.59,
-   "was": 0.79,
+   "id": "571711",
+   "title": "AH Ananas zonder kroon",
+   "brand": "AH",
+   "unit": "per stuk",
+   "category": "Fruit, verse sappen",
+   "price": 1.79,
+   "was": 2.39,
    "pct": 25,
-   "mechanism": "3 + 1 gratis",
-   "until": "2026-12-20",
-   "image": "https://static.ah.nl/dam/product/AHI_4354523130313835383033?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+   "mechanism": "25% korting",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_764144494a77423252764f514b676d654d7a6d746351?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "2455",
@@ -1294,19 +1307,6 @@
    "image": "https://static.ah.nl/dam/product/AHI_4354523130323130353931?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "123142",
-   "title": "Galbani Mozzarella",
-   "brand": "Galbani",
-   "unit": "225 g",
-   "category": "Kaas",
-   "price": 1.34,
-   "was": 1.79,
-   "pct": 25,
-   "mechanism": "25% korting",
-   "until": "2026-12-27",
-   "image": "https://static.ah.nl/dam/product/AHI_4e4646646c4d577a524a43496f33444254474a357567?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
    "id": "397800",
    "title": "Aviko Supercrunch airfryer pommes frites",
    "brand": "Aviko",
@@ -1320,6 +1320,19 @@
    "image": "https://static.ah.nl/dam/product/AHI_6d4a2d6337536b49516579365658624b7849796d3441?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
+   "id": "123142",
+   "title": "Galbani Mozzarella",
+   "brand": "Galbani",
+   "unit": "225 g",
+   "category": "Kaas",
+   "price": 1.34,
+   "was": 1.79,
+   "pct": 25,
+   "mechanism": "25% korting",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_4e4646646c4d577a524a43496f33444254474a357567?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
    "id": "417063",
    "title": "AH Bakkersbollen wit",
    "brand": "AH",
@@ -1328,7 +1341,7 @@
    "price": 1.5,
    "was": 1.99,
    "pct": 25,
-   "mechanism": "2 voor 3.00",
+   "mechanism": "2 VOOR 3.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_43545239393738363231?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -1385,32 +1398,6 @@
    "image": "https://static.ah.nl/dam/product/AHI_4d3645725436564d5177474c30534d437446764e3441?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "163826",
-   "title": "Galbani Mozzarella mini",
-   "brand": "Galbani",
-   "unit": "260 g",
-   "category": "Kaas",
-   "price": 2.17,
-   "was": 2.89,
-   "pct": 25,
-   "mechanism": "25% korting",
-   "until": "2026-12-27",
-   "image": "https://static.ah.nl/dam/product/AHI_676f764a2d32706452492d7676726f5a68754d564c41?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
-   "id": "474625",
-   "title": "Almhof Choco met echte slagroom original",
-   "brand": "Almhof",
-   "unit": "180 g",
-   "category": "Zuivel, eieren",
-   "price": 1.19,
-   "was": 1.59,
-   "pct": 25,
-   "mechanism": "25% korting",
-   "until": "2026-12-20",
-   "image": "https://static.ah.nl/dam/product/AHI_776a516c356c6f4951744b6c4b64465677536d443851?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
    "id": "46529",
    "title": "Pickwick Spices winter glow zwarte thee",
    "brand": "Pickwick",
@@ -1422,6 +1409,19 @@
    "mechanism": "25% korting",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_4354523130303430323636?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "163826",
+   "title": "Galbani Mozzarella mini",
+   "brand": "Galbani",
+   "unit": "260 g",
+   "category": "Kaas",
+   "price": 2.17,
+   "was": 2.89,
+   "pct": 25,
+   "mechanism": "25% korting",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_676f764a2d32706452492d7676726f5a68754d564c41?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "474188",
@@ -1437,6 +1437,19 @@
    "image": "https://static.ah.nl/dam/product/AHI_505342504d765551515f53725147386b434e525a6767?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
+   "id": "436453",
+   "title": "Doritos Nacho cheese",
+   "brand": "Doritos",
+   "unit": "272 g",
+   "category": "Borrel, chips, snacks",
+   "price": 2.25,
+   "was": 2.99,
+   "pct": 25,
+   "mechanism": "2 VOOR 4.49",
+   "until": "2026-12-20",
+   "image": "https://static.ah.nl/dam/product/AHI_484b4750796d43435356616c444c2d5f345657526a51?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
    "id": "413082",
    "title": "AH Biologisch Medjoul dadels",
    "brand": "AH Biologisch",
@@ -1450,30 +1463,17 @@
    "image": "https://static.ah.nl/dam/product/AHI_4354523130303731363038?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "436453",
-   "title": "Doritos Nacho cheese",
-   "brand": "Doritos",
-   "unit": "272 g",
-   "category": "Borrel, chips, snacks",
-   "price": 2.25,
-   "was": 2.99,
-   "pct": 25,
-   "mechanism": "2 voor 4.49",
-   "until": "2026-12-20",
-   "image": "https://static.ah.nl/dam/product/AHI_484b4750796d43435356616c444c2d5f345657526a51?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
-   "id": "187533",
-   "title": "Almhof Volle kwark spaanse sinaasappel",
+   "id": "474625",
+   "title": "Almhof Choco met echte slagroom original",
    "brand": "Almhof",
-   "unit": "500 g",
+   "unit": "180 g",
    "category": "Zuivel, eieren",
-   "price": 2.24,
-   "was": 2.99,
+   "price": 1.19,
+   "was": 1.59,
    "pct": 25,
    "mechanism": "25% korting",
    "until": "2026-12-20",
-   "image": "https://static.ah.nl/dam/product/AHI_6771735a545a676c51754b337736555369434f484741?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+   "image": "https://static.ah.nl/dam/product/AHI_776a516c356c6f4951744b6c4b64465677536d443851?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "486703",
@@ -1502,6 +1502,32 @@
    "image": "https://static.ah.nl/dam/product/AHI_654d723536436373546f5735776b4b4154334e744567?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
+   "id": "187533",
+   "title": "Almhof Volle kwark spaanse sinaasappel",
+   "brand": "Almhof",
+   "unit": "500 g",
+   "category": "Zuivel, eieren",
+   "price": 2.24,
+   "was": 2.99,
+   "pct": 25,
+   "mechanism": "25% korting",
+   "until": "2026-12-20",
+   "image": "https://static.ah.nl/dam/product/AHI_6771735a545a676c51754b337736555369434f484741?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "613279",
+   "title": "Cheetos Nibbit sticks",
+   "brand": "Cheetos",
+   "unit": "160 g",
+   "category": "Borrel, chips, snacks",
+   "price": 2.25,
+   "was": 2.99,
+   "pct": 25,
+   "mechanism": "2 VOOR 4.49",
+   "until": "2026-12-20",
+   "image": "https://static.ah.nl/dam/product/AHI_794d7669465a62685468716849427a486e396c6f5577?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
    "id": "607360",
    "title": "Blue Band Vloeibaar voordeelpak",
    "brand": "Blue Band",
@@ -1528,19 +1554,6 @@
    "image": "https://static.ah.nl/dam/product/AHI_4a7570364556707654716d634b7651372d6f39346767?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "613279",
-   "title": "Cheetos Nibbit sticks",
-   "brand": "Cheetos",
-   "unit": "160 g",
-   "category": "Borrel, chips, snacks",
-   "price": 2.25,
-   "was": 2.99,
-   "pct": 25,
-   "mechanism": "2 voor 4.49",
-   "until": "2026-12-20",
-   "image": "https://static.ah.nl/dam/product/AHI_794d7669465a62685468716849427a486e396c6f5577?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
    "id": "222828",
    "title": "Tripel Karmeliet Bier",
    "brand": "Tripel Karmeliet",
@@ -1562,22 +1575,9 @@
    "price": 1.5,
    "was": 1.99,
    "pct": 25,
-   "mechanism": "2 voor 3.00",
+   "mechanism": "2 VOOR 3.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_4354523130303832303336?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
-   "id": "563343",
-   "title": "AH Pancetta blokjes",
-   "brand": "AH",
-   "unit": "100 g",
-   "category": "Vlees",
-   "price": 1.94,
-   "was": 2.59,
-   "pct": 25,
-   "mechanism": "2e Halve Prijs",
-   "until": "2026-12-20",
-   "image": "https://static.ah.nl/dam/product/AHI_4354523130313834393134?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "173815",
@@ -1591,6 +1591,19 @@
    "mechanism": "2e Halve Prijs",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_46514c526d5339465259715637524866317837457041?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "563343",
+   "title": "AH Pancetta blokjes",
+   "brand": "AH",
+   "unit": "100 g",
+   "category": "Vlees",
+   "price": 1.94,
+   "was": 2.59,
+   "pct": 25,
+   "mechanism": "2e Halve Prijs",
+   "until": "2026-12-20",
+   "image": "https://static.ah.nl/dam/product/AHI_4354523130313834393134?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "482639",
@@ -1632,6 +1645,19 @@
    "image": "https://static.ah.nl/dam/product/AHI_675f56345650757a525047436f6166414c744b666677?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
+   "id": "442595",
+   "title": "Doritos Sweet chilli pepper",
+   "brand": "Doritos",
+   "unit": "272 g",
+   "category": "Borrel, chips, snacks",
+   "price": 2.25,
+   "was": 2.99,
+   "pct": 25,
+   "mechanism": "2 VOOR 4.49",
+   "until": "2026-12-20",
+   "image": "https://static.ah.nl/dam/product/AHI_4544306d51357532544a4f76675a476a4567494f4877?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
    "id": "168583",
    "title": "Galbani Mozzarella maxi",
    "brand": "Galbani",
@@ -1645,17 +1671,17 @@
    "image": "https://static.ah.nl/dam/product/AHI_37546e2d573746315363653769332d3366514a763751?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "442595",
-   "title": "Doritos Sweet chilli pepper",
-   "brand": "Doritos",
-   "unit": "272 g",
-   "category": "Borrel, chips, snacks",
-   "price": 2.25,
-   "was": 2.99,
+   "id": "3704",
+   "title": "Pickwick Earl grey zwarte thee",
+   "brand": "Pickwick",
+   "unit": "20 stuks",
+   "category": "Koffie, thee",
+   "price": 1.34,
+   "was": 1.79,
    "pct": 25,
-   "mechanism": "2 voor 4.49",
+   "mechanism": "25% korting",
    "until": "2026-12-20",
-   "image": "https://static.ah.nl/dam/product/AHI_4544306d51357532544a4f76675a476a4567494f4877?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+   "image": "https://static.ah.nl/dam/product/AHI_71374b572d4f5274544b6d57684f4e6b357235796341?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "214658",
@@ -1669,19 +1695,6 @@
    "mechanism": "25% korting",
    "until": "2026-12-27",
    "image": "https://static.ah.nl/dam/product/AHI_696767774c5073795339793730645179743534727077?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
-   "id": "3704",
-   "title": "Pickwick Earl grey zwarte thee",
-   "brand": "Pickwick",
-   "unit": "20 stuks",
-   "category": "Koffie, thee",
-   "price": 1.34,
-   "was": 1.79,
-   "pct": 25,
-   "mechanism": "25% korting",
-   "until": "2026-12-20",
-   "image": "https://static.ah.nl/dam/product/AHI_71374b572d4f5274544b6d57684f4e6b357235796341?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "67896",
@@ -1705,7 +1718,7 @@
    "price": 1.67,
    "was": 2.19,
    "pct": 24,
-   "mechanism": "3 voor 5.00",
+   "mechanism": "3 VOOR 5.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_43545239393430313934?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -1718,7 +1731,7 @@
    "price": 2.25,
    "was": 2.95,
    "pct": 24,
-   "mechanism": "2 voor 4.49",
+   "mechanism": "2 VOOR 4.49",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_4e62507731436d33526e2d796e51594b344a315f5167?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -1731,7 +1744,7 @@
    "price": 2.25,
    "was": 2.95,
    "pct": 24,
-   "mechanism": "2 voor 4.49",
+   "mechanism": "2 VOOR 4.49",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_325f5f756f505950517a4738496c4366693839625367?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -1744,7 +1757,7 @@
    "price": 2.5,
    "was": 3.29,
    "pct": 24,
-   "mechanism": "2 voor 5.00",
+   "mechanism": "2 VOOR 5.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_43495053427952655339754137373864664338704d51?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -1783,7 +1796,7 @@
    "price": 2.5,
    "was": 3.19,
    "pct": 22,
-   "mechanism": "2 voor 5.00",
+   "mechanism": "2 VOOR 5.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_4e4d714574326a3951552d56686c49694f535a626e67?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -1809,7 +1822,7 @@
    "price": 2.25,
    "was": 2.89,
    "pct": 22,
-   "mechanism": "2 voor 4.49",
+   "mechanism": "2 VOOR 4.49",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_76776144516d4b7652627175534a3637694f50677941?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -1822,7 +1835,7 @@
    "price": 2.5,
    "was": 3.15,
    "pct": 21,
-   "mechanism": "2 voor 4.99",
+   "mechanism": "2 VOOR 4.99",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_4354523130303839303938?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -1835,7 +1848,7 @@
    "price": 2.75,
    "was": 3.49,
    "pct": 21,
-   "mechanism": "2 voor 5.50",
+   "mechanism": "2 VOOR 5.50",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_44704852636b507753386159704e726c49472d624541?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -1874,7 +1887,7 @@
    "price": 3.99,
    "was": 4.99,
    "pct": 20,
-   "mechanism": "1 euro korting",
+   "mechanism": "1 EURO KORTING",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_43545239393339353231?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -1887,7 +1900,7 @@
    "price": 1.75,
    "was": 2.15,
    "pct": 19,
-   "mechanism": "2 voor 3.50",
+   "mechanism": "2 VOOR 3.50",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_6f626f476452636d5148436252704b53684c5f556e41?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -1900,7 +1913,7 @@
    "price": 2.75,
    "was": 3.35,
    "pct": 18,
-   "mechanism": "2 voor 5.50",
+   "mechanism": "2 VOOR 5.50",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_38477749434a6c4953656d5a44384675503056477751?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -1913,7 +1926,7 @@
    "price": 4.49,
    "was": 5.49,
    "pct": 18,
-   "mechanism": "1 euro korting",
+   "mechanism": "1 EURO KORTING",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_4b30306736425851524a655756414b334d34566f4f77?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -1978,7 +1991,7 @@
    "price": 0.91,
    "was": 1.09,
    "pct": 17,
-   "mechanism": "5 + 1 gratis",
+   "mechanism": "5 + 1 GRATIS",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_355f306c373162635235476436534946326b32716b77?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -1991,7 +2004,7 @@
    "price": 0.91,
    "was": 1.09,
    "pct": 17,
-   "mechanism": "5 + 1 gratis",
+   "mechanism": "5 + 1 GRATIS",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_534b5935693349335465534e435947566e58696f4f67?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -2004,7 +2017,7 @@
    "price": 2.5,
    "was": 2.99,
    "pct": 16,
-   "mechanism": "2 voor 5.00",
+   "mechanism": "2 VOOR 5.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_43545236393638333132?revLabel=3&rendition=800x800_WEBP&fileType=binary"
   },
@@ -2017,7 +2030,7 @@
    "price": 1.67,
    "was": 1.99,
    "pct": 16,
-   "mechanism": "3 voor 5.00",
+   "mechanism": "3 VOOR 5.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_2d4d373767667246544a757753495366566d6c337767?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -2030,7 +2043,7 @@
    "price": 1.67,
    "was": 1.99,
    "pct": 16,
-   "mechanism": "3 voor 5.00",
+   "mechanism": "3 VOOR 5.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_516963574848514f517069444c394d306255724e4341?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -2043,7 +2056,7 @@
    "price": 1.67,
    "was": 1.99,
    "pct": 16,
-   "mechanism": "3 voor 5.00",
+   "mechanism": "3 VOOR 5.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_456d54745852735352346d576879667a775333453151?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -2056,7 +2069,7 @@
    "price": 2.5,
    "was": 2.99,
    "pct": 16,
-   "mechanism": "2 voor 5.00",
+   "mechanism": "2 VOOR 5.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_666753597264636d546c4b794e5537472d52456f7267?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -2069,7 +2082,7 @@
    "price": 2.0,
    "was": 2.39,
    "pct": 16,
-   "mechanism": "2 voor 4.00",
+   "mechanism": "2 VOOR 4.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_5778325452705a4c515143726f354c53733258516277?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -2121,7 +2134,7 @@
    "price": 2.75,
    "was": 3.25,
    "pct": 15,
-   "mechanism": "2 voor 5.50",
+   "mechanism": "2 VOOR 5.50",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_4d4a5766617773315139696f303067497634324d6e41?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -2147,7 +2160,7 @@
    "price": 2.75,
    "was": 3.19,
    "pct": 14,
-   "mechanism": "2 voor 5.50",
+   "mechanism": "2 VOOR 5.50",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_4e67324f6774535a544e3251364e514a7a6c76767551?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -2160,7 +2173,7 @@
    "price": 2.5,
    "was": 2.89,
    "pct": 14,
-   "mechanism": "2 voor 4.99",
+   "mechanism": "2 VOOR 4.99",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_586232505178684e546543663441675057315a503651?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -2173,7 +2186,7 @@
    "price": 5.99,
    "was": 6.99,
    "pct": 14,
-   "mechanism": "1 euro korting",
+   "mechanism": "1 EURO KORTING",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_494a417638447555536d327a4f7354585a32576e3867?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -2186,7 +2199,7 @@
    "price": 2.0,
    "was": 2.29,
    "pct": 13,
-   "mechanism": "2 voor 3.99",
+   "mechanism": "2 VOOR 3.99",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_66667448393941685341694c736a5342796f66317477?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -2225,7 +2238,7 @@
    "price": 1.75,
    "was": 1.99,
    "pct": 12,
-   "mechanism": "2 voor 3.50",
+   "mechanism": "2 VOOR 3.50",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_4d37796246416864523071654e6873345a6d4a736641?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -2238,7 +2251,7 @@
    "price": 1.75,
    "was": 1.99,
    "pct": 12,
-   "mechanism": "2 voor 3.50",
+   "mechanism": "2 VOOR 3.50",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_304145397136755a51534f364875663168596a413841?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -2277,7 +2290,7 @@
    "price": 2.5,
    "was": 2.79,
    "pct": 10,
-   "mechanism": "2 voor 5.00",
+   "mechanism": "2 VOOR 5.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_434d50323538383935?revLabel=2&rendition=800x800_WEBP&fileType=binary"
   },
@@ -2290,7 +2303,7 @@
    "price": 2.5,
    "was": 2.79,
    "pct": 10,
-   "mechanism": "2 voor 5.00",
+   "mechanism": "2 VOOR 5.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_434d50303637333530?revLabel=4&rendition=800x800_WEBP&fileType=binary"
   },
@@ -2316,7 +2329,7 @@
    "price": 2.5,
    "was": 2.79,
    "pct": 10,
-   "mechanism": "2 voor 5.00",
+   "mechanism": "2 VOOR 5.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_43545239383030303231?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -2329,7 +2342,7 @@
    "price": 2.5,
    "was": 2.79,
    "pct": 10,
-   "mechanism": "2 voor 5.00",
+   "mechanism": "2 VOOR 5.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_434d50303430363738?revLabel=5&rendition=800x800_WEBP&fileType=binary"
   },
@@ -2342,7 +2355,7 @@
    "price": 2.5,
    "was": 2.79,
    "pct": 10,
-   "mechanism": "2 voor 5.00",
+   "mechanism": "2 VOOR 5.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_5379306f684d5049515f36544b334a3676302d437a51?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -2355,7 +2368,7 @@
    "price": 2.5,
    "was": 2.79,
    "pct": 10,
-   "mechanism": "2 voor 5.00",
+   "mechanism": "2 VOOR 5.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_4354523130313833333435?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -2420,7 +2433,7 @@
    "price": 2.0,
    "was": 2.19,
    "pct": 9,
-   "mechanism": "2 voor 4.00",
+   "mechanism": "2 VOOR 4.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_316c64676a72334a545765704255566164314a364351?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -2433,7 +2446,7 @@
    "price": 2.75,
    "was": 2.99,
    "pct": 8,
-   "mechanism": "2 voor 5.50",
+   "mechanism": "2 VOOR 5.50",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_2d59336f7556513652456950334949454944726d3567?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
@@ -2446,7 +2459,7 @@
    "price": 2.33,
    "was": 2.49,
    "pct": 6,
-   "mechanism": "3 voor 7.00",
+   "mechanism": "3 VOOR 7.00",
    "until": "2026-12-20",
    "image": "https://static.ah.nl/dam/product/AHI_38516273444c38735452612d31754c5f564858523741?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   }
