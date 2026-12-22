@@ -1,9 +1,9 @@
 {
  "store": "Dirk",
- "fetched": "2026-12-21T05:08:01+00:00",
+ "fetched": "2026-12-22T04:59:00+00:00",
  "week": 52,
  "validUntil": "2026-12-26",
- "count": 108,
+ "count": 109,
  "deals": [
   {
    "id": "01a273df-87c9-79f3-9a74-37ae8015f075",
@@ -105,7 +105,7 @@
    "price": 2.99,
    "was": 6.38,
    "pct": 53,
-   "mechanism": "500 GRAM",
+   "mechanism": "ACTIE",
    "until": "2026-12-26",
    "image": "https://web-fileserver.dirk.nl/offers/4e86a6a2-a823-4ebb-8e49-8c2dd1d35ed2.png"
   },
@@ -131,7 +131,7 @@
    "price": 2.99,
    "was": 5.98,
    "pct": 50,
-   "mechanism": "500 GRAM",
+   "mechanism": "ACTIE",
    "until": "2026-12-26",
    "image": "https://web-fileserver.dirk.nl/offers/d49df7ec-86f7-46ea-9746-a4d24e34a48e.png"
   },
@@ -367,7 +367,7 @@
    "pct": 40,
    "mechanism": "",
    "until": "2026-12-26",
-   "image": "https://web-fileserver.dirk.nl/offers/43125ea9-39fa-4a92-a6ff-9aa8a22434d6.png"
+   "image": "https://web-fileserver.dirk.nl/offers/2011732f-92d4-45b3-89ad-b2df3e01e083.png"
   },
   {
    "id": "01a273df-87c7-7b46-b1fa-9e4c6359007f",
@@ -809,7 +809,7 @@
    "pct": 23,
    "mechanism": "",
    "until": "2026-12-26",
-   "image": "https://web-fileserver.dirk.nl/offers/b0cb6b48-a112-4c0e-83b6-c9f4a5529ff2.png"
+   "image": "https://web-fileserver.dirk.nl/offers/e153affc-b567-4bbb-83db-2034fda2977b.png"
   },
   {
    "id": "01a273df-87c7-7224-9f74-d40c24cb4508",
@@ -862,19 +862,6 @@
    "mechanism": "",
    "until": "2026-12-26",
    "image": "https://web-fileserver.dirk.nl/offers/32490047-b99d-461c-b77f-1bb329a4c178.png"
-  },
-  {
-   "id": "01a273df-87c9-71bd-a625-ada298694fdf",
-   "title": "Aardbeien",
-   "brand": "",
-   "unit": "Per bak.",
-   "category": "Aardappelen, groente & fruit",
-   "price": 3.49,
-   "was": 4.49,
-   "pct": 22,
-   "mechanism": "400 GRAM",
-   "until": "2026-12-26",
-   "image": null
   },
   {
    "id": "01a273df-87c7-718a-a13f-6a84addd349c",
@@ -1228,6 +1215,19 @@
    "image": null
   },
   {
+   "id": "01a273df-87c7-7a6a-a2a5-637534d382c8",
+   "title": "Van 't Huijs Kipdijrollade",
+   "brand": "Van 't Huijs",
+   "unit": "Per pak. OP=OP",
+   "category": "Vlees & vis",
+   "price": 6.49,
+   "was": 7.49,
+   "pct": 13,
+   "mechanism": "ACTIE",
+   "until": "2026-12-26",
+   "image": "https://web-fileserver.dirk.nl/offers/284f436d-464d-4541-8ebc-072a776bfcda.png"
+  },
+  {
    "id": "01a273df-87c8-7eb8-a59e-ecfcd4635f69",
    "title": "Melkan koffiemelk",
    "brand": "Melkan",
@@ -1330,6 +1330,19 @@
    "mechanism": "ACTIE",
    "until": "2026-12-26",
    "image": "https://web-fileserver.dirk.nl/offers/692fdde9-1bd0-4632-99b4-431449fbc1cf.png"
+  },
+  {
+   "id": "01a273df-87c9-718c-8a95-76d607033ef2",
+   "title": "Spaanse perssinaasappelen",
+   "brand": "1 de Beste",
+   "unit": "Per net.",
+   "category": "Aardappelen, groente & fruit",
+   "price": 2.49,
+   "was": 2.69,
+   "pct": 7,
+   "mechanism": "2 KILO",
+   "until": "2026-12-26",
+   "image": null
   },
   {
    "id": "01a273df-87c9-7489-b612-9dbbcfcf719e",

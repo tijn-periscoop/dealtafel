@@ -1,9 +1,9 @@
 {
  "store": "Jumbo",
- "fetched": "2026-12-21T05:07:57+00:00",
+ "fetched": "2026-12-22T04:58:57+00:00",
  "week": 52,
  "validUntil": "2026-12-27",
- "count": 128,
+ "count": 131,
  "deals": [
   {
    "id": "3023693",
@@ -1202,6 +1202,32 @@
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2052/Weekaanbiedingen-Week-52_35.png"
   },
   {
+   "id": "3025994",
+   "title": "Jumbo Magere kwark 0% vet",
+   "brand": "Jumbo",
+   "unit": "Alle bekers à 500 gram<br />M.u.v. naturel",
+   "category": "Week",
+   "price": 0.99,
+   "was": null,
+   "pct": null,
+   "mechanism": "2 voor 1,99",
+   "until": "2026-12-27",
+   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_66.png"
+  },
+  {
+   "id": "3026068",
+   "title": "Jumbo romige kwark",
+   "brand": "Jumbo",
+   "unit": "Alle bekers à 450 gram",
+   "category": "Week",
+   "price": 1.5,
+   "was": null,
+   "pct": null,
+   "mechanism": "2 voor 2,99",
+   "until": "2026-12-27",
+   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Kwark.png"
+  },
+  {
    "id": "3024499",
    "title": "Tapas",
    "brand": "",
@@ -1252,6 +1278,19 @@
    "mechanism": "2 voor 5,00",
    "until": "2027-01-05",
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Kies%20en%20Mix/km_vvpvlees.png"
+  },
+  {
+   "id": "3026044",
+   "title": "Jumbo Pasteibakje Kerstboomvorm",
+   "brand": "Jumbo",
+   "unit": "",
+   "category": "Week",
+   "price": 0.99,
+   "was": null,
+   "pct": null,
+   "mechanism": "voor 0,99",
+   "until": "2026-12-26",
+   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Pastei.png"
   },
   {
    "id": "3023697",
