@@ -1,9 +1,9 @@
 {
  "store": "Jumbo",
- "fetched": "2026-12-22T04:58:57+00:00",
+ "fetched": "2026-12-23T04:59:49+00:00",
  "week": 52,
  "validUntil": "2026-12-27",
- "count": 131,
+ "count": 133,
  "deals": [
   {
    "id": "3023693",
@@ -357,6 +357,19 @@
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Marketing/Spellen/Spellen-1.png"
   },
   {
+   "id": "3026056",
+   "title": "Kerstdecoratie of -tafelbenodigdheden",
+   "brand": "",
+   "unit": "M.u.v. Koekblik en gingerbread knuffel vriendje",
+   "category": "Week",
+   "price": null,
+   "was": null,
+   "pct": 50,
+   "mechanism": "1+1 gratis",
+   "until": "2026-12-26",
+   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/kerstdeco.png"
+  },
+  {
    "id": "3024087",
    "title": "Coca-Cola of Fanta",
    "brand": "Coca-Cola",
@@ -591,6 +604,19 @@
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_69.png"
   },
   {
+   "id": "3026141",
+   "title": "Chocolade in kerstcadeauverpakking",
+   "brand": "",
+   "unit": "",
+   "category": "Week",
+   "price": null,
+   "was": null,
+   "pct": 25,
+   "mechanism": "25% korting",
+   "until": "2026-12-26",
+   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Choco-kerst.png"
+  },
+  {
    "id": "3023850",
    "title": "Alle Lavazza",
    "brand": "Lavazza",
@@ -808,7 +834,7 @@
    "was": null,
    "pct": null,
    "mechanism": "5 voor 10,00",
-   "until": "2027-01-12",
+   "until": "2027-01-13",
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Kies%20en%20Mix/km_gourmet.png"
   },
   {

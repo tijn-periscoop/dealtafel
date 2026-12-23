@@ -1,9 +1,9 @@
 {
  "store": "Dirk",
- "fetched": "2026-12-22T04:59:00+00:00",
+ "fetched": "2026-12-23T04:59:54+00:00",
  "week": 52,
  "validUntil": "2026-12-26",
- "count": 109,
+ "count": 110,
  "deals": [
   {
    "id": "01a273df-87c9-79f3-9a74-37ae8015f075",
@@ -1226,6 +1226,19 @@
    "mechanism": "ACTIE",
    "until": "2026-12-26",
    "image": "https://web-fileserver.dirk.nl/offers/284f436d-464d-4541-8ebc-072a776bfcda.png"
+  },
+  {
+   "id": "01a273df-87c7-70aa-8c37-069716c03a4b",
+   "title": "Van 't Huijs Kiptartelettes",
+   "brand": "VAN 'T HUIJS",
+   "unit": "OP=OP",
+   "category": "Vlees & vis",
+   "price": 3.49,
+   "was": 3.99,
+   "pct": 13,
+   "mechanism": "2-PACK",
+   "until": "2026-12-26",
+   "image": "https://web-fileserver.dirk.nl/offers/c5a3df75-7400-4aa5-8ad7-355cec399a3b.png"
   },
   {
    "id": "01a273df-87c8-7eb8-a59e-ecfcd4635f69",
