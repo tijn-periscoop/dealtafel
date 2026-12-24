@@ -1,9 +1,9 @@
 {
  "store": "Albert Heijn",
- "fetched": "2026-12-23T04:59:48+00:00",
+ "fetched": "2026-12-24T05:00:38+00:00",
  "week": 52,
  "validUntil": "2026-12-27",
- "count": 127,
+ "count": 129,
  "scope": "winkel",
  "deals": [
   {
@@ -59,19 +59,6 @@
    "image": "https://static.ah.nl/dam/product/AHI_596d7058634e4a3353716972545550576163734b4e67?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "490859",
-   "title": "AH Liefde & Passie Spelt volkoren gesneden",
-   "brand": "AH Liefde & Passie",
-   "unit": "per stuk",
-   "category": "Bakkerij",
-   "price": 1.65,
-   "was": 3.29,
-   "pct": 50,
-   "mechanism": "1 + 1 gratis",
-   "until": "2026-12-27",
-   "image": "https://static.ah.nl/dam/product/AHI_726f70715556432d5273794972345865583239616e77?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
    "id": "194759",
    "title": "Remia Friteslijn",
    "brand": "Remia",
@@ -96,6 +83,19 @@
    "mechanism": "1 + 1 gratis",
    "until": "2026-12-27",
    "image": "https://static.ah.nl/dam/product/AHI_43545239383731393635?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "490859",
+   "title": "AH Liefde & Passie Spelt volkoren gesneden",
+   "brand": "AH Liefde & Passie",
+   "unit": "per stuk",
+   "category": "Bakkerij",
+   "price": 1.65,
+   "was": 3.29,
+   "pct": 50,
+   "mechanism": "1 + 1 gratis",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_726f70715556432d5273794972345865583239616e77?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "457644",
@@ -264,20 +264,20 @@
    "pct": 50,
    "mechanism": "1 + 1 gratis",
    "until": "2026-12-27",
-   "image": "https://static.ah.nl/dam/product/AHI_4354523130313437373330?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+   "image": "https://static.ah.nl/dam/product/AHI_526f59535f6d4771536565714f527641704c34733477?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "526379",
-   "title": "Lay's Cheese onion",
-   "brand": "Lay's",
-   "unit": "200 g",
-   "category": "Borrel, chips, snacks",
-   "price": 1.09,
-   "was": 2.19,
+   "id": "206969",
+   "title": "AH Excellent Mini hamburger",
+   "brand": "AH Excellent",
+   "unit": "8 stuks",
+   "category": "Kerst",
+   "price": 2.0,
+   "was": 3.99,
    "pct": 50,
    "mechanism": "1 + 1 gratis",
    "until": "2026-12-27",
-   "image": "https://static.ah.nl/dam/product/AHI_7979314267564475527536676a333872303731764f51?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+   "image": "https://static.ah.nl/dam/product/AHI_4354523130313337353638?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "590306",
@@ -291,6 +291,19 @@
    "mechanism": "1 + 1 gratis",
    "until": "2026-12-27",
    "image": "https://static.ah.nl/dam/product/AHI_2d5f4b5756464c395368754e775263796564716b6341?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "526379",
+   "title": "Lay's Cheese onion",
+   "brand": "Lay's",
+   "unit": "200 g",
+   "category": "Borrel, chips, snacks",
+   "price": 1.09,
+   "was": 2.19,
+   "pct": 50,
+   "mechanism": "1 + 1 gratis",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_7979314267564475527536676a333872303731764f51?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "197177",
@@ -748,19 +761,6 @@
    "image": "https://static.ah.nl/dam/product/AHI_4354523130313835383033?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "2708",
-   "title": "Hertog Jan Pilsener bier krat",
-   "brand": "Hertog Jan",
-   "unit": "24 x 30 cl",
-   "category": "Bier, wijn, aperitieven",
-   "price": 16.49,
-   "was": 21.99,
-   "pct": 25,
-   "mechanism": "25% korting",
-   "until": "2026-12-27",
-   "image": "https://static.ah.nl/dam/product/AHI_4354523130303739303432?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
    "id": "2455",
    "title": "Campina Echte slagroom",
    "brand": "Campina",
@@ -772,6 +772,19 @@
    "mechanism": "VOOR 1.49",
    "until": "2026-12-27",
    "image": "https://static.ah.nl/dam/product/AHI_584c4e7a6d7167495433434d414f4c574c7632744667?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "2708",
+   "title": "Hertog Jan Pilsener bier krat",
+   "brand": "Hertog Jan",
+   "unit": "24 x 30 cl",
+   "category": "Bier, wijn, aperitieven",
+   "price": 16.49,
+   "was": 21.99,
+   "pct": 25,
+   "mechanism": "25% korting",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_4354523130303739303432?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "140130",
@@ -956,6 +969,19 @@
    "image": "https://static.ah.nl/dam/product/AHI_4354523130313837303236?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
+   "id": "419916",
+   "title": "AH Excellent Prosciutto di parma",
+   "brand": "AH Excellent",
+   "unit": "80 g",
+   "category": "Vleeswaren",
+   "price": 2.99,
+   "was": 3.99,
+   "pct": 25,
+   "mechanism": "25% korting",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_4362306b505f7673545f65416e445a5a2d62425f7667?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
    "id": "214660",
    "title": "Croma Bakken en braden voordeelfles",
    "brand": "Croma",
@@ -980,19 +1006,6 @@
    "mechanism": "25% korting",
    "until": "2026-12-27",
    "image": "https://static.ah.nl/dam/product/AHI_696767774c5073795339793730645179743534727077?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
-   "id": "419916",
-   "title": "AH Excellent Prosciutto di parma",
-   "brand": "AH Excellent",
-   "unit": "80 g",
-   "category": "Vleeswaren",
-   "price": 2.99,
-   "was": 3.99,
-   "pct": 25,
-   "mechanism": "25% korting",
-   "until": "2026-12-27",
-   "image": "https://static.ah.nl/dam/product/AHI_4362306b505f7673545f65416e445a5a2d62425f7667?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "168583",
@@ -1097,6 +1110,19 @@
    "mechanism": "VOOR 2.49",
    "until": "2026-12-27",
    "image": "https://static.ah.nl/dam/product/AHI_4354523130313433323539?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "370450",
+   "title": "AH Filet americain mager",
+   "brand": "AH",
+   "unit": "150 g",
+   "category": "Vleeswaren",
+   "price": 2.49,
+   "was": 3.19,
+   "pct": 22,
+   "mechanism": "VOOR 2.49",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_4354523130313433333734?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "2594",
@@ -1294,19 +1320,6 @@
    "image": "https://static.ah.nl/dam/product/AHI_43545236393638333132?revLabel=3&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "601303",
-   "title": "AH Biologisch Snoepgroente wortel",
-   "brand": "AH Biologisch",
-   "unit": "250 g",
-   "category": "Groente, aardappelen",
-   "price": 1.67,
-   "was": 1.99,
-   "pct": 16,
-   "mechanism": "3 voor 5.00",
-   "until": "2026-12-27",
-   "image": "https://static.ah.nl/dam/product/AHI_2d4d373767667246544a757753495366566d6c337767?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
    "id": "215318",
    "title": "AH Witte druiven pitloos",
    "brand": "AH",
@@ -1318,6 +1331,19 @@
    "mechanism": "3 voor 5.00",
    "until": "2026-12-27",
    "image": "https://static.ah.nl/dam/product/AHI_516963574848514f517069444c394d306255724e4341?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "601303",
+   "title": "AH Biologisch Snoepgroente wortel",
+   "brand": "AH Biologisch",
+   "unit": "250 g",
+   "category": "Groente, aardappelen",
+   "price": 1.67,
+   "was": 1.99,
+   "pct": 16,
+   "mechanism": "3 voor 5.00",
+   "until": "2026-12-27",
+   "image": "https://static.ah.nl/dam/product/AHI_2d4d373767667246544a757753495366566d6c337767?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "215520",
