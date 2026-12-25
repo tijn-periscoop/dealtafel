@@ -1,9 +1,9 @@
 {
  "store": "Jumbo",
- "fetched": "2026-12-24T05:00:40+00:00",
+ "fetched": "2026-12-25T05:03:48+00:00",
  "week": 52,
  "validUntil": "2026-12-27",
- "count": 195,
+ "count": 197,
  "deals": [
   {
    "id": "3025902",
@@ -173,6 +173,19 @@
    "mechanism": "2+2 gratis",
    "until": "2026-12-27",
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2052/Weekaanbiedingen-Week-52_51.png"
+  },
+  {
+   "id": "3026242",
+   "title": "Jumbo ster ijstaart met speculaassmaak",
+   "brand": "Jumbo",
+   "unit": "",
+   "category": "Week",
+   "price": null,
+   "was": null,
+   "pct": 50,
+   "mechanism": "50% korting",
+   "until": "2026-12-26",
+   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/ijstaart%20(1).png"
   },
   {
    "id": "3023465",
@@ -2112,6 +2125,19 @@
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2052/Weekaanbiedingen-Week-52_40.png"
   },
   {
+   "id": "3026152",
+   "title": "Kerstblik met koekjes",
+   "brand": "",
+   "unit": "",
+   "category": "Week",
+   "price": 5.99,
+   "was": null,
+   "pct": null,
+   "mechanism": "voor 5,99",
+   "until": "2026-12-31",
+   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Koekblik.png"
+  },
+  {
    "id": "3025896",
    "title": "Jumbo Gingerbread Knuffel Vriendje",
    "brand": "Jumbo",
@@ -2149,6 +2175,19 @@
    "mechanism": "voor 12,49 · Alleen in de slijterij",
    "until": "2026-12-27",
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2052/Weekaanbiedingen-Week-52_41.png"
+  },
+  {
+   "id": "3025844",
+   "title": "Oliebollen",
+   "brand": "",
+   "unit": "Zak 10 stuks",
+   "category": "Week",
+   "price": 4.99,
+   "was": null,
+   "pct": null,
+   "mechanism": "voor 4,99 · Alleen online",
+   "until": "2026-12-31",
+   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Oliebollen%20(1).png"
   },
   {
    "id": "3023978",
@@ -2357,19 +2396,6 @@
    "mechanism": "voor 1,99",
    "until": "2027-01-03",
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2053/Weekaanbiedingen-Week-53_07.png"
-  },
-  {
-   "id": "3025844",
-   "title": "Oliebollen",
-   "brand": "",
-   "unit": "Zak 10 stuks",
-   "category": "Week",
-   "price": 4.99,
-   "was": null,
-   "pct": null,
-   "mechanism": "voor 4,99 · Alleen online",
-   "until": "2026-12-31",
-   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Oliebollen%20(1).png"
   },
   {
    "id": "3024053",
