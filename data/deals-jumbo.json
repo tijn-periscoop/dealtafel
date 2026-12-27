@@ -1,9 +1,9 @@
 {
  "store": "Jumbo",
- "fetched": "2026-12-26T04:55:04+00:00",
+ "fetched": "2026-12-27T04:58:24+00:00",
  "week": 52,
  "validUntil": "2026-12-27",
- "count": 197,
+ "count": 191,
  "deals": [
   {
    "id": "3025902",
@@ -173,19 +173,6 @@
    "mechanism": "2+2 gratis",
    "until": "2026-12-27",
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2052/Weekaanbiedingen-Week-52_51.png"
-  },
-  {
-   "id": "3026242",
-   "title": "Jumbo ster ijstaart met speculaassmaak",
-   "brand": "Jumbo",
-   "unit": "",
-   "category": "Week",
-   "price": null,
-   "was": null,
-   "pct": 50,
-   "mechanism": "50% korting",
-   "until": "2026-12-26",
-   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/ijstaart%20(1).png"
   },
   {
    "id": "3023465",
@@ -381,19 +368,6 @@
    "mechanism": "50% korting · Online spellen spelen",
    "until": "2027-01-05",
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Marketing/Spellen/Spellen-1.png"
-  },
-  {
-   "id": "3026056",
-   "title": "Kerstdecoratie of -tafelbenodigdheden",
-   "brand": "",
-   "unit": "M.u.v. Koekblik en gingerbread knuffel vriendje",
-   "category": "Week",
-   "price": null,
-   "was": null,
-   "pct": 50,
-   "mechanism": "1+1 gratis",
-   "until": "2026-12-26",
-   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/kerstdeco.png"
   },
   {
    "id": "3024066",
@@ -797,19 +771,6 @@
    "mechanism": "25% korting",
    "until": "2027-01-03",
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_69.png"
-  },
-  {
-   "id": "3026141",
-   "title": "Chocolade in kerstcadeauverpakking",
-   "brand": "",
-   "unit": "",
-   "category": "Week",
-   "price": null,
-   "was": null,
-   "pct": 25,
-   "mechanism": "25% korting",
-   "until": "2026-12-26",
-   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Choco-kerst.png"
   },
   {
    "id": "3023850",
@@ -1735,19 +1696,6 @@
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Kies%20en%20Mix/km_vvpvlees.png"
   },
   {
-   "id": "3026044",
-   "title": "Jumbo Pasteibakje Kerstboomvorm",
-   "brand": "Jumbo",
-   "unit": "",
-   "category": "Week",
-   "price": 0.99,
-   "was": null,
-   "pct": null,
-   "mechanism": "voor 0,99",
-   "until": "2026-12-26",
-   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Pastei.png"
-  },
-  {
    "id": "3023697",
    "title": "Conimex kroepoek",
    "brand": "Conimex",
@@ -2136,32 +2084,6 @@
    "mechanism": "voor 5,99",
    "until": "2026-12-31",
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Koekblik.png"
-  },
-  {
-   "id": "3025896",
-   "title": "Jumbo Gingerbread Knuffel Vriendje",
-   "brand": "Jumbo",
-   "unit": "",
-   "category": "Week",
-   "price": 3.49,
-   "was": null,
-   "pct": null,
-   "mechanism": "voor 3,49",
-   "until": "2026-12-26",
-   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Knuffel.png"
-  },
-  {
-   "id": "3025837",
-   "title": "Kaars in glas met LED",
-   "brand": "",
-   "unit": "",
-   "category": "Week",
-   "price": 5.99,
-   "was": null,
-   "pct": null,
-   "mechanism": "voor 5,99",
-   "until": "2026-12-26",
-   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/LED%20kaars.png"
   },
   {
    "id": "3023767",
