@@ -1,9 +1,9 @@
 {
  "store": "Jumbo",
- "fetched": "2026-12-28T05:18:35+00:00",
+ "fetched": "2026-12-30T05:05:11+00:00",
  "week": 53,
  "validUntil": "2027-01-03",
- "count": 107,
+ "count": 106,
  "deals": [
   {
    "id": "3025902",
@@ -71,6 +71,19 @@
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2053/Weekaanbiedingen-Week-53_16.png"
   },
   {
+   "id": "3025885",
+   "title": "Afprijzing kerst",
+   "brand": "",
+   "unit": "Diverse soorten",
+   "category": "Week",
+   "price": null,
+   "was": null,
+   "pct": 50,
+   "mechanism": "50% Korting",
+   "until": "2026-12-31",
+   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Kerst50.png"
+  },
+  {
    "id": "3024123",
    "title": "Spareribs",
    "brand": "",
@@ -123,19 +136,6 @@
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2053/Weekaanbiedingen-Week-53_42.png"
   },
   {
-   "id": "3025885",
-   "title": "Afprijzing kerst",
-   "brand": "",
-   "unit": "Diverse soorten",
-   "category": "Week",
-   "price": null,
-   "was": null,
-   "pct": 50,
-   "mechanism": "50% Korting",
-   "until": "2026-12-31",
-   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Kerst50.png"
-  },
-  {
    "id": "3024090",
    "title": "Jumbo Elzasser, grillham of Ardenner boterhamworst",
    "brand": "Jumbo",
@@ -147,6 +147,19 @@
    "mechanism": "1+1 gratis",
    "until": "2027-01-03",
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2053/Weekaanbiedingen-Week-53_38.png"
+  },
+  {
+   "id": "wa53_feestmakers",
+   "title": "Afprijzing kerst",
+   "brand": "",
+   "unit": "Diverse soorten",
+   "category": "Week",
+   "price": null,
+   "was": null,
+   "pct": 50,
+   "mechanism": "1+1 gratis",
+   "until": "2027-01-04",
+   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Feestmakers.png"
   },
   {
    "id": "3023979",
@@ -396,19 +409,6 @@
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2053/Weekaanbiedingen-Week-53_62.png"
   },
   {
-   "id": "3018455",
-   "title": "Neutral",
-   "brand": "",
-   "unit": "Diverse grootverpakkingen",
-   "category": "Seizoen",
-   "price": null,
-   "was": null,
-   "pct": 30,
-   "mechanism": "30% korting · Alleen online",
-   "until": "2026-12-29",
-   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2025/Omdozen/Neutral.png"
-  },
-  {
    "id": "3024029",
    "title": "Alle Dr. Oetker mini pizza's of pizza snacks",
    "brand": "Dr. Oetker",
@@ -485,6 +485,19 @@
    "mechanism": "25% korting",
    "until": "2027-01-03",
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2053/Weekaanbiedingen-Week-53_43.png"
+  },
+  {
+   "id": "3026311",
+   "title": "Jumbo kip ovenschotels",
+   "brand": "Jumbo",
+   "unit": "Verpakking à 200-625 gram",
+   "category": "Week",
+   "price": null,
+   "was": null,
+   "pct": 25,
+   "mechanism": "25% korting",
+   "until": "2027-01-03",
+   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2052/Weekaanbiedingen-Week-52_47.png"
   },
   {
    "id": "3023399",
@@ -719,19 +732,6 @@
    "mechanism": "10+2 gratis",
    "until": "2027-03-09",
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Bundels/Colablik26.png"
-  },
-  {
-   "id": "3017147",
-   "title": "Lipton",
-   "brand": "Lipton",
-   "unit": "Tray 24x250ml",
-   "category": "Seizoen",
-   "price": null,
-   "was": null,
-   "pct": 15,
-   "mechanism": "15% korting · Alleen online",
-   "until": "2026-12-29",
-   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Omdozen/LiptonTray.png"
   },
   {
    "id": "3022726",
@@ -1330,19 +1330,6 @@
    "mechanism": "voor 23,99 · Alleen online",
    "until": "2027-01-05",
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2024/HJ-tray.png"
-  },
-  {
-   "id": "3019131",
-   "title": "Tray Grolsch pils blik",
-   "brand": "",
-   "unit": "24 x 33 cl",
-   "category": "Seizoen",
-   "price": 17.99,
-   "was": null,
-   "pct": null,
-   "mechanism": "voor 17,99 · Alleen online",
-   "until": "2026-12-29",
-   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Omdozen/Grolsch%20omdoos%20v2.png"
   },
   {
    "id": "3026152",
