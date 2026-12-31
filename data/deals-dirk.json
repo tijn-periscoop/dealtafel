@@ -1,6 +1,6 @@
 {
  "store": "Dirk",
- "fetched": "2026-12-30T05:05:14+00:00",
+ "fetched": "2026-12-31T05:04:18+00:00",
  "week": 53,
  "validUntil": "2027-01-01",
  "count": 99,
@@ -1247,8 +1247,8 @@
    "unit": "Zak 1.5 kilo.",
    "category": "Aardappelen, groente & fruit",
    "price": 2.49,
-   "was": 2.65,
-   "pct": 6,
+   "was": 2.69,
+   "pct": 7,
    "mechanism": "1.5 KILO",
    "until": "2027-01-01",
    "image": null
