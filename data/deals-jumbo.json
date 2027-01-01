@@ -1,9 +1,9 @@
 {
  "store": "Jumbo",
- "fetched": "2026-12-31T05:04:13+00:00",
+ "fetched": "2027-01-01T05:08:10+00:00",
  "week": 53,
  "validUntil": "2027-01-03",
- "count": 176,
+ "count": 172,
  "deals": [
   {
    "id": "3024490",
@@ -110,19 +110,6 @@
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2027/Weekaanbiedingen/Week%2001/2027_WK01_55.png"
   },
   {
-   "id": "3025902",
-   "title": "Afprijzing kerst",
-   "brand": "",
-   "unit": "Diverse soorten",
-   "category": "Week",
-   "price": null,
-   "was": null,
-   "pct": 50,
-   "mechanism": "1+1 gratis",
-   "until": "2026-12-31",
-   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Kerst11.png"
-  },
-  {
    "id": "3023693",
    "title": "Jumbo gerookte zalm",
    "brand": "Jumbo",
@@ -173,19 +160,6 @@
    "mechanism": "1+1 gratis",
    "until": "2027-01-03",
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2053/Weekaanbiedingen-Week-53_16.png"
-  },
-  {
-   "id": "3025885",
-   "title": "Afprijzing kerst",
-   "brand": "",
-   "unit": "Diverse soorten",
-   "category": "Week",
-   "price": null,
-   "was": null,
-   "pct": 50,
-   "mechanism": "50% Korting",
-   "until": "2026-12-31",
-   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Kerst50.png"
   },
   {
    "id": "3024123",
@@ -262,7 +236,7 @@
    "was": null,
    "pct": 50,
    "mechanism": "1+1 gratis · Alleen online",
-   "until": "2027-01-04",
+   "until": "2027-01-10",
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Feestmakers.png"
   },
   {
@@ -1241,19 +1215,6 @@
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Kies%20en%20Mix/km_gourmet.png"
   },
   {
-   "id": "3025844",
-   "title": "Oliebollen",
-   "brand": "",
-   "unit": "Zak 10 stuks",
-   "category": "Week",
-   "price": 4.99,
-   "was": null,
-   "pct": null,
-   "mechanism": "voor 4,99 · Alleen online",
-   "until": "2026-12-31",
-   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Oliebollen%20(1).png"
-  },
-  {
    "id": "3023978",
    "title": "Honig maaltijdmixen",
    "brand": "Honig",
@@ -1824,19 +1785,6 @@
    "mechanism": "voor 23,99 · Alleen online",
    "until": "2027-01-05",
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2024/HJ-tray.png"
-  },
-  {
-   "id": "3026152",
-   "title": "Kerstblik met koekjes",
-   "brand": "",
-   "unit": "",
-   "category": "Week",
-   "price": 5.99,
-   "was": null,
-   "pct": null,
-   "mechanism": "voor 5,99",
-   "until": "2026-12-31",
-   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Koekblik.png"
   },
   {
    "id": "3023977",

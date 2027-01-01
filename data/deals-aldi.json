@@ -1,6 +1,6 @@
 {
  "store": "Aldi",
- "fetched": "2026-12-31T05:04:16+00:00",
+ "fetched": "2027-01-01T05:08:11+00:00",
  "week": 53,
  "validUntil": "2027-01-03",
  "count": 54,
@@ -263,7 +263,7 @@
    "pct": 25,
    "mechanism": "-25%",
    "until": "2027-01-03",
-   "image": "https://prd.an-pcm.com/dam/products/Nederland/Aanbiedingen/2027/WK01/Product_1230933_Main_CMS_5_nl_nl_delight_sparkling_alcoholvrij_duitsland_CW01_2024.png"
+   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/wijn-profielen/landen/Duitsland_wijnlogo.png"
   },
   {
    "id": "1233431",
@@ -419,7 +419,7 @@
    "pct": 22,
    "mechanism": "",
    "until": "2027-01-03",
-   "image": "https://prd.an-pcm.com/dam/non-product-assets/nl/Digital/Website/product-certificates/planet-proof/Planetproof.png"
+   "image": "https://prd.an-pcm.com/dam/products/pds-asset-migration/1219603/nl/product_1219603_main_cms_8_nl_nl_komkommer_cw01_2024.png"
   },
   {
    "id": "91239663",
