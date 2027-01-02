@@ -1,9 +1,9 @@
 {
  "store": "Jumbo",
- "fetched": "2027-01-01T05:08:10+00:00",
+ "fetched": "2027-01-02T04:54:57+00:00",
  "week": 53,
  "validUntil": "2027-01-03",
- "count": 172,
+ "count": 171,
  "deals": [
   {
    "id": "3024490",
@@ -528,7 +528,7 @@
   {
    "id": "3024424",
    "title": "Dubbelfrisss",
-   "brand": "DubbelFrisss",
+   "brand": "Dubbelfrisss",
    "unit": "Alle pakken à 1,5 liter",
    "category": "Week",
    "price": null,
@@ -1486,19 +1486,6 @@
    "mechanism": "2 voor 6,00",
    "until": "2027-01-05",
    "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Hamburgers.png"
-  },
-  {
-   "id": "3023447",
-   "title": "Mini stolletjes",
-   "brand": "",
-   "unit": "Amandelspijs, chocolade of appel kaneel",
-   "category": "Week",
-   "price": 0.66,
-   "was": null,
-   "pct": null,
-   "mechanism": "3 voor 1,99",
-   "until": "2027-01-01",
-   "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/KMstolletje.png"
   },
   {
    "id": "3024053",

@@ -1,9 +1,9 @@
 {
  "store": "Albert Heijn",
- "fetched": "2027-01-01T05:08:09+00:00",
+ "fetched": "2027-01-02T04:54:56+00:00",
  "week": 53,
  "validUntil": "2027-01-03",
- "count": 221,
+ "count": 226,
  "scope": "winkel",
  "deals": [
   {
@@ -150,19 +150,6 @@
    "image": "https://static.ah.nl/dam/product/AHI_7330317a7975415852436d70434c354d6742704f7267?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "217976",
-   "title": "AH Excellent Kersthagelmix",
-   "brand": "AH Excellent",
-   "unit": "200 g",
-   "category": "Ontbijtgranen, beleg",
-   "price": 0.99,
-   "was": 1.99,
-   "pct": 50,
-   "mechanism": "50% Op=Op korting",
-   "until": "2027-01-03",
-   "image": "https://static.ah.nl/dam/product/AHI_6b65744e50767976543371756a505470325f30773041?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
    "id": "164157",
    "title": "Wagner Piccolinis mini pizza salami",
    "brand": "Wagner",
@@ -174,6 +161,19 @@
    "mechanism": "1 + 1 gratis",
    "until": "2027-01-03",
    "image": "https://static.ah.nl/dam/product/AHI_4354523130303538373333?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "217976",
+   "title": "AH Excellent Kersthagelmix",
+   "brand": "AH Excellent",
+   "unit": "200 g",
+   "category": "Ontbijtgranen, beleg",
+   "price": 0.99,
+   "was": 1.99,
+   "pct": 50,
+   "mechanism": "50% Op=Op korting",
+   "until": "2027-01-03",
+   "image": "https://static.ah.nl/dam/product/AHI_6b65744e50767976543371756a505470325f30773041?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "62699",
@@ -202,19 +202,6 @@
    "image": "https://static.ah.nl/dam/product/AHI_43545239393135353233?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "226575",
-   "title": "Mora Mini's kipnuggets",
-   "brand": "Mora",
-   "unit": "14 stuks",
-   "category": "Diepvries",
-   "price": 1.5,
-   "was": 2.99,
-   "pct": 50,
-   "mechanism": "1 + 1 gratis",
-   "until": "2027-01-03",
-   "image": "https://static.ah.nl/dam/product/AHI_656953505f574d4851654b57364d383541584c342d41?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
    "id": "59296",
    "title": "AH Verse ravioli formaggio e pomodoro",
    "brand": "AH",
@@ -228,17 +215,17 @@
    "image": "https://static.ah.nl/dam/product/AHI_43545239383936313236?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "468453",
-   "title": "AH Excellent Amandelkransjes",
-   "brand": "AH Excellent",
-   "unit": "300 g",
-   "category": "Koek, snoep, chocolade",
-   "price": 0.99,
-   "was": 1.99,
+   "id": "226575",
+   "title": "Mora Mini's kipnuggets",
+   "brand": "Mora",
+   "unit": "14 stuks",
+   "category": "Diepvries",
+   "price": 1.5,
+   "was": 2.99,
    "pct": 50,
-   "mechanism": "50% Op=Op korting",
+   "mechanism": "1 + 1 gratis",
    "until": "2027-01-03",
-   "image": "https://static.ah.nl/dam/product/AHI_4354523130313838353930?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+   "image": "https://static.ah.nl/dam/product/AHI_656953505f574d4851654b57364d383541584c342d41?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "56027",
@@ -254,17 +241,17 @@
    "image": "https://static.ah.nl/dam/product/AHI_4354523130313234353331?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "217964",
-   "title": "AH Excellent Witbrood in stervorm",
+   "id": "468453",
+   "title": "AH Excellent Amandelkransjes",
    "brand": "AH Excellent",
-   "unit": "270 g",
-   "category": "Bakkerij",
+   "unit": "300 g",
+   "category": "Koek, snoep, chocolade",
    "price": 0.99,
    "was": 1.99,
    "pct": 50,
    "mechanism": "50% Op=Op korting",
-   "until": "2027-01-10",
-   "image": "https://static.ah.nl/dam/product/AHI_30474f6f555745385249696a686e304654666d453251?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+   "until": "2027-01-03",
+   "image": "https://static.ah.nl/dam/product/AHI_4354523130313838353930?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "168206",
@@ -280,6 +267,19 @@
    "image": "https://static.ah.nl/dam/product/AHI_4354523130313838323437?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
+   "id": "167318",
+   "title": "Wagner Piccolinis mini pizza tomaat mozzarella",
+   "brand": "Wagner",
+   "unit": "270 g",
+   "category": "Diepvries",
+   "price": 1.84,
+   "was": 3.69,
+   "pct": 50,
+   "mechanism": "1 + 1 gratis",
+   "until": "2027-01-03",
+   "image": "https://static.ah.nl/dam/product/AHI_4354523130303737393133?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
    "id": "160914",
    "title": "AH Lasagne all uovo",
    "brand": "AH",
@@ -293,30 +293,17 @@
    "image": "https://static.ah.nl/dam/product/AHI_44555177716a3236536c6d4c4845384554707a514477?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "508413",
-   "title": "AH Excellent Massieve kransjes melk en wit",
+   "id": "217964",
+   "title": "AH Excellent Witbrood in stervorm",
    "brand": "AH Excellent",
-   "unit": "175 g",
-   "category": "Koek, snoep, chocolade",
+   "unit": "270 g",
+   "category": "Bakkerij",
    "price": 0.99,
    "was": 1.99,
    "pct": 50,
    "mechanism": "50% Op=Op korting",
    "until": "2027-01-10",
-   "image": "https://static.ah.nl/dam/product/AHI_6f56763448634c6d516171354670595f637045576167?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
-   "id": "167318",
-   "title": "Wagner Piccolinis mini pizza tomaat mozzarella",
-   "brand": "Wagner",
-   "unit": "270 g",
-   "category": "Diepvries",
-   "price": 1.84,
-   "was": 3.69,
-   "pct": 50,
-   "mechanism": "1 + 1 gratis",
-   "until": "2027-01-03",
-   "image": "https://static.ah.nl/dam/product/AHI_4354523130303737393133?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+   "image": "https://static.ah.nl/dam/product/AHI_30474f6f555745385249696a686e304654666d453251?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "67681",
@@ -332,6 +319,19 @@
    "image": "https://static.ah.nl/dam/product/AHI_6e4d554f4744755a5147694b78636a42413143377077?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
+   "id": "508413",
+   "title": "AH Excellent Massieve kransjes melk en wit",
+   "brand": "AH Excellent",
+   "unit": "175 g",
+   "category": "Koek, snoep, chocolade",
+   "price": 0.99,
+   "was": 1.99,
+   "pct": 50,
+   "mechanism": "50% Op=Op korting",
+   "until": "2027-01-10",
+   "image": "https://static.ah.nl/dam/product/AHI_6f56763448634c6d516171354670595f637045576167?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
    "id": "571447",
    "title": "Dreft Platinum plus vaatwascapsules citroen",
    "brand": "Dreft",
@@ -343,71 +343,6 @@
    "mechanism": "1 + 1 gratis",
    "until": "2027-01-03",
    "image": "https://static.ah.nl/dam/product/AHI_656150385933454b5234695248586b63785176645241?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
-   "id": "166486",
-   "title": "AH Excellent Kerst crème koekjes vanillesmaak",
-   "brand": "AH Excellent",
-   "unit": "175 g",
-   "category": "Koek, snoep, chocolade",
-   "price": 0.99,
-   "was": 1.99,
-   "pct": 50,
-   "mechanism": "50% Op=Op korting",
-   "until": "2027-01-03",
-   "image": "https://static.ah.nl/dam/product/AHI_43545239393036363634?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
-   "id": "583932",
-   "title": "AH Excellent Bladerdeegbakjes kerstboomvorm",
-   "brand": "AH Excellent",
-   "unit": "150 g",
-   "category": "Maaltijden, salades",
-   "price": 1.24,
-   "was": 2.49,
-   "pct": 50,
-   "mechanism": "50% Op=Op korting",
-   "until": "2027-01-03",
-   "image": "https://static.ah.nl/dam/product/AHI_4354523130313837313031?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
-   "id": "601934",
-   "title": "AH Excellent Boter in kerstboomvorm",
-   "brand": "AH Excellent",
-   "unit": "100 g",
-   "category": "Zuivel, eieren",
-   "price": 1.24,
-   "was": 2.49,
-   "pct": 50,
-   "mechanism": "50% Op=Op korting",
-   "until": "2027-01-03",
-   "image": "https://static.ah.nl/dam/product/AHI_485274706b566b7a5367617774637561476661426777?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
-   "id": "569884",
-   "title": "CoolBest Fruit drink strawberry",
-   "brand": "CoolBest",
-   "unit": "1 l",
-   "category": "Fruit, verse sappen",
-   "price": 1.34,
-   "was": 2.69,
-   "pct": 50,
-   "mechanism": "1 + 1 gratis",
-   "until": "2027-01-03",
-   "image": "https://static.ah.nl/dam/product/AHI_3442476a4f4f5365534e615671415056754673444367?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
-   "id": "196034",
-   "title": "Taksi Tropisch fruit geen suiker toegevoegd 10",
-   "brand": "Taksi",
-   "unit": "10 x 0,2 l",
-   "category": "Frisdrank, sappen, water",
-   "price": 2.0,
-   "was": 3.99,
-   "pct": 50,
-   "mechanism": "1 + 1 gratis",
-   "until": "2027-01-03",
-   "image": "https://static.ah.nl/dam/product/AHI_796f324a6934364f533965706e766248635434656777?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "67683",
@@ -423,6 +358,45 @@
    "image": "https://static.ah.nl/dam/product/AHI_3268323563467246536232506a2d6a64784f53314851?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
+   "id": "166486",
+   "title": "AH Excellent Kerst crème koekjes vanillesmaak",
+   "brand": "AH Excellent",
+   "unit": "175 g",
+   "category": "Koek, snoep, chocolade",
+   "price": 0.99,
+   "was": 1.99,
+   "pct": 50,
+   "mechanism": "50% Op=Op korting",
+   "until": "2027-01-03",
+   "image": "https://static.ah.nl/dam/product/AHI_43545239393036363634?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "569884",
+   "title": "CoolBest Fruit drink strawberry",
+   "brand": "CoolBest",
+   "unit": "1 l",
+   "category": "Fruit, verse sappen",
+   "price": 1.34,
+   "was": 2.69,
+   "pct": 50,
+   "mechanism": "1 + 1 gratis",
+   "until": "2027-01-03",
+   "image": "https://static.ah.nl/dam/product/AHI_3442476a4f4f5365534e615671415056754673444367?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "583932",
+   "title": "AH Excellent Bladerdeegbakjes kerstboomvorm",
+   "brand": "AH Excellent",
+   "unit": "150 g",
+   "category": "Maaltijden, salades",
+   "price": 1.24,
+   "was": 2.49,
+   "pct": 50,
+   "mechanism": "50% Op=Op korting",
+   "until": "2027-01-03",
+   "image": "https://static.ah.nl/dam/product/AHI_4354523130313837313031?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
    "id": "525358",
    "title": "AH Cappelletti prosciutto crudo",
    "brand": "AH",
@@ -434,6 +408,32 @@
    "mechanism": "1 + 1 gratis",
    "until": "2027-01-03",
    "image": "https://static.ah.nl/dam/product/AHI_327056734b5a786751474f74534c6e67757942343477?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "196034",
+   "title": "Taksi Tropisch fruit geen suiker toegevoegd 10",
+   "brand": "Taksi",
+   "unit": "10 x 0,2 l",
+   "category": "Frisdrank, sappen, water",
+   "price": 2.0,
+   "was": 3.99,
+   "pct": 50,
+   "mechanism": "1 + 1 gratis",
+   "until": "2027-01-03",
+   "image": "https://static.ah.nl/dam/product/AHI_796f324a6934364f533965706e766248635434656777?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "601934",
+   "title": "AH Excellent Boter in kerstboomvorm",
+   "brand": "AH Excellent",
+   "unit": "100 g",
+   "category": "Zuivel, eieren",
+   "price": 1.24,
+   "was": 2.49,
+   "pct": 50,
+   "mechanism": "50% Op=Op korting",
+   "until": "2027-01-03",
+   "image": "https://static.ah.nl/dam/product/AHI_485274706b566b7a5367617774637561476661426777?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "383542",
@@ -449,6 +449,32 @@
    "image": "https://static.ah.nl/dam/product/AHI_4354523130303737333737?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
+   "id": "451463",
+   "title": "Mora Crispy chick'n original strips",
+   "brand": "Mora",
+   "unit": "240 g",
+   "category": "Diepvries",
+   "price": 2.15,
+   "was": 4.29,
+   "pct": 50,
+   "mechanism": "1 + 1 gratis",
+   "until": "2027-01-03",
+   "image": "https://static.ah.nl/dam/product/AHI_484e504b694d7855544d6d703762755a303145516151?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "405206",
+   "title": "Kleenex Family maxi pack tissues",
+   "brand": "Kleenex",
+   "unit": "128 stuks",
+   "category": "Huishouden",
+   "price": 1.59,
+   "was": 3.19,
+   "pct": 50,
+   "mechanism": "1 + 1 gratis",
+   "until": "2027-01-03",
+   "image": "https://static.ah.nl/dam/product/AHI_4354523130303136373839?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
    "id": "123854",
    "title": "AH Excellent Kerstkrans schuimpjes",
    "brand": "AH Excellent",
@@ -460,6 +486,19 @@
    "mechanism": "50% Op=Op korting",
    "until": "2027-01-03",
    "image": "https://static.ah.nl/dam/product/AHI_4354523130313931323139?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "458217",
+   "title": "Kleenex Collection tissues",
+   "brand": "Kleenex",
+   "unit": "Per stuk",
+   "category": "Huishouden",
+   "price": 0.94,
+   "was": 1.89,
+   "pct": 50,
+   "mechanism": "1 + 1 gratis",
+   "until": "2027-01-03",
+   "image": "https://static.ah.nl/dam/product/AHI_43545239373331363638?revLabel=84&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "625780",
@@ -917,6 +956,19 @@
    "image": "https://static.ah.nl/dam/product/AHI_3662715f533279415154693836704c47437432505367?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
+   "id": "395939",
+   "title": "AH Boerenkool kleinverpakking",
+   "brand": "AH",
+   "unit": "150 g",
+   "category": "Groente, aardappelen",
+   "price": 1.25,
+   "was": 1.89,
+   "pct": 34,
+   "mechanism": "2 voor 2.49",
+   "until": "2027-01-03",
+   "image": "https://static.ah.nl/dam/product/AHI_43545239383732323431?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
    "id": "217297",
    "title": "AH Groene pesto",
    "brand": "AH",
@@ -1255,19 +1307,6 @@
    "image": "https://static.ah.nl/dam/product/AHI_43545239383630353530?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "124409",
-   "title": "Doritos Sweet chilli pepper",
-   "brand": "Doritos",
-   "unit": "170 g",
-   "category": "Borrel, chips, snacks",
-   "price": 1.75,
-   "was": 2.49,
-   "pct": 30,
-   "mechanism": "2 voor 3.49",
-   "until": "2027-01-10",
-   "image": "https://static.ah.nl/dam/product/AHI_4354523130323036333734?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
    "id": "80585",
    "title": "AH Pitloze witte druiven",
    "brand": "AH",
@@ -1398,19 +1437,6 @@
    "image": "https://static.ah.nl/dam/product/AHI_717939686d453538544147666e37524d686f30702d51?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "232019",
-   "title": "AH Franse gruyere geraspt",
-   "brand": "AH",
-   "unit": "130 g",
-   "category": "Kaas",
-   "price": 2.5,
-   "was": 3.45,
-   "pct": 28,
-   "mechanism": "2 VOOR 5.00",
-   "until": "2027-01-03",
-   "image": "https://static.ah.nl/dam/product/AHI_7551467935496d5a536843787150534c5761614a4667?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
    "id": "474798",
    "title": "AH Kaas pesto dip",
    "brand": "AH",
@@ -1422,6 +1448,19 @@
    "mechanism": "3 VOOR 5.99",
    "until": "2027-01-03",
    "image": "https://static.ah.nl/dam/product/AHI_4c37526e4a56555654426d3049516262673178787041?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "232019",
+   "title": "AH Franse gruyere geraspt",
+   "brand": "AH",
+   "unit": "130 g",
+   "category": "Kaas",
+   "price": 2.5,
+   "was": 3.45,
+   "pct": 28,
+   "mechanism": "2 VOOR 5.00",
+   "until": "2027-01-03",
+   "image": "https://static.ah.nl/dam/product/AHI_7551467935496d5a536843787150534c5761614a4667?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "502305",
@@ -1788,19 +1827,6 @@
    "image": "https://static.ah.nl/dam/product/AHI_4354523130313837303236?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "222828",
-   "title": "Tripel Karmeliet Bier",
-   "brand": "Tripel Karmeliet",
-   "unit": "0,75 l",
-   "category": "Bier, wijn, aperitieven",
-   "price": 4.99,
-   "was": 6.65,
-   "pct": 25,
-   "mechanism": "25% korting",
-   "until": "2027-01-10",
-   "image": "https://static.ah.nl/dam/product/AHI_6130424167794f6553695774586854385a5f786b5a41?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
    "id": "515726",
    "title": "Danoontje Knijpyoghurt banaan",
    "brand": "Danoontje",
@@ -1812,6 +1838,19 @@
    "mechanism": "25% korting",
    "until": "2027-01-10",
    "image": "https://static.ah.nl/dam/product/AHI_43545239393836343532?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "222828",
+   "title": "Tripel Karmeliet Bier",
+   "brand": "Tripel Karmeliet",
+   "unit": "0,75 l",
+   "category": "Bier, wijn, aperitieven",
+   "price": 4.99,
+   "was": 6.65,
+   "pct": 25,
+   "mechanism": "25% korting",
+   "until": "2027-01-10",
+   "image": "https://static.ah.nl/dam/product/AHI_6130424167794f6553695774586854385a5f786b5a41?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "449847",
@@ -1853,19 +1892,6 @@
    "image": "https://static.ah.nl/dam/product/AHI_30426f4966755959525f7151735450795457306a6977?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "435571",
-   "title": "Mucho Mas Rood tempranillo",
-   "brand": "Mucho Mas",
-   "unit": "0,75 l",
-   "category": "Bier, wijn, aperitieven",
-   "price": 5.99,
-   "was": 7.99,
-   "pct": 25,
-   "mechanism": "ACTIE",
-   "until": "2027-01-17",
-   "image": "https://static.ah.nl/dam/product/AHI_4354523130313832363536?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
    "id": "594341",
    "title": "Crystal Clear Framboos bosbes",
    "brand": "Crystal Clear",
@@ -1879,19 +1905,6 @@
    "image": "https://static.ah.nl/dam/product/AHI_4354523130313534363734?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "196539",
-   "title": "Maoam Bloxx",
-   "brand": "Maoam",
-   "unit": "220 g",
-   "category": "Koek, snoep, chocolade",
-   "price": 1.69,
-   "was": 2.25,
-   "pct": 25,
-   "mechanism": "VOOR 1.69",
-   "until": "2027-01-03",
-   "image": "https://static.ah.nl/dam/product/AHI_7763497737656e6b5373575543666859745637634e51?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
    "id": "440882",
    "title": "Mastri Vernacoli Pinot grigio",
    "brand": "Mastri Vernacoli",
@@ -1903,6 +1916,32 @@
    "mechanism": "25% korting",
    "until": "2027-01-03",
    "image": "https://static.ah.nl/dam/product/AHI_6536625636746e3752732d5037635a6d4d6b55646341?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "435571",
+   "title": "Mucho Mas Rood tempranillo",
+   "brand": "Mucho Mas",
+   "unit": "0,75 l",
+   "category": "Bier, wijn, aperitieven",
+   "price": 5.99,
+   "was": 7.99,
+   "pct": 25,
+   "mechanism": "ACTIE",
+   "until": "2027-01-17",
+   "image": "https://static.ah.nl/dam/product/AHI_4354523130313832363536?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "196539",
+   "title": "Maoam Bloxx",
+   "brand": "Maoam",
+   "unit": "220 g",
+   "category": "Koek, snoep, chocolade",
+   "price": 1.69,
+   "was": 2.25,
+   "pct": 25,
+   "mechanism": "VOOR 1.69",
+   "until": "2027-01-03",
+   "image": "https://static.ah.nl/dam/product/AHI_7763497737656e6b5373575543666859745637634e51?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "414809",
@@ -1983,19 +2022,6 @@
    "image": "https://static.ah.nl/dam/product/AHI_5f537966696b6f6a5137575a56496158686b5f436e51?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
-   "id": "531869",
-   "title": "AH Scharrel kip saté schnitzel 2 stuks",
-   "brand": "AH",
-   "unit": "250 g",
-   "category": "Vlees",
-   "price": 2.5,
-   "was": 3.29,
-   "pct": 24,
-   "mechanism": "2 VOOR 5.00",
-   "until": "2027-01-03",
-   "image": "https://static.ah.nl/dam/product/AHI_43495053427952655339754137373864664338704d51?revLabel=1&rendition=800x800_WEBP&fileType=binary"
-  },
-  {
    "id": "166560",
    "title": "AH Erwtensoep verspakket",
    "brand": "AH",
@@ -2007,6 +2033,19 @@
    "mechanism": "1 euro korting",
    "until": "2027-01-03",
    "image": "https://static.ah.nl/dam/product/AHI_4354523130313937333235?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "531869",
+   "title": "AH Scharrel kip saté schnitzel 2 stuks",
+   "brand": "AH",
+   "unit": "250 g",
+   "category": "Vlees",
+   "price": 2.5,
+   "was": 3.29,
+   "pct": 24,
+   "mechanism": "2 VOOR 5.00",
+   "until": "2027-01-03",
+   "image": "https://static.ah.nl/dam/product/AHI_43495053427952655339754137373864664338704d51?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "457645",
@@ -2527,6 +2566,32 @@
    "mechanism": "2 VOOR 5.00",
    "until": "2027-01-03",
    "image": "https://static.ah.nl/dam/product/AHI_666753597264636d546c4b794e5537472d52456f7267?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "604904",
+   "title": "AH Aioli",
+   "brand": "AH",
+   "unit": "175 g",
+   "category": "Borrel, chips, snacks",
+   "price": 2.0,
+   "was": 2.39,
+   "pct": 16,
+   "mechanism": "3 VOOR 5.99",
+   "until": "2027-01-03",
+   "image": "https://static.ah.nl/dam/product/AHI_324343477266583353644b686d696959635352684467?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+  },
+  {
+   "id": "605180",
+   "title": "AH Knoflook olijven",
+   "brand": "AH",
+   "unit": "130 g",
+   "category": "Borrel, chips, snacks",
+   "price": 2.0,
+   "was": 2.39,
+   "pct": 16,
+   "mechanism": "3 VOOR 5.99",
+   "until": "2027-01-03",
+   "image": "https://static.ah.nl/dam/product/AHI_686b4f684a4d4a7151447154687041497a5976305567?revLabel=1&rendition=800x800_WEBP&fileType=binary"
   },
   {
    "id": "477060",

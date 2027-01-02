@@ -1,6 +1,6 @@
 {
  "store": "Lidl",
- "fetched": "2027-01-01T05:08:11+00:00",
+ "fetched": "2027-01-02T04:54:57+00:00",
  "week": 53,
  "validUntil": "2027-01-03",
  "count": 21,
@@ -159,12 +159,12 @@
    "pct": 25,
    "mechanism": "Lidl Plus-prijs",
    "until": "2027-01-03",
-   "image": "https://www.lidl.nl/assets/gcpaf491ceb61f448a0bcb720c79270d9bc.png"
+   "image": "https://www.lidl.nl/assets/gcpfdd973978d0a426b989c87b81e935c9c.png"
   },
   {
    "id": "11030996",
-   "title": "CHEF SELECT TO GO Sushibox",
-   "brand": "CHEF SELECT TO GO",
+   "title": "SELECT & GO Sushibox",
+   "brand": "SELECT & GO",
    "unit": "",
    "category": "Food",
    "price": 2.99,
